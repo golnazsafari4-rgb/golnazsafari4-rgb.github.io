@@ -34,4 +34,4 @@ The site recreates the visible interactions with local code. Timing, effects and
 
 ## 3D homepage
 
-`home-3d.html` is the new 3D version of the homepage; `index.html` is unchanged. Text and links are edited in `home-3d.html`, layout and colors in `styles/home-3d.css`. The 3D scene is in `src/home-3d.js`: after changing it, run `npm install` once and then `npm run build`, which writes `scripts/home-3d.js`. The project images in the scene come from `assets/home-3d/`.
+`index.html` is the 3D homepage. The previous homepage is kept in `home-classic.html`, and `home-3d.html` only redirects to `index.html`. Text and links are edited in `index.html`, layout and colors in `styles/home-3d.css`. The 3D scene is in `src/home-3d.js`: after changing it, run `npm install` once and then `npm run build`, which writes `scripts/home-3d.js`. The project images in the scene come from `assets/home-3d/`.
