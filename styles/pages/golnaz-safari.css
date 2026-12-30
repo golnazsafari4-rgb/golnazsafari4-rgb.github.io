@@ -1,0 +1,497 @@
+/* Responsive layout adapted from the published portfolio.
+   Add shared styling and overrides in site.css. */
+@media (min-width: 1536px) {
+  .hide-wide { display: none !important; }
+}
+@media (min-width: 1200px) and (max-width: 1535.98px) {
+  .hide-desktop { display: none !important; }
+}
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  .hide-tablet { display: none !important; }
+}
+@media (max-width: 767.98px) {
+  .hide-phone { display: none !important; }
+}
+html, body, #main { box-sizing: border-box; margin: 0px; padding: 0px; }
+:root { -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; -webkit-font-smoothing: inherit; }
+h1, h2, h3, p { margin: 0px; }
+body, button { font-family: sans-serif; font-size: 12px; }
+body { --swatch-1: #eae8e1; --swatch-2: #f9f7f6; --swatch-3: #111011; --swatch-4: #11101199; --swatch-5: #f4f2ef; --swatch-6: #827c6a; --swatch-7: #e5dbeb; --swatch-8: #decae8; --swatch-9: #987da5; --swatch-10: #d2e8c8; --swatch-11: #c1deaf; --swatch-12: #6f9954; --swatch-13: #dce4ea; --swatch-14: #ccd3d9; --swatch-15: #94a1aa; --swatch-16: #fae4d0; --swatch-17: #c28951; --swatch-18: #c9c9c970; --swatch-19: #e9f5e9; --type-will-change-override: none; }
+body { --type-will-change-filter-override: none; }
+[data-layout] { position: absolute; }
+[data-layout="RichTextContainer"] { outline: none; flex-direction: column; flex-shrink: 0; justify-content: flex-start; display: flex; }
+p.text, h1.text, h2.text, h3.text, ul.text { margin: 0px; padding: 0px; }
+p.text, div.text, h1.text, h2.text, h3.text, h4.text, h5.text, h6.text, li.text, ol.text, ul.text, mark.text, span.text:not([data-text-fill]) { font-family: var(--type-font-family-preview,var(--type-blockquote-font-family,var(--type-font-family,Inter, Inter Placeholder, sans-serif))); font-style: var(--type-font-style-preview,var(--type-blockquote-font-style,var(--type-font-style,normal))); font-weight: var(--type-font-weight-preview,var(--type-blockquote-font-weight,var(--type-font-weight,400))); color: var(--type-blockquote-text-color,var(--type-text-color,#000)); font-size: calc(var(--type-blockquote-font-size,var(--type-font-size,16px)) * var(--type-font-size-scale,1)); letter-spacing: var(--type-blockquote-letter-spacing,var(--type-letter-spacing,0)); text-transform: var(--type-blockquote-text-transform,var(--type-text-transform,none)); text-decoration-line: var(--type-blockquote-text-decoration,var(--type-text-decoration,initial)); text-decoration-style: var(--type-blockquote-text-decoration-style,var(--type-text-decoration-style,initial)); text-decoration-color: var(--type-blockquote-text-decoration-color,var(--type-text-decoration-color,initial)); text-decoration-thickness: var(--type-blockquote-text-decoration-thickness,var(--type-text-decoration-thickness,initial)); text-decoration-skip-ink: var(--type-blockquote-text-decoration-skip-ink,var(--type-text-decoration-skip-ink,initial)); text-underline-offset: var(--type-blockquote-text-decoration-offset,var(--type-text-decoration-offset,initial)); line-height: var(--type-blockquote-line-height,var(--type-line-height,1.2em)); text-align: var(--type-blockquote-text-alignment,var(--type-text-alignment,start)); -webkit-text-stroke-width: var(--type-text-stroke-width,initial); -webkit-text-stroke-color: var(--type-text-stroke-color,initial); font-feature-settings: var(--type-font-open-type-features,initial); font-variation-settings: var(--type-font-variation-axes-preview,var(--type-font-variation-axes,normal)); text-wrap: var(--type-text-wrap-override,var(--type-text-wrap)); }
+p.text, h1.text, h2.text, h3.text, li.text, ul.text { background-color: var(--type-blockquote-text-background-color,var(--type-text-background-color,initial)); border-radius: var(--type-blockquote-text-background-radius,var(--type-text-background-radius,initial)); corner-shape: var(--type-blockquote-text-background-corner-shape,var(--type-text-background-corner-shape,initial)); padding: var(--type-blockquote-text-background-padding,var(--type-text-background-padding,initial)); }
+@supports not (color:color(display-p3 1 1 1)) {
+  p.text, div.text, h1.text, h2.text, h3.text, h4.text, h5.text, h6.text, li.text, ol.text, ul.text, span.text:not([data-text-fill]) { color: var(--type-blockquote-text-color-rgb,var(--type-blockquote-text-color,var(--type-text-color-rgb,var(--type-text-color,#000)))); -webkit-text-stroke-color: var(--type-text-stroke-color-rgb,var(--type-text-stroke-color,initial)); }
+}
+p.text:not(:first-child), div.text:not(:first-child), h1.text:not(:first-child), h2.text:not(:first-child), h3.text:not(:first-child), h4.text:not(:first-child), h5.text:not(:first-child), h6.text:not(:first-child), ol.text:not(:first-child), ul.text:not(:first-child), blockquote.text:not(:first-child), table.text:not(:first-child), figure.text:not(:first-child), .framer-image.text:not(:first-child) { margin-top: var(--type-blockquote-paragraph-spacing,var(--type-paragraph-spacing,0)); }
+ul.text { padding-inline-start: 0px; position: relative; }
+li.text { counter-increment: list-item 1; padding-inline-start: 2ch; list-style: ""; }
+ul.text > li.text::before { content: "•"; position: absolute; inset-inline-start: 0px; }
+[data-layout="Stack"]:not([data-generated]) > *, [data-layout="Stack"]:not([data-generated]) > [data-layout], navigationcontainer [data-layout="NavigationContainer"] > *, [data-layout="NavigationContainer"] > [data-layout] { position: relative; }
+[data-layout="Stack"] * { pointer-events: auto; }
+.svgContainer svg { display: block; }
+@supports not (overflow:clip) {
+  :root { --overflow-clip-fallback: hidden; }
+}
+@supports (corner-shape:superellipse(2)) {
+  :root { --one-if-corner-shape-supported: 1; }
+}
+@supports (aspect-ratio:1) {
+  body { --type-aspect-ratio-supported: auto; }
+}
+.page .layout-frame-105 { display: block; }
+.page.layout-frame-4 { background-color: rgb(245, 238, 218); flex-flow: column; place-content: center flex-start; align-items: center; gap: 0px; width: 1536px; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-hero-section { flex-flow: column; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 20px 50px 50px; display: flex; position: relative; overflow: visible; }
+.page .layout-wrapper-filled { background: linear-gradient(180deg, var(--swatch-18,#c9c9c970) 0%, #f2f7f300 83.5547%); border-radius: 36px; flex-flow: column; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 64px; width: 100%; max-width: 1536px; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-frame-wrap-8 { flex: 0 0 auto; width: 100%; height: auto; position: relative; }
+.page .layout-frame-7, .page .layout-frame-10, .page .layout-frame-13, .page .layout-company-size-2, .page .layout-frame-17, .page .layout-reduction-in-hiring-costs, .page .layout-frame-19, .page .layout-frame-21, .page .layout-frame-23, .page .layout-frame-25, .page .layout-frame-27, .page .layout-frame-29, .page .layout-frame-31 { white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.page .layout-hero-container { flex-flow: column; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 48px; width: 100%; max-width: 1300px; height: min-content; padding: 0px 60px; display: flex; position: relative; overflow: visible; }
+.page .layout-post { flex-flow: column; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 84px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; }
+.page .layout-content { flex-flow: column; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 24px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-category-txt { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 24px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-category { --border-bottom-width: 1px; --border-color: #1110111a; --border-left-width: 1px; --border-right-width: 1px; --border-style: solid; --border-top-width: 1px; will-change: var(--type-will-change-override,transform); border-radius: 24px; flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 3px; width: min-content; height: min-content; padding: 8px 16px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-5 { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: min-content; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-star-1 { flex: 0 0 auto; width: 19px; height: 19px; position: relative; }
+.page .layout-text, .page .layout-text-10, .page .layout-text-11, .page .layout-text-12, .page .layout-text-13, .page .layout-footer-text { --type-paragraph-spacing: 16px; white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.page .layout-budget-planner-finance-app, .page .layout-frame-8, .page .layout-frame-11, .page .layout-frame-14, .page .layout-frame-15, .page .layout-reduction-in-hiring-costs-2, .page .layout-reduction-in-hiring-costs-3, .page .layout-reduction-in-hiring-costs-4, .page .layout-reduction-in-hiring-costs-5, .page .layout-reduction-in-hiring-costs-6, .page .layout-reduction-in-hiring-costs-7, .page .layout-reduction-in-hiring-costs-8, .page .layout-frame-61, .page .layout-frame-63, .page .layout-frame-81 { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 0 0 auto; width: 100%; height: auto; position: relative; }
+.page .layout-text-2 { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-supporting-text { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 0 0 auto; width: 897px; height: auto; position: relative; }
+.page .layout-banner { border-radius: 24px; flex: 0 0 auto; width: 100%; height: 640px; position: relative; }
+.page .layout-container { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0px 0px 120px; display: flex; position: relative; overflow: hidden; }
+.page .layout-wrapper, .page .layout-wrapper-8 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 80px; width: 100%; max-width: 1280px; height: min-content; padding: 0px 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-about, .page .layout-frame-86, .page .layout-frame-94, .page .layout-about-8 { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-container-2, .page .layout-container-16 { flex-flow: column; flex: 1 0 0px; place-content: center; align-items: center; gap: 41px; width: 1px; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-content-2, .page .layout-content-16 { flex-flow: row; flex: 0 0 auto; place-content: flex-start center; align-items: flex-start; gap: 64px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-about-2 { flex-flow: column wrap; flex: 2 0 0px; place-content: flex-start; align-items: flex-start; gap: 32px; width: 1px; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-frame-6, .page .layout-frame-9, .page .layout-frame-12, .page .layout-company-size { flex-flow: column; flex: 0 0 auto; place-content: flex-start center; align-items: flex-start; gap: 5px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-text-3, .page .layout-text-4, .page .layout-text-5, .page .layout-text-6, .page .layout-text-7, .page .layout-text-8 { flex-flow: row; flex: 5 0 0px; place-content: center; align-items: center; gap: 10px; width: 1px; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-content-3, .page .layout-content-8, .page .layout-content-10, .page .layout-content-13, .page .layout-content-15, .page .layout-content-18 { --type-paragraph-spacing: 32px; white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 1 0 0px; width: 1px; height: auto; position: relative; }
+.page .layout-images { mix-blend-mode: multiply; flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 60px 0px 80px; display: flex; position: relative; overflow: visible; }
+.page .layout-container-3, .page .layout-container-4, .page .layout-container-5, .page .layout-container-6 { flex-flow: column; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 84px; width: 100%; max-width: 1280px; height: min-content; padding: 0px 60px; display: flex; position: relative; overflow: visible; }
+.page .layout-images-2, .page .layout-images-3, .page .layout-images-5 { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 24px; width: 100%; max-width: 1280px; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-frame-16 { flex-flow: column; flex: 0 0 auto; place-content: flex-end flex-start; align-items: flex-end; gap: 10px; width: min-content; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-card-txt { background-color: rgb(255, 196, 12); border-radius: 24px; flex-flow: column; flex: 0 0 auto; place-content: flex-start space-between; align-items: flex-start; width: 485px; height: 573px; padding: 32px; display: flex; position: relative; overflow: visible; }
+.page .layout-top { flex-flow: column; flex: 0 0 auto; place-content: flex-end flex-start; align-items: flex-end; gap: 0px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-image, .page .layout-image-2, .page .layout-image-3, .page .layout-image-4 { will-change: var(--type-will-change-override,transform); border-radius: 24px; flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 271px; height: 422px; padding: 32px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-18, .page .layout-frame-22, .page .layout-frame-26, .page .layout-frame-30 { flex-flow: column; flex: 0 0 auto; place-content: flex-start flex-end; align-items: flex-start; gap: 10px; width: min-content; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-card-txt-2 { background-color: rgb(26, 55, 100); border-radius: 24px; flex-flow: column; flex: 0 0 auto; place-content: flex-start space-between; align-items: flex-start; width: 271px; height: 573px; padding: 32px; display: flex; position: relative; overflow: visible; }
+.page .layout-top-2, .page .layout-top-3, .page .layout-top-4, .page .layout-top-5, .page .layout-top-6, .page .layout-top-7, .page .layout-top-8, .page .layout-top-9, .page .layout-top-10, .page .layout-top-11, .page .layout-top-12, .page .layout-top-13, .page .layout-top-14 { flex-flow: column; flex: 0 0 auto; place-content: flex-start; align-items: flex-start; gap: 0px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-frame-20, .page .layout-frame-24, .page .layout-frame-28 { flex-flow: column; flex: 0 0 auto; place-content: flex-start; align-items: flex-start; gap: 10px; width: min-content; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-card-txt-3 { background-color: rgb(255, 243, 208); border-radius: 24px; flex-flow: column; flex: 0 0 auto; place-content: flex-start space-between; align-items: flex-start; width: 271px; height: 573px; padding: 32px; display: flex; position: relative; overflow: visible; }
+.page .layout-card-txt-4 { background-color: rgb(208, 215, 225); border-radius: 24px; flex-flow: column; flex: 0 0 auto; place-content: flex-start space-between; align-items: flex-start; width: 485px; height: 573px; padding: 32px; display: flex; position: relative; overflow: visible; }
+.page .layout-card-txt-5 { background-color: rgb(255, 243, 208); border-radius: 24px; flex-flow: column; flex: 0 0 auto; place-content: flex-start space-between; align-items: flex-start; width: 126px; height: 283px; padding: 20px; display: flex; position: relative; overflow: visible; }
+.page .layout-image-5, .page .layout-image-6, .page .layout-image-7, .page .layout-image-8 { will-change: var(--type-will-change-override,transform); border-radius: 24px; flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 126px; height: 209px; padding: 32px; display: flex; position: relative; overflow: hidden; }
+.page .layout-card-txt-6 { background-color: rgb(208, 215, 225); border-radius: 24px; flex-flow: column; flex: 0 0 auto; place-content: flex-start space-between; align-items: flex-start; width: 126px; height: 283px; padding: 20px; display: flex; position: relative; overflow: visible; }
+.page .layout-images-4 { mix-blend-mode: multiply; flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 60px 10px 48px; display: flex; position: relative; overflow: visible; }
+.page .layout-card-txt-7 { background-color: rgb(255, 196, 12); border-radius: 24px; flex-flow: column; flex: 0 0 auto; place-content: flex-start space-between; align-items: flex-start; width: 126px; height: 283px; padding: 20px; display: flex; position: relative; overflow: visible; }
+.page .layout-card-txt-8 { background-color: rgb(26, 55, 100); border-radius: 24px; flex-flow: column; flex: 0 0 auto; place-content: flex-start space-between; align-items: flex-start; width: 126px; height: 283px; padding: 20px; display: flex; position: relative; overflow: visible; }
+.page .layout-container-7 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 100px; width: 100%; height: min-content; padding: 120px 0px 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-32 { z-index: 1; flex: 0 0 auto; width: 519px; height: 584px; position: absolute; bottom: -277px; left: 24px; }
+.page .layout-wrapper-2 { will-change: var(--type-will-change-override,transform); z-index: 0; background-color: rgb(244, 181, 0); border-radius: 29px; flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 80px; width: 36%; max-width: 1280px; padding: 0px 0px 0px 60px; display: flex; position: absolute; top: 0px; bottom: 0px; left: 0px; overflow: hidden; }
+.page .layout-frame-33 { flex-flow: column; flex: 0 0 auto; place-content: flex-start; align-items: flex-start; gap: 10px; width: 100%; max-width: 1280px; height: min-content; padding: 0px 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-container-8 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 41px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-content-4 { flex-flow: row; flex: 0 0 auto; place-content: flex-start center; align-items: flex-start; gap: 97px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-34, .page .layout-frame-38 { flex-flow: column; flex: 1 0 0px; place-content: flex-start; align-items: flex-start; gap: 70px; width: 1px; height: min-content; padding: 16px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-35, .page .layout-frame-39 { --type-link-text-color: #09f; --type-link-text-decoration: underline; white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 0 0 auto; width: 100%; height: auto; position: relative; }
+.page .layout-about-3 { flex-flow: wrap; flex: 0 0 auto; place-content: flex-start; align-items: flex-start; gap: 32px; width: 100%; max-width: 80%; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-frame-36 { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 1 0 0px; width: 1px; height: auto; position: relative; }
+.page .layout-frame-37 { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 60%; height: 358px; padding: 0px; display: flex; position: relative; }
+.page .layout-wrapper-3 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 80px; width: 100%; max-width: 1280px; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-content-5 { flex-flow: row; flex: 0 0 auto; place-content: flex-start center; align-items: flex-start; gap: 0px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-wrap { mix-blend-mode: multiply; flex: 0 0 auto; width: 388px; height: 374px; position: relative; }
+.page .layout-frame-wrap-2 { mix-blend-mode: multiply; flex: 0 0 auto; width: 387px; height: 374px; position: relative; }
+.page .layout-frame-40 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 120px 0px 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-41 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 42px; width: 100%; max-width: 1280px; height: min-content; padding: 0px 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-42, .page .layout-frame-57, .page .layout-frame-76, .page .layout-frame-84, .page .layout-frame-91, .page .layout-frame-97 { flex-flow: row; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-43, .page .layout-frame-58, .page .layout-frame-77, .page .layout-frame-85, .page .layout-frame-92, .page .layout-frame-98 { --type-link-text-color: #09f; --type-link-text-decoration: underline; white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.page .layout-banner-2 { border-radius: 47px; flex: 0 0 auto; width: 100%; max-width: 1536px; height: 955px; position: relative; }
+.page .layout-frame-44 { flex-flow: row; flex: 0 0 auto; place-content: flex-end center; align-items: flex-end; gap: 42px; width: 100%; max-width: 1280px; height: min-content; padding: 0px 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-banner-3 { border-radius: 24px; flex: 1 0 0px; width: 1px; max-width: 1536px; height: 488px; position: relative; }
+.page .layout-banner-4 { border-radius: 24px; flex: 1 0 0px; width: 1px; max-width: 1536px; height: 272px; position: relative; }
+.page .layout-container-9, .page .layout-container-11 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0px 50px; display: flex; position: relative; overflow: hidden; }
+.page .layout-wrapper-4, .page .layout-wrapper-6 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 80px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-container-10 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 25px; width: 100%; height: min-content; padding: 0px 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-content-6 { flex-flow: row; flex: 0 0 auto; place-content: flex-start center; align-items: flex-start; gap: 6px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-45, .page .layout-frame-49, .page .layout-frame-53 { --border-bottom-width: 2px; --border-color: #193255; --border-left-width: 2px; --border-right-width: 2px; --border-style: solid; --border-top-width: 2px; flex-flow: column; flex: 1 0 0px; place-content: flex-start; align-items: flex-start; gap: 81px; width: 1px; height: 7px; padding: 16px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-46, .page .layout-frame-50, .page .layout-frame-54 { --border-bottom-width: 2px; --border-color: #193255; --border-left-width: 2px; --border-right-width: 2px; --border-style: solid; --border-top-width: 2px; will-change: var(--type-will-change-override,transform); border-radius: 12px; flex-flow: column; flex: 1 0 0px; place-content: flex-start; align-items: flex-start; gap: 81px; width: 1px; height: 7px; padding: 16px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-47, .page .layout-frame-51, .page .layout-frame-55 { --border-bottom-width: 2px; --border-color: #193255; --border-left-width: 2px; --border-right-width: 2px; --border-style: solid; --border-top-width: 2px; will-change: var(--type-will-change-override,transform); border-radius: 18px; flex-flow: column; flex: 1 0 0px; place-content: flex-start; align-items: flex-start; gap: 81px; width: 1px; height: 7px; padding: 16px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-48, .page .layout-frame-52, .page .layout-frame-56 { --border-bottom-width: 2px; --border-color: #193255; --border-left-width: 2px; --border-right-width: 2px; --border-style: solid; --border-top-width: 2px; will-change: var(--type-will-change-override,transform); border-radius: 106px; flex-flow: column; flex: 1 0 0px; place-content: flex-start; align-items: flex-start; gap: 81px; width: 1px; height: 7px; padding: 16px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-wrapper-5, .page .layout-wrapper-7 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 64px; width: 100%; max-width: 1280px; height: min-content; padding: 27px 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-content-7, .page .layout-content-9, .page .layout-content-12, .page .layout-content-14 { mix-blend-mode: multiply; will-change: var(--type-will-change-override,transform); background: linear-gradient(143deg, rgba(237, 237, 237, 0) 43%, rgba(153, 153, 153, 0.23) 108%); border-radius: 69px; flex-flow: row; flex: 0 0 auto; place-content: flex-start center; align-items: flex-start; gap: 0px; width: 100%; height: min-content; padding: 50px; display: flex; position: relative; overflow: hidden; box-shadow: rgba(0, 0, 0, 0.22) -9px 10px 16px; }
+.page .layout-about-4, .page .layout-about-5, .page .layout-about-6, .page .layout-about-7 { flex-flow: column wrap; flex: 2 0 0px; place-content: flex-start; align-items: flex-start; gap: 62px; width: 1px; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-frame-wrap-3, .page .layout-frame-wrap-4, .page .layout-frame-wrap-5, .page .layout-frame-wrap-6 { flex: 0 0 auto; width: 190px; height: 178px; position: relative; }
+.page .layout-frame-60, .page .layout-frame-62, .page .layout-container-12, .page .layout-frame-80 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-container-13 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 41px; width: 100%; height: min-content; padding: 120px 60px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-content-11 { flex-flow: row; flex: 0 0 auto; place-content: flex-start center; align-items: flex-start; gap: 35px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-64, .page .layout-frame-68, .page .layout-frame-72 { --border-bottom-width: 2px; --border-color: #193255; --border-left-width: 2px; --border-right-width: 2px; --border-style: solid; --border-top-width: 2px; flex-flow: column; flex: 1 0 0px; place-content: flex-start; align-items: flex-start; gap: 70px; width: 1px; height: 82px; padding: 16px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-65, .page .layout-frame-69, .page .layout-frame-73 { --border-bottom-width: 2px; --border-color: #193255; --border-left-width: 2px; --border-right-width: 2px; --border-style: solid; --border-top-width: 2px; will-change: var(--type-will-change-override,transform); border-radius: 19px; flex-flow: column; flex: 1 0 0px; place-content: flex-start; align-items: flex-start; gap: 70px; width: 1px; height: 82px; padding: 16px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-66, .page .layout-frame-70, .page .layout-frame-74 { --border-bottom-width: 2px; --border-color: #193255; --border-left-width: 2px; --border-right-width: 2px; --border-style: solid; --border-top-width: 2px; will-change: var(--type-will-change-override,transform); border-radius: 32px; flex-flow: column; flex: 1 0 0px; place-content: flex-start; align-items: flex-start; gap: 70px; width: 1px; height: 82px; padding: 16px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-67, .page .layout-frame-71, .page .layout-frame-75 { --border-bottom-width: 2px; --border-color: #193255; --border-left-width: 2px; --border-right-width: 2px; --border-style: solid; --border-top-width: 2px; will-change: var(--type-will-change-override,transform); border-radius: 106px; flex-flow: column; flex: 1 0 0px; place-content: flex-start; align-items: flex-start; gap: 70px; width: 1px; height: 82px; padding: 16px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-container-14 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 58px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-78 { flex-flow: column; flex: 0 0 auto; place-content: flex-start center; align-items: flex-start; gap: 10px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-79 { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 0 0 auto; width: 211px; height: auto; position: relative; }
+.page .layout-frame-82 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 62px; width: 100%; height: min-content; padding: 60px 0px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-83 { flex-flow: column; flex: 0 0 auto; place-content: flex-start center; align-items: flex-start; gap: 64px; width: 100%; max-width: 1280px; height: min-content; padding: 0px 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-banner-5 { mix-blend-mode: darken; flex: 1 0 0px; width: 1px; max-width: 1536px; height: 472px; position: relative; }
+.page .layout-banner-6 { mix-blend-mode: darken; flex: 1 0 0px; width: 1px; max-width: 1536px; height: 471px; position: relative; }
+.page .layout-frame-87, .page .layout-frame-89 { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 62px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-88 { flex-flow: row; flex: 1 0 0px; place-content: center; align-items: center; gap: 41px; width: 1px; max-width: 1280px; height: min-content; padding: 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-banner-7, .page .layout-banner-8, .page .layout-banner-9 { filter: drop-shadow(rgba(0, 0, 0, 0.25) -6px 9px 8px); mix-blend-mode: darken; flex: 1 0 0px; width: 1px; max-width: 1536px; height: 535px; position: relative; }
+.page .layout-frame-90 { flex-flow: column; flex: 1 0 0px; place-content: center; align-items: center; gap: 64px; width: 1px; max-width: 1280px; height: min-content; padding: 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-banner-10 { mix-blend-mode: darken; flex: 0 0 auto; width: 100%; max-width: 1536px; height: 647px; position: relative; }
+.page .layout-frame-93 { mix-blend-mode: multiply; background-color: rgb(237, 237, 237); flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-banner-11 { mix-blend-mode: darken; flex: 0 0 auto; width: 304px; max-width: 1536px; height: 195px; position: relative; }
+.page .layout-banner-12 { mix-blend-mode: darken; flex: 0 0 auto; width: 781px; max-width: 1536px; height: 203px; position: relative; }
+.page .layout-banner-13 { mix-blend-mode: darken; flex: 1 0 0px; width: 1px; max-width: 1536px; height: 539px; position: relative; }
+.page .layout-banner-14 { mix-blend-mode: darken; flex: 1 0 0px; width: 1px; max-width: 1536px; height: 537px; position: relative; }
+.page .layout-frame-95 { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 64px; width: 100%; height: min-content; padding: 60px 0px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-96 { flex-flow: column; flex: 1 0 0px; place-content: center; align-items: center; gap: 64px; width: 1px; max-width: 1280px; height: min-content; padding: 0px 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-wrap-7 { flex: 0 0 auto; width: 1160px; height: 769px; position: relative; }
+.page .layout-banner-15 { border-radius: 24px; flex: 0 0 auto; width: 100%; max-width: 1536px; height: 670px; position: relative; }
+.page .layout-banner-16 { border-radius: 24px; flex: 0 0 auto; width: 100%; height: 365px; position: relative; }
+.page .layout-banner-17 { border-radius: 24px; flex: 0 0 auto; width: 100%; height: 174px; position: relative; }
+.page .layout-frame-99 { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 60px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-frame-100 { flex-flow: row; flex: 1 0 0px; place-content: center; align-items: center; gap: 42px; width: 1px; max-width: 1280px; height: 770px; padding: 0px 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-banner-18 { border-radius: 24px; flex: 1 0 0px; width: 1px; max-width: 1536px; height: 765px; position: relative; }
+.page .layout-container-15 { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: 100%; height: min-content; padding: 0px 0px 30px; display: flex; position: relative; overflow: hidden; }
+.page .layout-content-17 { --type-paragraph-spacing: 32px; white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 0 0 auto; width: 598px; height: auto; position: relative; }
+.page .layout-footer { background-color: var(--90gu56,var(--1luzpls)); flex-flow: column; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 0px; width: 100%; height: min-content; padding: 0px 50px 50px; display: flex; position: relative; overflow: visible; }
+.page .layout-wrapper-9 { border-radius: 36px; flex-flow: column; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 64px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.page .layout-container-17 { background: linear-gradient(180deg, #c9c9c900 23.0398%, var(--swatch-18,#c9c9c970) 100%); will-change: var(--type-will-change-override,transform); border-radius: 36px; flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 84px; width: 100%; height: min-content; padding: 120px 60px; display: flex; position: relative; overflow: hidden; }
+.page .layout-cta-links { flex-flow: column; flex: 0 0 auto; place-content: center; align-items: center; gap: 64px; width: 100%; max-width: 1280px; height: min-content; padding: 0px 60px; display: flex; position: relative; overflow: visible; }
+.page .layout-social-media { flex-flow: wrap; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 32px; width: 100%; max-width: 1280px; height: min-content; padding: 0px 60px; display: flex; position: relative; overflow: visible; }
+.page .layout-frame-104, .page .layout-frame-106, .page .layout-frame-107, .page .layout-frame-108 { --border-bottom-width: 1px; --border-color: #11101133; --border-left-width: 0px; --border-right-width: 0px; --border-style: solid; --border-top-width: 0px; flex-flow: row; flex: 1 0 0px; place-content: center space-between; align-items: center; width: 1px; min-width: 256px; height: min-content; padding: 0px 0px 16px; text-decoration: none; display: flex; position: relative; overflow: visible; }
+.page .layout-name, .page .layout-name-2, .page .layout-name-3, .page .layout-name-4 { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 7px; width: min-content; height: min-content; padding: 8px 0px; display: flex; position: relative; overflow: hidden; }
+.page .layout-icon, .page .layout-icon-3, .page .layout-icon-5, .page .layout-icon-7 { flex: 0 0 auto; width: 32px; height: 33px; position: relative; }
+.page .layout-arrow-right, .page .layout-arrow-right-2, .page .layout-arrow-right-3, .page .layout-arrow-right-4 { aspect-ratio: 1 / 1; height: var(--type-aspect-ratio-supported,24px); flex: 0 0 auto; gap: 0px; width: 24px; position: relative; overflow: hidden; }
+.page .layout-icon-2, .page .layout-icon-4, .page .layout-icon-6, .page .layout-icon-8 { flex: 0 0 auto; position: absolute; inset: 4px 6px 7px 4px; }
+.page .layout-copyright { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 32px; width: 100%; max-width: 1280px; height: min-content; padding: 0px 60px; text-decoration: none; display: flex; position: relative; overflow: visible; }
+@supports (color:color(display-p3 1 1 1)) {
+  .page .layout-footer { --90gu56: var(--g7eu9k); }
+}
+.layout-frame .layout-type:not(.rich-text-wrapper), .layout-frame .layout-type.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 48px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 400; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 400; --type-letter-spacing: -.02em; --type-line-height: 120%; --type-paragraph-spacing: 20px; --type-text-alignment: start; --type-text-color: var(--swatch-3,#111011); --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+@media (max-width: 1535px) and (min-width: 1280px) {
+  .layout-frame .layout-type:not(.rich-text-wrapper), .layout-frame .layout-type.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 48px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 400; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 400; --type-letter-spacing: -.02em; --type-line-height: 120%; --type-paragraph-spacing: 20px; --type-text-alignment: start; --type-text-color: var(--swatch-3,#111011); --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 1279px) and (min-width: 768px) {
+  .layout-frame .layout-type:not(.rich-text-wrapper), .layout-frame .layout-type.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 40px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 400; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 400; --type-letter-spacing: -.02em; --type-line-height: 120%; --type-paragraph-spacing: 20px; --type-text-alignment: start; --type-text-color: var(--swatch-3,#111011); --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 767px) and (min-width: 0) {
+  .layout-frame .layout-type:not(.rich-text-wrapper), .layout-frame .layout-type.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 19px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 400; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 400; --type-letter-spacing: -.02em; --type-line-height: 120%; --type-paragraph-spacing: 20px; --type-text-alignment: start; --type-text-color: var(--swatch-3,#111011); --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 1535px) and (min-width: 920px) {
+  .layout-frame-2 .layout-type-2:not(.rich-text-wrapper), .layout-frame-2 .layout-type-2.rich-text-wrapper h2 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-family-bold: "Lora", "Lora Placeholder", serif; --type-font-family-bold-italic: "Lora", "Lora Placeholder", serif; --type-font-family-italic: "Lora", "Lora Placeholder", serif; --type-font-open-type-features: normal; --type-font-size: 58px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 400; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 400; --type-letter-spacing: -.04em; --type-line-height: 120%; --type-paragraph-spacing: 40px; --type-text-alignment: start; --type-text-color: #111011; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 919px) and (min-width: 768px) {
+  .layout-frame-2 .layout-type-2:not(.rich-text-wrapper), .layout-frame-2 .layout-type-2.rich-text-wrapper h2 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-family-bold: "Lora", "Lora Placeholder", serif; --type-font-family-bold-italic: "Lora", "Lora Placeholder", serif; --type-font-family-italic: "Lora", "Lora Placeholder", serif; --type-font-open-type-features: normal; --type-font-size: 36px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 400; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 400; --type-letter-spacing: -.04em; --type-line-height: 120%; --type-paragraph-spacing: 40px; --type-text-alignment: start; --type-text-color: #111011; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 767px) and (min-width: 0) {
+  .layout-frame-2 .layout-type-2:not(.rich-text-wrapper), .layout-frame-2 .layout-type-2.rich-text-wrapper h2 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-family-bold: "Lora", "Lora Placeholder", serif; --type-font-family-bold-italic: "Lora", "Lora Placeholder", serif; --type-font-family-italic: "Lora", "Lora Placeholder", serif; --type-font-open-type-features: normal; --type-font-size: 20px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 400; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 400; --type-letter-spacing: -.04em; --type-line-height: 120%; --type-paragraph-spacing: 40px; --type-text-alignment: start; --type-text-color: #111011; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+.layout-frame-3 .layout-type-3:not(.rich-text-wrapper), .layout-frame-3 .layout-type-3.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 24px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 500; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 500; --type-letter-spacing: 0em; --type-line-height: 150%; --type-paragraph-spacing: 20px; --type-text-alignment: left; --type-text-color: #000; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+@media (max-width: 1535px) and (min-width: 1200px) {
+  .layout-frame-3 .layout-type-3:not(.rich-text-wrapper), .layout-frame-3 .layout-type-3.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 19px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 500; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 500; --type-letter-spacing: 0em; --type-line-height: 150%; --type-paragraph-spacing: 20px; --type-text-alignment: left; --type-text-color: #000; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 1199px) and (min-width: 768px) {
+  .layout-frame-3 .layout-type-3:not(.rich-text-wrapper), .layout-frame-3 .layout-type-3.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 19px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 500; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 500; --type-letter-spacing: 0em; --type-line-height: 150%; --type-paragraph-spacing: 20px; --type-text-alignment: left; --type-text-color: #000; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 767px) and (min-width: 0) {
+  .layout-frame-3 .layout-type-3:not(.rich-text-wrapper), .layout-frame-3 .layout-type-3.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 13px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 500; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 500; --type-letter-spacing: 0em; --type-line-height: 150%; --type-paragraph-spacing: 20px; --type-text-alignment: left; --type-text-color: #000; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+.page [data-border="true"]::after { content: ""; border-width: var(--border-top-width,0) var(--border-right-width,0) var(--border-bottom-width,0) var(--border-left-width,0); border-color: var(--border-color,none); border-style: var(--border-style,none); box-sizing: border-box; border-radius: inherit; pointer-events: none; width: 100%; height: 100%; position: absolute; top: 0px; left: 0px; }
+@media (min-width: 1200px) and (max-width: 1535.98px) {
+  .page.layout-frame-4 { width: 1200px; }
+  .page .layout-hero-section, .page .layout-wrapper-7 { order: 0; }
+  .page .layout-container { order: 1; padding: 0px 50px 120px; }
+  .page .layout-images { order: 2; padding: 60px 50px 80px; }
+  .page .layout-card-txt, .page .layout-card-txt-4 { width: 366px; height: 452px; }
+  .page .layout-image, .page .layout-image-2, .page .layout-image-3, .page .layout-image-4 { width: 224px; height: 333px; }
+  .page .layout-card-txt-2, .page .layout-card-txt-3 { width: 224px; height: 452px; }
+  .page .layout-container-7 { order: 3; padding: 120px 50px 0px; }
+  .page .layout-frame-32 { width: 376px; height: 423px; bottom: -271px; left: 50px; }
+  .page .layout-wrapper-2 { bottom: unset; width: 40%; height: min-content; min-height: 801px; }
+  .page .layout-frame-34 { gap: 42px; }
+  .page .layout-frame-37 { width: 574px; height: 240px; }
+  .page .layout-frame-wrap, .page .layout-frame-wrap-2 { width: 288px; height: 253px; }
+  .page .layout-frame-40 { order: 4; padding: 120px 50px 60px; }
+  .page .layout-banner-2, .page .layout-banner-3, .page .layout-banner-4, .page .layout-banner-15, .page .layout-banner-18 { max-width: unset; }
+  .page .layout-container-12 { order: 5; padding: 0px 50px; }
+  .page .layout-container-13 { padding: 0px 60px; }
+  .page .layout-frame-64, .page .layout-frame-67, .page .layout-frame-68, .page .layout-frame-71, .page .layout-frame-72, .page .layout-frame-75 { height: 50px; }
+  .page .layout-frame-65, .page .layout-frame-69, .page .layout-frame-73 { border-radius: 12px; height: 50px; }
+  .page .layout-frame-66, .page .layout-frame-70, .page .layout-frame-74 { border-radius: 18px; height: 50px; }
+  .page .layout-container-14 { order: 6; padding: 58px 50px; }
+  .page .layout-frame-82 { order: 7; padding: 60px 50px 0px; }
+  .page .layout-banner-5, .page .layout-banner-7, .page .layout-banner-13, .page .layout-banner-14 { height: 396px; max-width: unset; }
+  .page .layout-banner-6, .page .layout-banner-8, .page .layout-banner-9 { height: 399px; max-width: unset; }
+  .page .layout-frame-87 { order: 8; padding: 0px 50px; }
+  .page .layout-frame-89 { order: 9; padding: 0px 50px; }
+  .page .layout-banner-10 { height: 540px; max-width: unset; }
+  .page .layout-banner-11 { height: 172px; max-width: unset; flex: 304 0 0px; width: 1px; }
+  .page .layout-banner-12 { height: 172px; max-width: unset; flex: 781 0 0px; width: 1px; }
+  .page .layout-frame-94 { padding: 60px 0px 0px; }
+  .page .layout-frame-95 { order: 10; padding: 60px 50px 0px; }
+  .page .layout-frame-wrap-7 { width: 100%; height: 554px; }
+  .page .layout-frame-99 { order: 11; padding: 60px 50px; }
+  .page .layout-container-15 { order: 12; padding: 0px 50px 30px; }
+  .page .layout-footer { order: 13; }
+}
+@media (min-width: 768px) and (max-width: 1199.98px) {
+  .page.layout-frame-4 { width: 768px; }
+  .page .layout-hero-section, .page .layout-content-3, .page .layout-wrapper-5, .page .layout-content-13, .page .layout-content-15, .page .layout-content-17 { order: 0; }
+  .page .layout-wrapper-filled { gap: 48px; }
+  .page .layout-supporting-text { flex: 1 0 0px; width: 1px; }
+  .page .layout-banner { height: 345px; }
+  .page .layout-container { order: 1; padding: 0px 50px 60px; }
+  .page .layout-wrapper, .page .layout-about-3, .page .layout-wrapper-3, .page .layout-wrapper-7 { max-width: unset; }
+  .page .layout-content-2, .page .layout-content-4, .page .layout-content-5, .page .layout-content-12, .page .layout-content-14, .page .layout-content-16 { flex-direction: column; gap: 32px; }
+  .page .layout-about-2, .page .layout-text-3, .page .layout-frame-38, .page .layout-about-6, .page .layout-text-6, .page .layout-about-7, .page .layout-text-7 { flex: 0 0 auto; width: 100%; }
+  .page .layout-frame-8, .page .layout-frame-11 { white-space: pre; width: auto; }
+  .page .layout-images { order: 5; padding: 60px 50px 40px; }
+  .page .layout-card-txt, .page .layout-card-txt-2, .page .layout-card-txt-3, .page .layout-card-txt-4 { width: 126px; height: 283px; padding: 20px; }
+  .page .layout-image, .page .layout-image-2, .page .layout-image-3, .page .layout-image-4 { width: 126px; height: 209px; }
+  .page .layout-container-7 { order: 3; padding: 120px 50px 60px; }
+  .page .layout-wrapper-2 { max-width: unset; width: 11%; }
+  .page .layout-frame-33 { gap: 36px; }
+  .page .layout-frame-34 { flex: 0 0 auto; order: 0; gap: 46px; width: 100%; }
+  .page .layout-frame-37 { order: 1; width: 100%; height: 233px; }
+  .page .layout-frame-wrap-2 { width: 547px; }
+  .page .layout-frame-40 { order: 6; padding: 120px 50px 60px; }
+  .page .layout-banner-2 { height: 458px; max-width: unset; }
+  .page .layout-banner-3 { height: 216px; max-width: unset; }
+  .page .layout-banner-4 { height: 124px; max-width: unset; }
+  .page .layout-container-14 { order: 2; padding: 58px 50px; }
+  .page .layout-frame-82 { order: 7; padding: 0px 50px; }
+  .page .layout-banner-5 { height: 222px; max-width: unset; }
+  .page .layout-banner-6 { height: 219px; max-width: unset; }
+  .page .layout-frame-87 { order: 8; padding: 0px 50px; }
+  .page .layout-frame-88, .page .layout-frame-90 { padding: 40px 60px; }
+  .page .layout-banner-7, .page .layout-banner-8, .page .layout-banner-9 { height: 220px; max-width: unset; }
+  .page .layout-frame-89 { order: 9; padding: 0px 50px; }
+  .page .layout-banner-10 { height: 300px; max-width: unset; }
+  .page .layout-banner-11 { height: 92px; max-width: unset; flex: 304 0 0px; width: 1px; }
+  .page .layout-banner-12 { height: 93px; max-width: unset; flex: 781 0 0px; width: 1px; }
+  .page .layout-banner-13 { height: 247px; max-width: unset; }
+  .page .layout-banner-14 { height: 246px; max-width: unset; }
+  .page .layout-frame-95 { order: 10; padding: 60px 50px 0px; }
+  .page .layout-frame-wrap-7 { width: 100%; height: 335px; }
+  .page .layout-banner-15 { height: 315px; max-width: unset; }
+  .page .layout-container-15 { order: 12; padding: 30px 50px; }
+  .page .layout-text-8 { flex-direction: column; flex: 0 0 auto; align-content: flex-start; align-items: flex-start; width: 100%; }
+  .page .layout-footer { order: 13; }
+  .page .layout-container-17 { padding: 58px 60px 80px; }
+  .page .layout-cta-links, .page .layout-social-media { padding: 0px; }
+  .page .layout-frame-104, .page .layout-frame-106, .page .layout-frame-107, .page .layout-frame-108 { min-width: 160px; }
+}
+@media (max-width: 767.98px) {
+  .page.layout-frame-4 { width: 320px; }
+  .page .layout-hero-section { order: 0; padding: 20px 10px 50px; }
+  .page .layout-wrapper-filled, .page .layout-post { gap: 48px; }
+  .page .layout-hero-container, .page .layout-wrapper, .page .layout-frame-33, .page .layout-frame-41, .page .layout-frame-44, .page .layout-frame-83, .page .layout-wrapper-8 { padding: 0px 20px; }
+  .page .layout-supporting-text { flex: 1 0 0px; width: 1px; }
+  .page .layout-banner { height: 169px; }
+  .page .layout-container { order: 1; padding: 50px 10px 28px; }
+  .page .layout-content-2, .page .layout-content-4, .page .layout-content-5, .page .layout-content-16 { flex-direction: column; gap: 32px; }
+  .page .layout-about-2, .page .layout-text-3, .page .layout-frame-38, .page .layout-about-6, .page .layout-text-6, .page .layout-about-7, .page .layout-text-7, .page .layout-text-8 { flex: 0 0 auto; width: 100%; }
+  .page .layout-frame-7, .page .layout-frame-10, .page .layout-frame-13, .page .layout-company-size-2 { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; width: 100%; }
+  .page .layout-images { order: 5; padding: 0px 10px; }
+  .page .layout-container-3 { order: 1; }
+  .page .layout-images-4 { order: 0; }
+  .page .layout-container-7 { order: 3; padding: 50px 10px 0px; }
+  .page .layout-frame-34 { flex: 0 0 auto; gap: 32px; width: 100%; }
+  .page .layout-about-3 { max-width: unset; }
+  .page .layout-frame-37 { width: 100%; height: 111px; }
+  .page .layout-frame-wrap { width: 258px; height: 230px; }
+  .page .layout-frame-40 { order: 6; padding: 102px 10px 60px; }
+  .page .layout-banner-2 { height: 215px; max-width: unset; }
+  .page .layout-banner-3 { height: 98px; max-width: unset; }
+  .page .layout-banner-4 { height: 54px; max-width: unset; }
+  .page .layout-container-14 { order: 2; padding: 50px 10px 0px; }
+  .page .layout-wrapper-7 { padding: 27px 20px; }
+  .page .layout-content-12, .page .layout-content-14 { border-radius: 1px; flex-direction: column; gap: 32px; padding: 20px; box-shadow: rgba(0, 0, 0, 0.24) -4px 2px 6px; }
+  .page .layout-frame-79 { width: 100%; }
+  .page .layout-frame-82 { order: 7; padding: 0px 10px; }
+  .page .layout-banner-5, .page .layout-banner-6 { height: 112px; max-width: unset; }
+  .page .layout-frame-87 { flex-direction: column; order: 8; padding: 0px 10px; }
+  .page .layout-frame-88 { flex: 0 0 auto; gap: 20px; width: 100%; height: 7px; padding: 60px 20px; }
+  .page .layout-banner-7, .page .layout-banner-8, .page .layout-banner-9 { height: 102px; max-width: unset; }
+  .page .layout-frame-89 { flex-direction: column; order: 9; padding: 0px 10px; }
+  .page .layout-frame-90 { flex: 0 0 auto; width: 100%; padding: 60px 20px; }
+  .page .layout-banner-10 { height: 159px; max-width: unset; }
+  .page .layout-banner-11 { height: 43px; max-width: unset; flex: 304 0 0px; width: 1px; }
+  .page .layout-banner-12 { height: 43px; max-width: unset; flex: 781 0 0px; width: 1px; }
+  .page .layout-frame-94 { flex-direction: column; }
+  .page .layout-banner-13 { height: 233px; max-width: unset; flex: 0 0 auto; order: 1; width: 100%; }
+  .page .layout-banner-14 { height: 233px; max-width: unset; flex: 0 0 auto; order: 0; width: 100%; }
+  .page .layout-frame-95 { flex-direction: column; order: 10; padding: 0px 10px; }
+  .page .layout-frame-96 { flex: 0 0 auto; width: 100%; padding: 0px 20px; }
+  .page .layout-frame-wrap-7 { width: 100%; height: 169px; }
+  .page .layout-banner-15 { height: 144px; max-width: unset; }
+  .page .layout-container-15 { order: 12; padding: 50px 10px 30px; }
+  .page .layout-footer { order: 13; padding: 0px 10px 10px; }
+  .page .layout-wrapper-9 { border-radius: 24px; }
+  .page .layout-container-17 { padding: 80px 20px; }
+  .page .layout-cta-links, .page .layout-copyright { padding: 0px; }
+  .page .layout-social-media { flex-direction: column; padding: 0px; }
+  .page .layout-frame-104, .page .layout-frame-106, .page .layout-frame-107, .page .layout-frame-108 { min-width: unset; flex: 0 0 auto; width: 100%; }
+  .page .layout-footer-text { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 1 0 0px; width: 1px; }
+}
+.responsive { display: contents; }
+@supports (aspect-ratio:1) {
+  body { --type-aspect-ratio-supported: auto; }
+}
+@media (max-width: 2405px) and (min-width: 1200px) {
+  .layout-default .layout-type-4:not(.rich-text-wrapper), .layout-default .layout-type-4.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 13px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 500; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 500; --type-letter-spacing: 0em; --type-line-height: 2em; --type-paragraph-spacing: 20px; --type-text-alignment: start; --type-text-color: #333; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 1199px) and (min-width: 768px) {
+  .layout-default .layout-type-4:not(.rich-text-wrapper), .layout-default .layout-type-4.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 10px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 500; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 500; --type-letter-spacing: 0em; --type-line-height: 2em; --type-paragraph-spacing: 20px; --type-text-alignment: start; --type-text-color: #333; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 767px) and (min-width: 0) {
+  .layout-default .layout-type-4:not(.rich-text-wrapper), .layout-default .layout-type-4.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 8px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 500; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 500; --type-letter-spacing: 0em; --type-line-height: 2em; --type-paragraph-spacing: 20px; --type-text-alignment: start; --type-text-color: #333; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@supports (aspect-ratio:1) {
+  body { --type-aspect-ratio-supported: auto; }
+}
+@supports (aspect-ratio:1) {
+  body { --type-aspect-ratio-supported: auto; }
+}
+@supports (aspect-ratio:1) {
+  body { --type-aspect-ratio-supported: auto; }
+}
+.layout-frame-59 .layout-myah { width: 100px; height: 100px; position: relative; overflow: hidden; }
+.layout-frame-59 .layout-avatar { flex: 1 0 0px; width: 1px; height: 100%; position: relative; overflow: visible; }
+.layout-frame-59.layout-layout .layout-myah, .layout-frame-59.layout-layout-2 .layout-myah { width: 100px; height: 100px; }
+@supports (aspect-ratio:1) {
+  body { --type-aspect-ratio-supported: auto; }
+}
+.panel-layout.layout-default-2 { will-change: var(--type-will-change-override,transform); flex-flow: column; place-content: center flex-start; align-items: center; gap: 30px; width: 1160px; height: min-content; padding: 96px 0px; display: flex; position: relative; overflow: hidden; }
+.panel-layout .layout-frame-101 { flex-flow: row; flex: 0 0 auto; place-content: center; align-items: center; gap: 10px; width: min-content; height: min-content; padding: 0px; display: flex; position: relative; overflow: hidden; }
+.panel-layout .layout-frame-102 { flex: 0 0 auto; width: 32px; height: 32px; position: relative; }
+.panel-layout .layout-frame-103 { white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.panel-layout .layout-head { z-index: 1; flex-flow: column; flex: 0 0 auto; place-content: center flex-start; align-items: center; gap: 24px; width: 100%; height: min-content; padding: 0px; display: flex; position: relative; overflow: visible; }
+.panel-layout .layout-heading { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 0 0 auto; width: 636px; height: auto; position: relative; }
+.panel-layout .layout-frame-wrap-9 { flex: 0 0 auto; width: auto; height: auto; position: relative; }
+.panel-layout.layout-layout-3.layout-default-2 { width: 768px; }
+.panel-layout.layout-layout-3 .layout-frame-101 { will-change: var(--type-will-change-override,transform); }
+.panel-layout.layout-layout-3 .layout-heading, .panel-layout.layout-layout-4 .layout-heading { width: 100%; }
+.panel-layout.layout-layout-4.layout-default-2 { width: 320px; padding: 96px 24px; }
+.panel-layout.layout-layout-4 .layout-frame-101 { will-change: var(--type-will-change-override,transform); width: 100%; }
+.panel-layout.layout-layout-4 .layout-frame-103 { white-space: pre-wrap; word-break: break-word; overflow-wrap: break-word; flex: 1 0 0px; align-self: stretch; width: 1px; }
+.layout-default .layout-type-4:not(.rich-text-wrapper), .layout-default .layout-type-4.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 16px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 500; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 500; --type-letter-spacing: 0em; --type-line-height: 2em; --type-paragraph-spacing: 20px; --type-text-alignment: start; --type-text-color: #333; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+@media (max-width: 2405px) and (min-width: 1200px) {
+  .layout-default .layout-type-4:not(.rich-text-wrapper), .layout-default .layout-type-4.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 13px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 500; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 500; --type-letter-spacing: 0em; --type-line-height: 2em; --type-paragraph-spacing: 20px; --type-text-alignment: start; --type-text-color: #333; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 1199px) and (min-width: 768px) {
+  .layout-default .layout-type-4:not(.rich-text-wrapper), .layout-default .layout-type-4.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 10px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 500; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 500; --type-letter-spacing: 0em; --type-line-height: 2em; --type-paragraph-spacing: 20px; --type-text-alignment: start; --type-text-color: #333; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 767px) and (min-width: 0) {
+  .layout-default .layout-type-4:not(.rich-text-wrapper), .layout-default .layout-type-4.rich-text-wrapper p { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-bold-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-family-italic: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-open-type-features: normal; --type-font-size: 8px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 500; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 500; --type-letter-spacing: 0em; --type-line-height: 2em; --type-paragraph-spacing: 20px; --type-text-alignment: start; --type-text-color: #333; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+.layout-frame-2 .layout-type-2:not(.rich-text-wrapper), .layout-frame-2 .layout-type-2.rich-text-wrapper h2 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-family-bold: "Lora", "Lora Placeholder", serif; --type-font-family-bold-italic: "Lora", "Lora Placeholder", serif; --type-font-family-italic: "Lora", "Lora Placeholder", serif; --type-font-open-type-features: normal; --type-font-size: 52px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 400; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 400; --type-letter-spacing: -.04em; --type-line-height: 120%; --type-paragraph-spacing: 40px; --type-text-alignment: start; --type-text-color: #111011; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+@media (max-width: 1535px) and (min-width: 920px) {
+  .layout-frame-2 .layout-type-2:not(.rich-text-wrapper), .layout-frame-2 .layout-type-2.rich-text-wrapper h2 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-family-bold: "Lora", "Lora Placeholder", serif; --type-font-family-bold-italic: "Lora", "Lora Placeholder", serif; --type-font-family-italic: "Lora", "Lora Placeholder", serif; --type-font-open-type-features: normal; --type-font-size: 58px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 400; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 400; --type-letter-spacing: -.04em; --type-line-height: 120%; --type-paragraph-spacing: 40px; --type-text-alignment: start; --type-text-color: #111011; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 919px) and (min-width: 768px) {
+  .layout-frame-2 .layout-type-2:not(.rich-text-wrapper), .layout-frame-2 .layout-type-2.rich-text-wrapper h2 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-family-bold: "Lora", "Lora Placeholder", serif; --type-font-family-bold-italic: "Lora", "Lora Placeholder", serif; --type-font-family-italic: "Lora", "Lora Placeholder", serif; --type-font-open-type-features: normal; --type-font-size: 36px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 400; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 400; --type-letter-spacing: -.04em; --type-line-height: 120%; --type-paragraph-spacing: 40px; --type-text-alignment: start; --type-text-color: #111011; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@media (max-width: 767px) and (min-width: 0) {
+  .layout-frame-2 .layout-type-2:not(.rich-text-wrapper), .layout-frame-2 .layout-type-2.rich-text-wrapper h2 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-family-bold: "Lora", "Lora Placeholder", serif; --type-font-family-bold-italic: "Lora", "Lora Placeholder", serif; --type-font-family-italic: "Lora", "Lora Placeholder", serif; --type-font-open-type-features: normal; --type-font-size: 20px; --type-font-style: normal; --type-font-style-bold: normal; --type-font-style-bold-italic: italic; --type-font-style-italic: italic; --type-font-variation-axes: normal; --type-font-weight: 400; --type-font-weight-bold: 700; --type-font-weight-bold-italic: 700; --type-font-weight-italic: 400; --type-letter-spacing: -.04em; --type-line-height: 120%; --type-paragraph-spacing: 40px; --type-text-alignment: start; --type-text-color: #111011; --type-text-decoration: none; --type-text-stroke-color: initial; --type-text-stroke-width: initial; --type-text-transform: none; }
+}
+@supports (aspect-ratio:1) {
+  body { --type-aspect-ratio-supported: auto; }
+}
+.button-layout.layout-top-16 { display: block; }
+.button-layout.layout-top-15 { cursor: pointer; flex-flow: column; place-content: center; align-items: center; gap: 10px; width: min-content; height: min-content; padding: 20px 32px; text-decoration: none; display: flex; position: relative; overflow: visible; }
+.button-layout .layout-glow, .button-layout .layout-stroke { z-index: 0; flex: 0 0 auto; position: absolute; inset: 0px; overflow: visible; }
+.button-layout .layout-fill { z-index: 0; flex: 0 0 auto; position: absolute; inset: 2px; overflow: visible; }
+.button-layout .layout-text-9 { white-space: pre; flex: 0 0 auto; width: auto; height: auto; position: relative; }
+
+/* Layer details */
+#main .detail-1 { min-height: 100vh; width: auto; }
+#main .detail-2 { image-rendering: pixelated; flex-shrink: 0; background-size: 100% 100%; background-image: url("data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 xmlns:xlink=%22http://www.w3.org/1999/xlink%22 viewBox=%220 0 19 19%22><path d=%22M 9.5 0.085 L 11.45 4.011 L 15.606 2.191 L 14.436 6.385 L 18.856 7.523 L 15.113 10.023 L 17.727 13.585 L 13.164 13.222 L 12.749 17.543 L 9.5 14.485 L 6.251 17.543 L 5.836 13.222 L 1.273 13.585 L 3.887 10.023 L 0.144 7.523 L 4.564 6.385 L 3.394 2.191 L 7.55 4.011 Z%22 fill=%22rgb(169,232,194)%22></path></svg>"); }
+#main .detail-3 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 18px; --type-letter-spacing: 0.16em; --type-line-height: 1.5em; --type-text-color: rgb(51, 51, 51); --type-text-transform: uppercase; }
+#main .detail-4 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-size: 60px; --type-letter-spacing: -0.04em; --type-line-height: 120%; --type-text-alignment: center; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-5 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-size: 52px; --type-letter-spacing: -0.04em; --type-line-height: 120%; --type-text-alignment: center; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-6 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-size: 36px; --type-letter-spacing: -0.04em; --type-line-height: 120%; --type-text-alignment: center; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-7 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 24px; --type-line-height: 150%; --type-text-alignment: center; --type-text-color: rgba(0, 0, 0, 0.6); }
+#main .detail-8 { --type-text-color: rgba(0, 0, 0, 0.6); }
+#main .detail-9 { position: absolute; border-radius: inherit; corner-shape: inherit; inset: 0px; }
+#main .detail-10 { display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: cover; }
+#main .detail-11 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 20px; --type-font-weight: 500; --type-letter-spacing: -0.02em; --type-line-height: 150%; --type-text-alignment: left; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-12 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 18px; --type-font-weight: 500; --type-letter-spacing: -0.02em; --type-line-height: 150%; --type-text-alignment: left; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-13 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 22px; --type-font-weight: 500; --type-letter-spacing: -0.02em; --type-line-height: 150%; --type-text-alignment: left; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-14 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 14px; --type-font-weight: 500; --type-letter-spacing: -0.02em; --type-line-height: 150%; --type-text-alignment: left; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-15 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 20px; --type-line-height: 150%; --type-text-alignment: left; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-16 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 13px; --type-line-height: 150%; --type-text-alignment: left; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-17 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-line-height: 150%; --type-text-alignment: left; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-18 { --type-text-alignment: left; }
+#main .detail-19 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-size: 36px; --type-letter-spacing: -0.02em; --type-line-height: 120%; --type-text-alignment: left; --type-text-color: rgb(17, 16, 17); }
+#main .detail-20 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 20px; --type-line-height: 150%; --type-text-alignment: left; }
+#main .detail-21 { --type-text-alignment: left; --type-text-color: rgb(17, 16, 17); }
+#main .detail-22 { --type-text-alignment: left; --type-text-color: rgb(0, 0, 0); }
+#main .detail-23 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-size: 36px; --type-letter-spacing: -0.02em; --type-line-height: 160%; --type-text-alignment: left; --type-text-color: rgb(17, 16, 17); }
+#main .detail-24 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 20px; --type-line-height: 160%; --type-text-alignment: left; }
+#main .detail-25 { transform: perspective(1200px) translateY(32px); }
+#main .detail-26 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 24px; --type-font-weight: 500; --type-line-height: 150%; --type-text-alignment: left; --type-text-color: rgb(25, 50, 85); }
+#main .detail-27 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 13px; --type-font-weight: 500; --type-letter-spacing: -0.02em; --type-line-height: 120%; --type-text-color: rgb(25, 50, 85); }
+#main .detail-28 { display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: fill; }
+#main .detail-29 { transform: perspective(1200px) translateY(-32px); }
+#main .detail-30 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 24px; --type-font-weight: 500; --type-line-height: 150%; --type-text-alignment: left; --type-text-color: rgb(244, 181, 0); }
+#main .detail-31 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 13px; --type-font-weight: 500; --type-letter-spacing: -0.02em; --type-line-height: 120%; --type-text-color: rgb(244, 181, 0); }
+#main .detail-32 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 46px; --type-letter-spacing: 0px; --type-line-height: 120%; --type-text-alignment: center; --type-text-color: rgb(25, 50, 85); }
+#main .detail-33 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 46px; --type-letter-spacing: 0px; --type-line-height: 120%; --type-text-alignment: center; --type-text-color: rgb(244, 181, 0); }
+#main .detail-34 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-size: 36px; --type-letter-spacing: -0.02em; --type-line-height: 120%; --type-text-color: rgb(17, 16, 17); }
+#main .detail-35 { --type-text-color: rgb(0, 0, 0); }
+#main .detail-36 { display: block; width: 100%; height: 100%; border-radius: inherit; corner-shape: inherit; object-position: center center; object-fit: contain; }
+#main .detail-37 { cursor: auto; width: 100%; height: 100%; border-radius: 0px; display: block; object-fit: contain; background-color: rgba(0, 0, 0, 0); object-position: 50% 50%; }
+#main .detail-38 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-size: 52px; --type-letter-spacing: -0.04em; --type-line-height: 120%; --type-text-color: rgb(17, 16, 17); }
+#main .detail-39 { display: contents; }
+#main .detail-40 { display: flex; flex: 0 0 auto; background-color: rgb(255, 196, 12); height: 100%; width: 100%; flex-flow: row; place-content: center; align-items: center; padding: 0px; gap: 10px; border-radius: 60px; }
+#main .detail-41 { border-radius: 60px; }
+#main .detail-42 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-letter-spacing: -0.02em; --type-line-height: 150%; --type-text-alignment: left; }
+#main .detail-43 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-letter-spacing: -0.02em; --type-line-height: 150%; --type-text-alignment: left; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-44 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 24px; --type-font-weight: 500; --type-line-height: 150%; --type-text-alignment: left; }
+#main .detail-45 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-size: 36px; --type-letter-spacing: -0.02em; --type-line-height: 120%; --type-text-alignment: left; }
+#main .detail-46 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 19px; --type-font-weight: 500; --type-line-height: 150%; --type-text-alignment: left; }
+#main .detail-47 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 13px; --type-line-height: 150%; --type-text-alignment: left; }
+#main .detail-48 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-line-height: 150%; --type-text-alignment: left; }
+#main .detail-49 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 11px; --type-line-height: 150%; --type-text-alignment: center; }
+#main .detail-50 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 11px; --type-line-height: 150%; --type-text-alignment: center; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-51 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 13px; --type-font-weight: 500; --type-line-height: 150%; --type-text-alignment: left; }
+#main .detail-52 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 11px; --type-line-height: 150%; --type-text-alignment: left; }
+#main .detail-53 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 11px; --type-line-height: 150%; --type-text-alignment: left; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-54 { position: relative; width: 100%; height: 100%; border-radius: 42px; transform: unset; cursor: pointer; overflow: hidden; }
+#main .detail-55 { position: absolute; top: 0px; left: 0px; height: 100%; width: 100%; object-fit: cover; }
+#main .detail-56 { position: absolute; top: 0px; left: 0px; height: 100%; width: 100%; display: none; }
+#main .detail-57 { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 68px; height: 48px; padding: 0px; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; background: none; cursor: pointer; }
+#main .detail-58 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-size: 52px; --type-letter-spacing: -0.04em; --type-line-height: 120%; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-59 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 20px; --type-letter-spacing: -0.02em; --type-line-height: 150%; --type-text-alignment: left; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-60 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-size: 60px; --type-letter-spacing: -0.04em; --type-line-height: 120%; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-61 { --type-font-family: "Lora", "Lora Placeholder", serif; --type-font-size: 36px; --type-letter-spacing: -0.04em; --type-line-height: 120%; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-62 { background-color: var(--swatch-20, rgb(13, 50, 114)); width: 100%; border-radius: 256px; }
+#main .detail-63 { border-radius: 0px; }
+#main .detail-64 { border-radius: 6px; }
+#main .detail-65 { --extracted-r6o4lv: rgba(255, 255, 255, 0.7); }
+#main .detail-66 { --type-text-color: var(--extracted-r6o4lv, rgba(255, 255, 255, 0.7)); }
+#main .detail-67 { --extracted-1of0zx5: var(--swatch-2, rgb(249, 247, 246)); --type-paragraph-spacing: 30px; }
+#main .detail-68 { --type-text-alignment: center; --type-text-color: var(--extracted-1of0zx5, var(--swatch-2, rgb(249, 247, 246))); }
+#main .detail-69 { background-color: var(--swatch-3, rgb(17, 16, 17)); border-radius: 118px; }
+#main .detail-70 { background: radial-gradient(25% 50% at 50% 0%, rgb(0, 0, 0) 0%, rgba(0, 0, 0, 0) 100%); filter: blur(15px); border-radius: 72px; }
+#main .detail-71 { background: radial-gradient(20.7% 50% at 50% 0%, rgb(255, 255, 255) 0%, rgba(255, 255, 255, 0) 100%); border-radius: 72px; }
+#main .detail-72 { background-color: var(--swatch-3, rgb(17, 16, 17)); border-radius: 114px; }
+#main .detail-73 { --extracted-r6o4lv: var(--variable-reference-BrUi5h7tU-JKCbhNhnh); --type-link-text-color: rgb(0, 153, 255); --type-link-text-decoration: underline; --variable-reference-BrUi5h7tU-JKCbhNhnh: rgb(255, 255, 255); --variable-reference-Rb5OgUSWE-JKCbhNhnh: 18; }
+#main .detail-74 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: calc(var(--variable-reference-Rb5OgUSWE-JKCbhNhnh) * 1px); --type-font-weight: 500; --type-text-color: var(--extracted-r6o4lv, var(--variable-reference-BrUi5h7tU-JKCbhNhnh)); }
+#main .detail-75 { background-color: var(--swatch-20, rgb(13, 50, 114)); width: 100%; border-radius: 24px; }
+#main .detail-76 { border-radius: 24px; }
+#main .detail-77 { --extracted-1of0zx5: var(--swatch-2, rgb(249, 247, 246)); --type-paragraph-spacing: 30px; --extracted-r6o4lv: rgb(255, 255, 255); }
+#main .detail-78 { --type-font-family: "Lustria", "Lustria Placeholder", serif; --type-font-size: 32px; --type-line-height: 120%; --type-text-alignment: center; --type-text-color: var(--extracted-r6o4lv, rgb(255, 255, 255)); }
+#main .detail-79 { image-rendering: pixelated; flex-shrink: 0; fill: rgb(0, 0, 0); color: rgb(0, 0, 0); }
+#main .detail-80 { width: 100%; height: 100%; aspect-ratio: inherit; }
+#main .detail-81 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-font-size: 18px; --type-line-height: 150%; --type-text-alignment: center; --type-text-color: var(--swatch-3, rgb(17, 16, 17)); }
+#main .detail-82 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-line-height: 120%; --type-text-color: rgba(17, 16, 17, 0.6); }
+#main .detail-83 { --type-font-family: "Satoshi", "Satoshi Placeholder", sans-serif; --type-line-height: 120%; --type-text-alignment: center; --type-text-color: rgba(17, 16, 17, 0.6); }
+html body { background: rgb(245, 238, 218); }
