@@ -3,6 +3,8 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SplitText } from 'gsap/SplitText';
+import families from '../assets/home-3d/family-prompts.jpg';
+import kinderlink from '../assets/home-3d/kinderlink.jpg';
 import yara from '../assets/home-3d/yara.jpg';
 import pillendar from '../assets/home-3d/pillendar.jpg';
 import embodied from '../assets/home-3d/embodied-shopping.jpg';
@@ -11,7 +13,7 @@ import zaya from '../assets/home-3d/zaya.jpg';
 import vibra from '../assets/home-3d/vibra-vision.jpg';
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
-const covers = [yara, pillendar, embodied, taskrabbite, zaya, vibra]; // same order as the page
+const covers = [families, yara, pillendar, embodied, kinderlink, taskrabbite, zaya, vibra]; // same order as the page
 const $ = s => document.querySelector(s);
 const { clamp, interpolate: mix } = gsap.utils;
 const smooth = (a, b, x) => { const t = clamp(0, 1, (x - a) / (b - a)); return t * t * (3 - 2 * t); };
@@ -153,20 +155,20 @@ async function start() {
     // Cards: orbit in the cage -> fly out around the title -> settle in their sections
     const settle = -box.top / vh;
     cards.forEach((c, i) => {
-      const m = c.mesh, th = i / 6 * Math.PI * 2, slot = place(c.slot);
+      const m = c.mesh, th = i / cards.length * Math.PI * 2, slot = place(c.slot);
       const fly = smooth(i * 0.06, 0.7 + i * 0.06, story.fly), land = smooth(0.02 + i * 0.02, 0.75, settle);
       a.set(Math.cos(th) * 0.42, 0.42 + (i % 3) * 0.52 + Math.sin(time * 0.9 + i * 2) * 0.05, Math.sin(th) * 0.42).applyMatrix4(cage.root.matrixWorld);
       qa.setFromEuler(e1.set(0.05, Math.sin(spin - th) * 0.7, Math.sin(time + i) * 0.06));
       let width = 0.74 * s;
 
       const narrow = vw < 800; // on phones the ring sways instead of turning, so the title stays clear
-      const ring = narrow ? th + 0.52 + Math.sin(time * 0.5) * 0.06 : th + 0.35 + time * 0.06;
-      const rx = Math.cos(ring) * W * (narrow ? 0.26 : 0.32), ry = Math.sin(ring) * H * (narrow ? 0.27 : 0.29) + (0.5 - (box.top + vh / 2) / vh) * H, rz = 2 + Math.sin(ring * 2) * 0.4;
+      const ring = narrow ? th + Math.PI / cards.length + Math.sin(time * 0.5) * 0.04 : th + 0.35 + time * 0.06;
+      const rx = Math.cos(ring) * W * (narrow ? 0.26 : 0.32), ry = Math.sin(ring) * H * (narrow ? 0.3 : 0.31) + (0.5 - (box.top + vh / 2) / vh) * H, rz = 2 + Math.sin(ring * 2) * 0.4;
       const arc = Math.sin(fly * Math.PI);
       a.set(mix(a.x, rx, fly), mix(a.y, ry, fly) + arc * H * 0.12, mix(a.z, rz, fly) + arc * 2.2);
       qb.setFromEuler(e1.set(look.y * -0.2, look.x * 0.3 - Math.cos(ring) * 0.35 + (1 - fly) * 2, Math.sin(ring * 1.3) * 0.12));
       qa.slerp(qb, fly);
-      width = mix(width, narrow ? W * 0.34 : Math.min(W * 0.17, H * 0.32), fly);
+      width = mix(width, narrow ? W * 0.3 : Math.min(W * 0.15, H * 0.29), fly);
 
       c.hover += ((c.over ? 1 : 0) - c.hover) * 0.1;
       a.set(mix(a.x, slot.x, land), mix(a.y, slot.y, land), mix(a.z, 0, land) + c.hover * land * 0.35);

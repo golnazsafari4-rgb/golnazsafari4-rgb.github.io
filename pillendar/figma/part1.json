@@ -1,0 +1,2748 @@
+{
+ "w": 430,
+ "h": 932,
+ "start": "321-3396",
+ "screens": {
+  "321-3396": {
+   "name": "Welcome",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "321-3396.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 932,
+     "to": "321-3630",
+     "do": "go",
+     "move": "slide-up",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Get started"
+    }
+   ],
+   "after": {
+    "ms": 2000,
+    "to": "321-3630",
+    "move": "slide-up",
+    "ms2": 600
+   }
+  },
+  "321-3630": {
+   "name": "Get started",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "321-3630.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 292,
+     "y": 746,
+     "w": 91,
+     "h": 40,
+     "to": "321-3669",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Log in"
+    },
+    {
+     "x": 21,
+     "y": 804,
+     "w": 389,
+     "h": 59,
+     "to": "321-3714",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Sign up"
+    }
+   ]
+  },
+  "321-3669": {
+   "name": "Log in",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "321-3669.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 36,
+     "y": 319,
+     "w": 351,
+     "h": 57,
+     "to": "415-7773",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Type your email or phone number",
+     "keep": true
+    },
+    {
+     "x": 36,
+     "y": 438,
+     "w": 351,
+     "h": 57,
+     "to": "415-7773",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Type your password",
+     "keep": true
+    },
+    {
+     "x": 288,
+     "y": 635,
+     "w": 93,
+     "h": 40,
+     "to": "321-3714",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Sign up"
+    }
+   ]
+  },
+  "415-7773": {
+   "name": "Log in, filled in",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "415-7773.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 288,
+     "y": 635,
+     "w": 93,
+     "h": 40,
+     "to": "321-3714",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Sign up"
+    },
+    {
+     "x": 21,
+     "y": 697,
+     "w": 389,
+     "h": 59,
+     "to": "266-4655",
+     "do": "go",
+     "move": "slide-right",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Log in"
+    },
+    {
+     "x": 21,
+     "y": 804,
+     "w": 389,
+     "h": 59,
+     "to": "266-4655",
+     "do": "go",
+     "move": "slide-right",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Continue with Google"
+    }
+   ]
+  },
+  "321-3714": {
+   "name": "Sign up",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "321-3714.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 38,
+     "y": 352,
+     "w": 352,
+     "h": 57,
+     "to": "415-7816",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Type your name",
+     "keep": true
+    },
+    {
+     "x": 38,
+     "y": 473,
+     "w": 352,
+     "h": 57,
+     "to": "415-7816",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Type your phone number",
+     "keep": true
+    },
+    {
+     "x": 38,
+     "y": 597,
+     "w": 352,
+     "h": 57,
+     "to": "415-7816",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Type your email",
+     "keep": true
+    },
+    {
+     "x": 292,
+     "y": 746,
+     "w": 91,
+     "h": 40,
+     "to": "321-3669",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Log in"
+    }
+   ]
+  },
+  "415-7816": {
+   "name": "Sign up, filled in",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "415-7816.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 292,
+     "y": 746,
+     "w": 91,
+     "h": 40,
+     "to": "321-3669",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Log in"
+    },
+    {
+     "x": 21,
+     "y": 804,
+     "w": 389,
+     "h": 59,
+     "to": "321-3784",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Continue",
+     "parts": [
+      {
+       "from": [
+        236,
+        880,
+        10,
+        10
+       ],
+       "to": [
+        185,
+        880,
+        10,
+        10
+       ],
+       "cover": "#ffffff"
+      },
+      {
+       "from": [
+        185,
+        880,
+        42,
+        10
+       ],
+       "to": [
+        204,
+        880,
+        42,
+        10
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    }
+   ]
+  },
+  "321-3784": {
+   "name": "Choose a password",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "321-3784.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 15,
+     "y": 79,
+     "w": 40,
+     "h": 40,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 38,
+     "y": 352,
+     "w": 352,
+     "h": 57,
+     "to": "415-7861",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Create your password",
+     "keep": true
+    },
+    {
+     "x": 38,
+     "y": 473,
+     "w": 352,
+     "h": 57,
+     "to": "415-7861",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Type your password again",
+     "keep": true
+    },
+    {
+     "x": 292,
+     "y": 746,
+     "w": 91,
+     "h": 40,
+     "to": "321-3669",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Log in"
+    }
+   ]
+  },
+  "415-7861": {
+   "name": "Password, filled in",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "415-7861.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 15,
+     "y": 79,
+     "w": 40,
+     "h": 40,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 292,
+     "y": 746,
+     "w": 91,
+     "h": 40,
+     "to": "321-3669",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Log in"
+    },
+    {
+     "x": 21,
+     "y": 804,
+     "w": 389,
+     "h": 59,
+     "to": "321-3847",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Continue"
+    }
+   ]
+  },
+  "321-3847": {
+   "name": "Welcome to Pillendar",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "321-3847.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 15,
+     "y": 79,
+     "w": 40,
+     "h": 40,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 21,
+     "y": 804,
+     "w": 389,
+     "h": 59,
+     "to": "321-3901",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Let's start",
+     "parts": [
+      {
+       "from": [
+        212,
+        881,
+        10,
+        10
+       ],
+       "to": [
+        165,
+        881,
+        10,
+        10
+       ],
+       "cover": "#ffffff"
+      },
+      {
+       "from": [
+        165,
+        881,
+        42,
+        10
+       ],
+       "to": [
+        180,
+        881,
+        42,
+        10
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    }
+   ]
+  },
+  "321-3901": {
+   "name": "About the pillbox",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "321-3901.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 15,
+     "y": 79,
+     "w": 40,
+     "h": 40,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 338,
+     "y": 76,
+     "w": 64,
+     "h": 44,
+     "to": "266-4655",
+     "do": "go",
+     "move": "slide-right",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Skip"
+    },
+    {
+     "x": 21,
+     "y": 804,
+     "w": 389,
+     "h": 59,
+     "to": "321-3954",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Continue",
+     "parts": [
+      {
+       "from": [
+        227,
+        881,
+        10,
+        10
+       ],
+       "to": [
+        180,
+        881,
+        10,
+        10
+       ],
+       "cover": "#ffffff"
+      },
+      {
+       "from": [
+        180,
+        881,
+        42,
+        10
+       ],
+       "to": [
+        195,
+        881,
+        42,
+        10
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    }
+   ]
+  },
+  "321-3954": {
+   "name": "About medication",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "321-3954.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 15,
+     "y": 79,
+     "w": 40,
+     "h": 40,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 338,
+     "y": 76,
+     "w": 64,
+     "h": 44,
+     "to": "266-4655",
+     "do": "go",
+     "move": "slide-right",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Skip"
+    },
+    {
+     "x": 21,
+     "y": 804,
+     "w": 389,
+     "h": 59,
+     "to": "321-4023",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Continue",
+     "parts": [
+      {
+       "from": [
+        242,
+        881,
+        10,
+        10
+       ],
+       "to": [
+        195,
+        881,
+        10,
+        10
+       ],
+       "cover": "#ffffff"
+      },
+      {
+       "from": [
+        195,
+        881,
+        42,
+        10
+       ],
+       "to": [
+        210,
+        881,
+        42,
+        10
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    }
+   ]
+  },
+  "321-4023": {
+   "name": "About family and friends",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "321-4023.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 15,
+     "y": 79,
+     "w": 40,
+     "h": 40,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 338,
+     "y": 76,
+     "w": 64,
+     "h": 44,
+     "to": "266-4655",
+     "do": "go",
+     "move": "slide-right",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Skip"
+    },
+    {
+     "x": 21,
+     "y": 804,
+     "w": 389,
+     "h": 59,
+     "to": "321-4096",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Continue",
+     "parts": [
+      {
+       "from": [
+        257,
+        881,
+        10,
+        10
+       ],
+       "to": [
+        210,
+        881,
+        10,
+        10
+       ],
+       "cover": "#ffffff"
+      },
+      {
+       "from": [
+        210,
+        881,
+        42,
+        10
+       ],
+       "to": [
+        225,
+        881,
+        42,
+        10
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    }
+   ]
+  },
+  "321-4096": {
+   "name": "About the calendar",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "321-4096.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 15,
+     "y": 79,
+     "w": 40,
+     "h": 40,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 21,
+     "y": 804,
+     "w": 389,
+     "h": 59,
+     "to": "266-4655",
+     "do": "go",
+     "move": "slide-right",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Completed!"
+    }
+   ]
+  },
+  "266-4655": {
+   "name": "Home",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "266-4655.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-home.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 367,
+     "y": 83,
+     "w": 41,
+     "h": 41,
+     "to": "280-5290",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Notifications"
+    },
+    {
+     "x": 72,
+     "y": 144,
+     "w": 287,
+     "h": 53,
+     "to": "266-4555",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Monthly calendar",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        78,
+        149,
+        104,
+        46
+       ],
+       "to": [
+        164,
+        150,
+        185,
+        46
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 68,
+     "y": 227,
+     "w": 285,
+     "h": 271,
+     "to": "289-3539",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Wednesday, March 18",
+     "keep": true
+    },
+    {
+     "x": 146,
+     "y": 597,
+     "w": 118,
+     "h": 40,
+     "to": "266-4655-missed",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Missed",
+     "keep": true
+    },
+    {
+     "x": 265,
+     "y": 597,
+     "w": 120,
+     "h": 40,
+     "to": "266-4655-taken",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Taken",
+     "keep": true
+    },
+    {
+     "x": 31,
+     "y": 648,
+     "w": 369,
+     "h": 41,
+     "to": "395-4960",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Morning Pills! details"
+    },
+    {
+     "x": 103,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "289-3539": {
+   "name": "Home, day card in green",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "289-3539.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-home.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 367,
+     "y": 83,
+     "w": 41,
+     "h": 41,
+     "to": "280-5290",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Notifications"
+    },
+    {
+     "x": 72,
+     "y": 144,
+     "w": 287,
+     "h": 53,
+     "to": "266-4555",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Monthly calendar",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        78,
+        149,
+        104,
+        46
+       ],
+       "to": [
+        164,
+        150,
+        185,
+        46
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 0,
+     "y": 227,
+     "w": 430,
+     "h": 271,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Wednesday, March 18",
+     "keep": true
+    },
+    {
+     "x": 146,
+     "y": 597,
+     "w": 118,
+     "h": 40,
+     "to": "289-3539-missed",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Missed",
+     "keep": true
+    },
+    {
+     "x": 265,
+     "y": 597,
+     "w": 120,
+     "h": 40,
+     "to": "289-3539-taken",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Taken",
+     "keep": true
+    },
+    {
+     "x": 31,
+     "y": 648,
+     "w": 369,
+     "h": 41,
+     "to": "395-4960",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Morning Pills! details"
+    },
+    {
+     "x": 103,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "266-4555": {
+   "name": "Home, monthly calendar",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "266-4555.webp",
+    "w": 430,
+    "h": 997
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-home.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 367,
+     "y": 83,
+     "w": 41,
+     "h": 41,
+     "to": "280-5290",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Notifications"
+    },
+    {
+     "x": 72,
+     "y": 144,
+     "w": 287,
+     "h": 53,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Daily",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        164,
+        150,
+        185,
+        46
+       ],
+       "to": [
+        78,
+        149,
+        104,
+        46
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 146,
+     "y": 658,
+     "w": 118,
+     "h": 40,
+     "to": "266-4555-missed",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Missed",
+     "keep": true
+    },
+    {
+     "x": 265,
+     "y": 658,
+     "w": 120,
+     "h": 40,
+     "to": "266-4555-taken",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Taken",
+     "keep": true
+    },
+    {
+     "x": 31,
+     "y": 709,
+     "w": 369,
+     "h": 41,
+     "to": "395-4960",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Morning Pills! details"
+    },
+    {
+     "x": 103,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "266-4655-missed": {
+   "name": "Home, missed pills",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "266-4655-missed.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-home.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 367,
+     "y": 83,
+     "w": 41,
+     "h": 41,
+     "to": "280-5290",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Notifications"
+    },
+    {
+     "x": 72,
+     "y": 144,
+     "w": 287,
+     "h": 53,
+     "to": "266-4555-missed",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Monthly calendar",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        78,
+        149,
+        104,
+        46
+       ],
+       "to": [
+        164,
+        150,
+        185,
+        46
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 68,
+     "y": 227,
+     "w": 285,
+     "h": 271,
+     "to": "289-3539-missed",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Wednesday, March 18",
+     "keep": true
+    },
+    {
+     "x": 15,
+     "y": 597,
+     "w": 130,
+     "h": 40,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Upcoming",
+     "keep": true
+    },
+    {
+     "x": 265,
+     "y": 597,
+     "w": 120,
+     "h": 40,
+     "to": "266-4655-taken",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Taken",
+     "keep": true
+    },
+    {
+     "x": 103,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "289-3539-missed": {
+   "name": "Home, day card in green, missed pills",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "289-3539-missed.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-home.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 367,
+     "y": 83,
+     "w": 41,
+     "h": 41,
+     "to": "280-5290",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Notifications"
+    },
+    {
+     "x": 72,
+     "y": 144,
+     "w": 287,
+     "h": 53,
+     "to": "266-4555-missed",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Monthly calendar",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        78,
+        149,
+        104,
+        46
+       ],
+       "to": [
+        164,
+        150,
+        185,
+        46
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 0,
+     "y": 227,
+     "w": 430,
+     "h": 271,
+     "to": "266-4655-missed",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Wednesday, March 18",
+     "keep": true
+    },
+    {
+     "x": 15,
+     "y": 597,
+     "w": 130,
+     "h": 40,
+     "to": "289-3539",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Upcoming",
+     "keep": true
+    },
+    {
+     "x": 265,
+     "y": 597,
+     "w": 120,
+     "h": 40,
+     "to": "289-3539-taken",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Taken",
+     "keep": true
+    },
+    {
+     "x": 103,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "266-4555-missed": {
+   "name": "Home, monthly calendar, missed pills",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "266-4555-missed.webp",
+    "w": 430,
+    "h": 997
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-home.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 367,
+     "y": 83,
+     "w": 41,
+     "h": 41,
+     "to": "280-5290",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Notifications"
+    },
+    {
+     "x": 72,
+     "y": 144,
+     "w": 287,
+     "h": 53,
+     "to": "266-4655-missed",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Daily",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        164,
+        150,
+        185,
+        46
+       ],
+       "to": [
+        78,
+        149,
+        104,
+        46
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 15,
+     "y": 658,
+     "w": 130,
+     "h": 40,
+     "to": "266-4555",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Upcoming",
+     "keep": true
+    },
+    {
+     "x": 265,
+     "y": 658,
+     "w": 120,
+     "h": 40,
+     "to": "266-4555-taken",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Taken",
+     "keep": true
+    },
+    {
+     "x": 103,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "266-4655-taken": {
+   "name": "Home, taken pills",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "266-4655-taken.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-home.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 367,
+     "y": 83,
+     "w": 41,
+     "h": 41,
+     "to": "280-5290",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Notifications"
+    },
+    {
+     "x": 72,
+     "y": 144,
+     "w": 287,
+     "h": 53,
+     "to": "266-4555-taken",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Monthly calendar",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        78,
+        149,
+        104,
+        46
+       ],
+       "to": [
+        164,
+        150,
+        185,
+        46
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 68,
+     "y": 227,
+     "w": 285,
+     "h": 271,
+     "to": "289-3539-taken",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Wednesday, March 18",
+     "keep": true
+    },
+    {
+     "x": 15,
+     "y": 597,
+     "w": 130,
+     "h": 40,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Upcoming",
+     "keep": true
+    },
+    {
+     "x": 146,
+     "y": 597,
+     "w": 118,
+     "h": 40,
+     "to": "266-4655-missed",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Missed",
+     "keep": true
+    },
+    {
+     "x": 103,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "289-3539-taken": {
+   "name": "Home, day card in green, taken pills",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "289-3539-taken.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-home.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 367,
+     "y": 83,
+     "w": 41,
+     "h": 41,
+     "to": "280-5290",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Notifications"
+    },
+    {
+     "x": 72,
+     "y": 144,
+     "w": 287,
+     "h": 53,
+     "to": "266-4555-taken",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Monthly calendar",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        78,
+        149,
+        104,
+        46
+       ],
+       "to": [
+        164,
+        150,
+        185,
+        46
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 0,
+     "y": 227,
+     "w": 430,
+     "h": 271,
+     "to": "266-4655-taken",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Wednesday, March 18",
+     "keep": true
+    },
+    {
+     "x": 15,
+     "y": 597,
+     "w": 130,
+     "h": 40,
+     "to": "289-3539",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Upcoming",
+     "keep": true
+    },
+    {
+     "x": 146,
+     "y": 597,
+     "w": 118,
+     "h": 40,
+     "to": "289-3539-missed",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Missed",
+     "keep": true
+    },
+    {
+     "x": 103,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "266-4555-taken": {
+   "name": "Home, monthly calendar, taken pills",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "266-4555-taken.webp",
+    "w": 430,
+    "h": 997
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-home.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 367,
+     "y": 83,
+     "w": 41,
+     "h": 41,
+     "to": "280-5290",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Notifications"
+    },
+    {
+     "x": 72,
+     "y": 144,
+     "w": 287,
+     "h": 53,
+     "to": "266-4655-taken",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Daily",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        164,
+        150,
+        185,
+        46
+       ],
+       "to": [
+        78,
+        149,
+        104,
+        46
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 15,
+     "y": 658,
+     "w": 130,
+     "h": 40,
+     "to": "266-4555",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Upcoming",
+     "keep": true
+    },
+    {
+     "x": 146,
+     "y": 658,
+     "w": 118,
+     "h": 40,
+     "to": "266-4555-missed",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 260,
+     "in": "scroll",
+     "label": "Missed",
+     "keep": true
+    },
+    {
+     "x": 103,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "280-5290": {
+   "name": "Notifications",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "280-5290.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-home.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 15,
+     "y": 79,
+     "w": 40,
+     "h": 40,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 367,
+     "y": 83,
+     "w": 41,
+     "h": 41,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Close notifications"
+    },
+    {
+     "x": 103,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "395-4960": {
+   "name": "Morning Pills! details",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "395-4960.webp",
+    "w": 430,
+    "h": 1012
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-meds.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 15,
+     "y": 93,
+     "w": 40,
+     "h": 40,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 353,
+     "y": 93,
+     "w": 52,
+     "h": 41,
+     "to": "312-3099",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Edit"
+    },
+    {
+     "x": 30,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "277-484": {
+   "name": "Meds, monthly history",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "277-484.webp",
+    "w": 430,
+    "h": 1286
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-meds.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 326,
+     "y": 291,
+     "w": 77,
+     "h": 41,
+     "to": "395-4960",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Morning Pills! details"
+    },
+    {
+     "x": 34,
+     "y": 417,
+     "w": 359,
+     "h": 41,
+     "to": "285-5588",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Add a pill"
+    },
+    {
+     "x": 94,
+     "y": 576,
+     "w": 239,
+     "h": 53,
+     "to": "280-3440",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Yearly",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        101,
+        582,
+        116,
+        46
+       ],
+       "to": [
+        215,
+        582,
+        109.5,
+        46
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 30,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "280-3440": {
+   "name": "Meds, yearly history",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "280-3440.webp",
+    "w": 430,
+    "h": 1286
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-meds.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 326,
+     "y": 291,
+     "w": 77,
+     "h": 41,
+     "to": "395-4960",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Morning Pills! details"
+    },
+    {
+     "x": 34,
+     "y": 417,
+     "w": 359,
+     "h": 41,
+     "to": "285-5588",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Add a pill"
+    },
+    {
+     "x": 94,
+     "y": 576,
+     "w": 239,
+     "h": 53,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Monthly",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        215,
+        582,
+        109.5,
+        46
+       ],
+       "to": [
+        101,
+        582,
+        116,
+        46
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 30,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 178,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "321-5264": {
+   "name": "Contacts",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "321-5264.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu-contacts.webp",
+     "x": 0,
+     "y": 811,
+     "w": 430,
+     "h": 121
+    }
+   ],
+   "taps": [
+    {
+     "x": 373,
+     "y": 86,
+     "w": 42,
+     "h": 40,
+     "to": "451-2660",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Chats"
+    },
+    {
+     "x": 30,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 103,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 255,
+     "y": 834,
+     "w": 72,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    },
+    {
+     "x": 331,
+     "y": 834,
+     "w": 70,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "451-2660": {
+   "name": "Chats",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "451-2660.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 15,
+     "y": 93,
+     "w": 40,
+     "h": 40,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 14,
+     "y": 342,
+     "w": 399,
+     "h": 79,
+     "to": "451-5300",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "LANDER (AI Assistant)"
+    }
+   ]
+  },
+  "451-5300": {
+   "name": "Chat with LANDER",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "451-5300.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 15,
+     "y": 93,
+     "w": 40,
+     "h": 40,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    }
+   ]
+  }
+ }
+}

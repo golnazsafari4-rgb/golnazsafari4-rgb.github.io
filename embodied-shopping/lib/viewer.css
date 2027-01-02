@@ -1,0 +1,10 @@
+.viewer { width:100vw; height:100dvh; max-width:none; max-height:none; margin:0; padding:0; border:0; background:var(--v-bg,#fde3dc); color:var(--v-ink,#1a2368); }
+.viewer[open] { display:grid; grid-template-rows:auto 1fr; }
+.v-bar { display:flex; align-items:center; gap:8px; padding:12px clamp(12px,3vw,32px); font:600 16px/1.3 var(--text); }
+.v-bar p { margin:0 auto 0 0; }
+.v-bar button { font:inherit; min-height:44px; padding:0 18px; border:2px solid currentColor; background:none; color:inherit; cursor:pointer; }
+.v-bar button:hover:not(:disabled) { background:var(--v-ink,#1a2368); color:var(--v-bg,#fde3dc); }
+.v-bar button:disabled { opacity:.35; cursor:default; }
+.v-pan { overflow:auto; display:grid; cursor:grab; touch-action:pan-x pan-y pinch-zoom; }
+.v-pan img { margin:auto; display:block; max-width:none; user-select:none; -webkit-user-drag:none; background:#fff; }
+@media (max-width:700px) { .v-bar { flex-wrap:wrap; } .v-bar p { width:100%; } .v-bar button { flex:1; } }

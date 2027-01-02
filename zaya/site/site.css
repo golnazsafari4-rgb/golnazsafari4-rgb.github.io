@@ -1,0 +1,43 @@
+
+@font-face { font-family:"Zaya Outfit"; src:url("../fonts/outfit-zaya.woff2") format("woff2"); font-weight:100 900; font-display:swap; } 
+.zs { position:absolute; inset:0; overflow:hidden; container-type:inline-size; background:#fff; contain:strict; -webkit-user-select:none; user-select:none; }
+.zs-in { --u:calc(100cqw / 1920); position:absolute; inset:0; }
+.zs-i { position:absolute; left:calc(var(--x) * var(--u)); top:calc(var(--y) * var(--u)); width:calc(var(--w) * var(--u)); height:calc(var(--h) * var(--u)); }
+.zs img.zs-i { display:block; max-width:none; margin:0; border:0; border-radius:0; object-fit:fill; }
+.zs-view { position:absolute; inset:0; overflow:hidden; scrollbar-width:none; outline:none; } .zs-view::-webkit-scrollbar { display:none; } .zs-active .zs-view { overflow-y:auto; } .zs-alone .zs-view { overscroll-behavior:contain; } .zs-alone .zs-view,.zs-alone .zs-deck { touch-action:none; } 
+.zs-page { position:relative; height:calc(10607 * var(--u)); overflow:clip; background:#fff; }
+.zs-head,.zs-s { pointer-events:none; } .zs-head > *,.zs-s > button { pointer-events:auto; }
+.zs-both .zs-pin { position:sticky; top:0; height:calc(1080 * var(--u)); overflow:hidden; } .zs-logo { position:absolute; inset:0; will-change:transform; }
+.zs-arc { display:block; overflow:visible; pointer-events:none; }
+
+
+.zs .zs-b { appearance:none; border:0; margin:0; padding:0; background:none; cursor:pointer; color:inherit; min-width:0; min-height:0; box-shadow:none; border-radius:calc(20 * var(--u)); -webkit-tap-highlight-color:transparent; pointer-events:auto; }
+.zs .zs-b:focus { outline:none; } .zs .zs-b:focus-visible { outline:max(2px,calc(5 * var(--u))) solid #1b3864; outline-offset:2px; } .zs .zs-foot:focus-visible { outline-color:#ffc40e; outline-offset:-3px; }
+.zs:not(.zs-alone):has(.zs-view:focus-visible)::after { content:""; position:absolute; inset:0; box-shadow:inset 0 0 0 max(2px,.3cqw) #1b3864; pointer-events:none; }
+.zs-soon { cursor:default; } .zs-head .zs-products::after { content:""; position:absolute; left:calc(10 * var(--u)); right:calc(10 * var(--u)); bottom:calc(3 * var(--u)); height:max(1px,calc(3 * var(--u))); background:#1b3864; transform:scaleX(0); transform-origin:0 50%; transition:transform .25s ease; }
+@media (hover:hover) { .zs-head .zs-b:hover::after { transform:none; } .zs-b:hover > .zs-arr { translate:calc(14 * var(--u)) 0; } .zs-prev:hover .zs-arr { translate:calc(-14 * var(--u)) 0; } .zs-read:hover,.zs-turn:hover { scale:1.04; } .zs-foot:hover { translate:0 calc(-10 * var(--u)); } .zs-chip:hover { scale:1.1; } }
+.zs-arr,.zs-read,.zs-turn,.zs-foot,.zs-chip { transition:translate .25s ease,scale .25s ease; }
+.zs-explore-btn:active,.zs-read:active,.zs-turn:active,.zs-step:active { scale:.97; }
+.zs-off .zs-arr { opacity:.25; }
+
+
+.zs-photo { overflow:hidden; border-radius:calc(54.5 * var(--u)); }
+
+
+.zs-band { overflow:hidden; pointer-events:none; } .zs-band i { background:repeat-x 0 0 / calc(1568 * var(--u)) 100%; animation:zs-band 30s linear infinite paused; } .zs-band-on .zs-band i { animation-play-state:running; will-change:transform; } @keyframes zs-band { to { transform:translateX(calc(-1568 * var(--u))); } }
+
+
+.zs-deck { touch-action:pan-y; cursor:grab; pointer-events:auto; } .zs .zs-read,.zs .zs-turn { pointer-events:inherit; } .zs-small { cursor:pointer; } .zs-hold { cursor:grabbing; } .zs-card { transform-origin:0 0; }
+.zs-face,.zs-small { background:#ffc40e; border-radius:calc(58 * var(--u)); } .zs-small { transform:scale(1.25); transform-origin:0 0; } .zs img.zs-ph { border-radius:calc(88 * var(--u)); }
+.zs-face { position:absolute; inset:0; backface-visibility:hidden; transform:perspective(calc(2600 * var(--u))) rotateY(0deg); transition:transform var(--turn,.75s) cubic-bezier(.45,0,.2,1); } .zs-rear { color:#fff; transform:perspective(calc(2600 * var(--u))) rotateY(-180deg); } .zs-rear::before { content:""; position:absolute; inset:calc(9 * var(--u)); border-radius:calc(49 * var(--u)); background:#1b3864; }
+.zs-turned .zs-front { transform:perspective(calc(2600 * var(--u))) rotateY(180deg); } .zs-turned .zs-rear { transform:perspective(calc(2600 * var(--u))) rotateY(0deg); } .zs-still .zs-face { transition:none; }
+.zs .zs-turn { border-radius:99px; background:#ffc40e; color:#1b3864; font:600 calc(31 * var(--u))/1 "Zaya Outfit",sans-serif; letter-spacing:.03em; } .zs .zs-turn:focus-visible { outline-color:#fff; } .zs-read::after,.zs-turn::after { content:""; position:absolute; inset:calc(-24 * var(--u)); } 
+.zs-how { margin:0; padding:0; list-style:none; counter-reset:step; display:grid; align-content:start; gap:calc(36 * var(--u)); font:430 calc(38 * var(--u))/calc(50 * var(--u)) "Zaya Outfit",sans-serif; letter-spacing:.012em; text-wrap:balance; } .zs-how li { counter-increment:step; position:relative; padding-left:calc(80 * var(--u)); }
+.zs-how li::before { content:counter(step); position:absolute; left:0; top:calc(-3 * var(--u)); box-sizing:border-box; width:calc(56 * var(--u)); height:calc(56 * var(--u)); border:calc(3.5 * var(--u)) solid #ffc40e; border-radius:50%; color:#ffc40e; font-weight:700; line-height:calc(49 * var(--u)); letter-spacing:0; text-align:center; } 
+
+
+.zs-chip { animation:zs-bob 4.6s ease-in-out infinite alternate paused; } .zs-chip:nth-of-type(2n) { animation-duration:5.6s; animation-direction:alternate-reverse; } .zs-chip:nth-of-type(3n) { animation-duration:6.4s; }
+@keyframes zs-bob { from { transform:translateY(calc(-5 * var(--u))) rotate(-1deg); } to { transform:translateY(calc(6 * var(--u))) rotate(1.2deg); } }
+.zs-chev { animation:zs-nod 1.6s ease-in-out infinite paused; } @keyframes zs-nod { 0%,100% { translate:0 0; } 50% { translate:0 calc(12 * var(--u)); } }
+.zs-run .zs-chip,.zs-run .zs-chev { animation-play-state:running; }
+.zs-still .zs-chip,.zs-still .zs-chev,.zs-still .zs-band i { animation:none; }

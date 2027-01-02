@@ -1,0 +1,6 @@
+/* Additions to styles/home-3d.css for the new homepage */
+.who { font-size:clamp(17px,1.35vw,22px); max-width:46ch; margin-top:clamp(16px,3vh,26px); }
+h1 { font-size:clamp(44px,min(6.2vw,10.6vh),104px); }
+.project p.fact { margin-top:16px; font-weight:500; }
+#family-prompts h3 { font-size:clamp(36px,4vw,68px); }
+.more { margin-top:28px; }

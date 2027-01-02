@@ -1,0 +1,1646 @@
+{
+ "w": 430,
+ "h": 932,
+ "start": "321-3396",
+ "screens": {
+  "285-5588": {
+   "name": "Add pills",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "285-5588.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 21,
+     "y": 485,
+     "w": 389,
+     "h": 59,
+     "to": "312-3099",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Add info manually"
+    },
+    {
+     "x": 21,
+     "y": 409,
+     "w": 389,
+     "h": 59,
+     "to": "280-4418",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Scan the QR code"
+    }
+   ]
+  },
+  "285-5588-again": {
+   "name": "Add pills",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "285-5588.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "go",
+     "move": "slide-right",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back",
+     "to": "277-484"
+    },
+    {
+     "x": 21,
+     "y": 485,
+     "w": 389,
+     "h": 59,
+     "to": "312-3099",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Add info manually"
+    },
+    {
+     "x": 21,
+     "y": 409,
+     "w": 389,
+     "h": 59,
+     "to": "280-4418",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Scan the QR code"
+    }
+   ]
+  },
+  "280-4418": {
+   "name": "Scan the QR code",
+   "bg": "#120a0a",
+   "scroll": {
+    "img": "280-4418.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 99,
+     "y": 368,
+     "w": 254,
+     "h": 256,
+     "to": "312-3099-scan",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Read the code"
+    }
+   ],
+   "after": {
+    "ms": 800,
+    "to": "312-3099-scan",
+    "move": "slide-left",
+    "ms2": 600
+   }
+  },
+  "312-3099": {
+   "name": "Pill details",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "312-3099.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 27,
+     "y": 796,
+     "w": 379,
+     "h": 57,
+     "to": "398-6526",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Confirm"
+    }
+   ]
+  },
+  "312-3099-scan": {
+   "name": "Pill details",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "312-3099.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "go",
+     "move": "slide-right",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back",
+     "to": "285-5588-again"
+    },
+    {
+     "x": 27,
+     "y": 796,
+     "w": 379,
+     "h": 57,
+     "to": "398-6526",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Confirm"
+    }
+   ]
+  },
+  "398-6526": {
+   "name": "Customize the pill",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "398-6526.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 27,
+     "y": 272,
+     "w": 379,
+     "h": 57,
+     "to": "312-3241",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Write a nickname"
+    }
+   ]
+  },
+  "312-3241": {
+   "name": "Customized pill",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "312-3241.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 27,
+     "y": 796,
+     "w": 379,
+     "h": 57,
+     "to": "312-3457",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Continue"
+    }
+   ]
+  },
+  "312-3457": {
+   "name": "Fill the pillbox and refill reminders",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "312-3457.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 27,
+     "y": 796,
+     "w": 379,
+     "h": 57,
+     "to": "312-3377",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Continue"
+    }
+   ]
+  },
+  "312-3377": {
+   "name": "Notifications and alarms",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "312-3377.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 27,
+     "y": 796,
+     "w": 379,
+     "h": 57,
+     "to": "312-3730",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Continue"
+    }
+   ]
+  },
+  "312-3730": {
+   "name": "Pills added",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "312-3730.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 27,
+     "y": 796,
+     "w": 379,
+     "h": 57,
+     "to": "277-484",
+     "do": "go",
+     "move": "slide-right",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Done"
+    }
+   ]
+  },
+  "333-936": {
+   "name": "Pillbox, refill",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "333-936.webp",
+    "w": 430,
+    "h": 1081
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu2-pillbox.webp",
+     "x": 0,
+     "y": 810,
+     "w": 430,
+     "h": 122
+    }
+   ],
+   "taps": [
+    {
+     "x": 277,
+     "y": 661,
+     "w": 121,
+     "h": 43,
+     "to": "371-4267",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Refill in 14 days",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        277,
+        668,
+        121,
+        29
+       ],
+       "to": [
+        269,
+        663,
+        129,
+        29
+       ],
+       "cover": "#ffffff"
+      },
+      {
+       "from": [
+        277,
+        710,
+        121,
+        29
+       ],
+       "to": [
+        269,
+        707,
+        129,
+        29
+       ],
+       "cover": "#ffffff"
+      },
+      {
+       "from": [
+        277,
+        751,
+        121,
+        29
+       ],
+       "to": [
+        269,
+        750,
+        129,
+        29
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 42,
+     "y": 847,
+     "w": 347,
+     "h": 54,
+     "to": "371-4267",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Continue",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        277,
+        668,
+        121,
+        29
+       ],
+       "to": [
+        269,
+        663,
+        129,
+        29
+       ],
+       "cover": "#ffffff"
+      },
+      {
+       "from": [
+        277,
+        710,
+        121,
+        29
+       ],
+       "to": [
+        269,
+        707,
+        129,
+        29
+       ],
+       "cover": "#ffffff"
+      },
+      {
+       "from": [
+        277,
+        751,
+        121,
+        29
+       ],
+       "to": [
+        269,
+        750,
+        129,
+        29
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 96,
+     "y": 174,
+     "w": 239,
+     "h": 53,
+     "to": "352-1033",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Portable",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        102,
+        180,
+        121,
+        42
+       ],
+       "to": [
+        206,
+        180,
+        121,
+        42
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 27,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 102,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 176,
+     "y": 834,
+     "w": 76,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 327,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ],
+   "after": {
+    "ms": 800,
+    "to": "371-4267",
+    "move": "dissolve",
+    "ms2": 600,
+    "keep": true,
+    "parts": [
+     {
+      "from": [
+       277,
+       668,
+       121,
+       29
+      ],
+      "to": [
+       269,
+       663,
+       129,
+       29
+      ],
+      "cover": "#ffffff"
+     },
+     {
+      "from": [
+       277,
+       710,
+       121,
+       29
+      ],
+      "to": [
+       269,
+       707,
+       129,
+       29
+      ],
+      "cover": "#ffffff"
+     },
+     {
+      "from": [
+       277,
+       751,
+       121,
+       29
+      ],
+      "to": [
+       269,
+       750,
+       129,
+       29
+      ],
+      "cover": "#ffffff"
+     }
+    ]
+   }
+  },
+  "371-4267": {
+   "name": "Pillbox, refilling required",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "371-4267.webp",
+    "w": 430,
+    "h": 1081
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu2-pillbox.webp",
+     "x": 0,
+     "y": 810,
+     "w": 430,
+     "h": 122
+    }
+   ],
+   "taps": [
+    {
+     "x": 269,
+     "y": 656,
+     "w": 129,
+     "h": 43,
+     "to": "371-4566",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Refilling required"
+    },
+    {
+     "x": 96,
+     "y": 174,
+     "w": 239,
+     "h": 53,
+     "to": "352-1033",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Portable",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        102,
+        180,
+        121,
+        42
+       ],
+       "to": [
+        206,
+        180,
+        121,
+        42
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 42,
+     "y": 847,
+     "w": 347,
+     "h": 54,
+     "to": "371-4566",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Continue"
+    },
+    {
+     "x": 27,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 102,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 176,
+     "y": 834,
+     "w": 76,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 327,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    },
+    {
+     "x": 252,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "371-4267",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    }
+   ]
+  },
+  "371-4566": {
+   "name": "Emptying the missed days",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "371-4566.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 41,
+     "y": 800,
+     "w": 347,
+     "h": 54,
+     "to": "371-4597",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Continue"
+    }
+   ]
+  },
+  "371-4597": {
+   "name": "Fill in Morning Pills with Water",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "371-4597.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 46,
+     "y": 800,
+     "w": 347,
+     "h": 54,
+     "to": "371-4857",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Continue"
+    },
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    }
+   ]
+  },
+  "371-4857": {
+   "name": "Morning Pills with Water refilled",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "371-4857.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 46,
+     "y": 800,
+     "w": 347,
+     "h": 54,
+     "to": "398-6612",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Continue"
+    },
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    }
+   ]
+  },
+  "398-6612": {
+   "name": "Fill in Morning Pills",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "398-6612.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 46,
+     "y": 800,
+     "w": 347,
+     "h": 54,
+     "to": "398-6672",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Continue"
+    },
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    }
+   ]
+  },
+  "398-6672": {
+   "name": "Morning Pills refilled",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "398-6672.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 46,
+     "y": 800,
+     "w": 347,
+     "h": 54,
+     "to": "398-7323",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Continue"
+    },
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    }
+   ]
+  },
+  "398-7323": {
+   "name": "Fill in After Lunch Pills",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "398-7323.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 46,
+     "y": 800,
+     "w": 347,
+     "h": 54,
+     "to": "398-7383",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Continue"
+    },
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    }
+   ]
+  },
+  "398-7383": {
+   "name": "After Lunch Pills refilled",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "398-7383.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 46,
+     "y": 800,
+     "w": 347,
+     "h": 54,
+     "to": "398-7560",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Continue"
+    },
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    }
+   ]
+  },
+  "398-7560": {
+   "name": "All pills refilled",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "398-7560.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 46,
+     "y": 800,
+     "w": 347,
+     "h": 54,
+     "to": "333-936",
+     "do": "go",
+     "move": "slide-right",
+     "ms": 600,
+     "in": "scroll",
+     "label": "Done"
+    },
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    }
+   ]
+  },
+  "352-1033": {
+   "name": "Pillbox, portable",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "352-1033.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu2-pillbox.webp",
+     "x": 0,
+     "y": 810,
+     "w": 430,
+     "h": 122
+    }
+   ],
+   "taps": [
+    {
+     "x": 29,
+     "y": 315,
+     "w": 371,
+     "h": 295,
+     "to": "372-1402",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Choose travel dates",
+     "keep": true
+    },
+    {
+     "x": 26,
+     "y": 741,
+     "w": 379,
+     "h": 57,
+     "to": "372-1402",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Duration",
+     "keep": true
+    },
+    {
+     "x": 96,
+     "y": 174,
+     "w": 239,
+     "h": 53,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Refill",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        206,
+        180,
+        121,
+        42
+       ],
+       "to": [
+        102,
+        180,
+        121,
+        42
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 27,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 102,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 176,
+     "y": 834,
+     "w": 76,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 327,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    }
+   ]
+  },
+  "372-1402": {
+   "name": "Pillbox, portable with travel dates",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "372-1402.webp",
+    "w": 430,
+    "h": 1081
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu2-pillbox.webp",
+     "x": 0,
+     "y": 810,
+     "w": 430,
+     "h": 122
+    }
+   ],
+   "taps": [
+    {
+     "x": 96,
+     "y": 174,
+     "w": 239,
+     "h": 53,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Refill",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        206,
+        180,
+        121,
+        42
+       ],
+       "to": [
+        102,
+        180,
+        121,
+        42
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 42,
+     "y": 847,
+     "w": 347,
+     "h": 54,
+     "to": "352-1584",
+     "do": "go",
+     "move": "slide-left",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Continue"
+    },
+    {
+     "x": 27,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 102,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 176,
+     "y": 834,
+     "w": 76,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 327,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    },
+    {
+     "x": 252,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "372-1402",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    }
+   ]
+  },
+  "352-1584": {
+   "name": "Refill process, suggested shape",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "352-1584.webp",
+    "w": 430,
+    "h": 932
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu2-pillbox.webp",
+     "x": 0,
+     "y": 810,
+     "w": 430,
+     "h": 122
+    }
+   ],
+   "taps": [
+    {
+     "x": 27,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 102,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 176,
+     "y": 834,
+     "w": 76,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 327,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Profile"
+    },
+    {
+     "x": 13,
+     "y": 74,
+     "w": 50,
+     "h": 50,
+     "do": "back",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Back"
+    },
+    {
+     "x": 20,
+     "y": 725,
+     "w": 389,
+     "h": 59,
+     "to": "352-1033",
+     "do": "go",
+     "move": "slide-right",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Completed"
+    }
+   ]
+  },
+  "329-5529": {
+   "name": "Profile with pulse",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "329-5529.webp",
+    "w": 430,
+    "h": 1475
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu2-profile.webp",
+     "x": 0,
+     "y": 810,
+     "w": 430,
+     "h": 122
+    }
+   ],
+   "taps": [
+    {
+     "x": 109,
+     "y": 978,
+     "w": 196,
+     "h": 53,
+     "to": "428-2607",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Pills",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        114,
+        984,
+        99,
+        42
+       ],
+       "to": [
+        199.5,
+        984,
+        99,
+        42
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 27,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 102,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 176,
+     "y": 834,
+     "w": 76,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 252,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    }
+   ]
+  },
+  "428-2607": {
+   "name": "Profile with pills",
+   "bg": "#ffffff",
+   "scroll": {
+    "img": "428-2607.webp",
+    "w": 430,
+    "h": 1475
+   },
+   "fixed": [
+    {
+     "img": "status.webp",
+     "x": 0,
+     "y": 0,
+     "w": 430,
+     "h": 64
+    },
+    {
+     "img": "menu2-profile.webp",
+     "x": 0,
+     "y": 810,
+     "w": 430,
+     "h": 122
+    }
+   ],
+   "taps": [
+    {
+     "x": 109,
+     "y": 978,
+     "w": 196,
+     "h": 53,
+     "to": "329-5529",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Pulse",
+     "keep": true,
+     "parts": [
+      {
+       "from": [
+        199.5,
+        984,
+        99,
+        42
+       ],
+       "to": [
+        114,
+        984,
+        99,
+        42
+       ],
+       "cover": "#ffffff"
+      }
+     ]
+    },
+    {
+     "x": 27,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "266-4655",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 102,
+     "y": 834,
+     "w": 74,
+     "h": 72,
+     "to": "277-484",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Meds"
+    },
+    {
+     "x": 176,
+     "y": 834,
+     "w": 76,
+     "h": 72,
+     "to": "321-5264",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Contacts"
+    },
+    {
+     "x": 252,
+     "y": 834,
+     "w": 75,
+     "h": 72,
+     "to": "333-936",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Pillbox"
+    }
+   ]
+  }
+ }
+}

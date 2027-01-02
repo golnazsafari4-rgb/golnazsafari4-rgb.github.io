@@ -1,6 +1,6 @@
 # Golnaz Safari
 
-This editable snapshot of [golnazsafari.com](https://golnazsafari.com) includes the 17 pages in the public sitemap and a custom 404 page. It uses plain HTML, CSS, JavaScript and 186 local assets. There is no build step.
+This editable snapshot of [golnazsafari.com](https://golnazsafari.com) includes the 17 pages in the public sitemap and a custom 404 page. It uses plain HTML, CSS, JavaScript and 186 local assets. The older pages need no build step.
 
 ## Preview and edit
 
@@ -32,6 +32,15 @@ External destinations and six YouTube videos need internet access. Direct file p
 
 The site recreates the visible interactions with local code. Timing, effects and some narrow layouts can differ. Four unpublished drafts, unused design components, analytics and tag manager snippets are excluded. There is no live CMS connection.
 
+## Project pages, CV and homepage (January 2027)
+
+The homepage, the CV and the eight project pages were replaced in January 2027. The website before this change is kept under the tag `backup-before-2027`.
+
+- Project pages: `when-families-ask/`, `yara/`, `pillendar/`, `embodied-shopping/`, `kinderlink/`, `taskrabbite/`, `zaya/` and `vibra-vision/`. Texts are in each `index.html`; some interactive texts are in `features.js` or `details.js` beside it. `bundle.js` is generated and should not be edited by hand.
+- `shared/` holds the header, footer, type sizes and the film player that all project pages use.
+- CV: `cv/index.html`. The PDF beside it is printed from the same page.
+- `the-whole-world-is-a-cage/` only leads back to the homepage.
+
 ## 3D homepage
 
-`index.html` is the 3D homepage. The previous homepage is kept in `home-classic.html`, and `home-3d.html` only redirects to `index.html`. Text and links are edited in `index.html`, layout and colors in `styles/home-3d.css`. The 3D scene is in `src/home-3d.js`: after changing it, run `npm install` once and then `npm run build`, which writes `scripts/home-3d.js`. The project images in the scene come from `assets/home-3d/`.
+`index.html` is the 3D homepage. The previous homepage is kept in `home-classic.html`, and `home-3d.html` only redirects to `index.html`. Text and links are edited in `index.html`, layout and colors in `styles/home-3d.css` and `styles/home-additions.css`. The 3D scene is in `src/home-3d.js`: after changing it, run `npm install` once and then `npm run build`, which writes `scripts/home-3d.js`. The project images in the scene come from `assets/home-3d/`.

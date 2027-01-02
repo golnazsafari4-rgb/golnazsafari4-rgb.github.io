@@ -1,0 +1,15 @@
+:root{
+  --pad:clamp(20px,9vw,200px); --max:1240px; --bar:78px;
+  --t1:clamp(28px,2.65vw,48px);   /* section heading: 40px on a 1512 screen */
+  --t2:clamp(19px,1.45vw,26px);   /* sub-heading and lead: 22px */
+  --t3:clamp(15px,1.06vw,19px);   /* body: 16px */
+  --t4:clamp(13px,.92vw,16px);    /* caption, label, button: 14px */
+  --g1:clamp(8px,.8vw,14px); --g2:clamp(14px,1.6vw,28px); --g3:clamp(24px,3.2vw,56px); /* the only three gaps */
+}
+@media (min-width:861px){
+  [data-screen]{height:100svh;min-height:600px;box-sizing:border-box;padding:var(--bar) max(var(--pad),calc((100vw - var(--max))/2)) 40px}
+}
+@media (max-width:860px){ [data-screen]{padding:72px var(--pad)} }
+/* the menu has one size on every page */
+.f-bar,.f-bar nav a{font-size:var(--t3)}
+@media (max-width:380px){ .f-bar nav a{padding-inline:7px!important} }

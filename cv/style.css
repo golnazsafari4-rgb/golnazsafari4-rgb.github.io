@@ -1,0 +1,28 @@
+/* The CV: one calm column on the website, two letter pages in the PDF. Sizes and side margins come from shared/rules.css */
+html { background:var(--f-bg); scroll-behavior:smooth; } body { margin:0; color:var(--f-ink); font:400 var(--t3)/1.6 "Hanken Grotesk",sans-serif; }
+.pdf { display:none; } h1,h2,h3,p,ul,dl,dd { margin:0; font-weight:400; }
+.f-bar nav a[aria-current] { background:var(--f-ink); color:var(--f-pill); }
+main { max-width:calc(1040px + 2*var(--pad)); margin:auto; padding:clamp(110px,11vw,170px) var(--pad) clamp(72px,8vw,120px); }
+main a { color:inherit; text-decoration-color:#11101166; text-underline-offset:.2em; } main a:hover { color:var(--f-accent); text-decoration-color:currentColor; } main a:focus-visible { outline:3px solid var(--f-accent); outline-offset:3px; border-radius:4px; }
+h1 { font:400 clamp(44px,5.2vw,84px)/1.05 Lustria,serif; letter-spacing:-.02em; } .lead { font-size:var(--t2); line-height:1.4; margin-top:14px; }
+.contact { display:flex; flex-wrap:wrap; gap:4px 26px; margin-top:20px; }
+main .download { display:inline-block; margin-top:28px; padding:13px 26px; border-radius:99px; background:var(--f-ink); color:var(--f-pill); text-decoration:none; } main .download:hover { background:var(--f-accent); color:#fff; }
+section { display:grid; grid-template-columns:230px minmax(0,1fr); gap:0 clamp(28px,4vw,64px); margin-top:clamp(40px,4.4vw,68px); padding-top:clamp(20px,2vw,30px); border-top:1px solid #11101133; }
+h2 { font:400 var(--t2)/1.25 Lustria,serif; text-wrap:balance; } h3 { font-size:var(--t3); font-weight:500; line-height:1.45; }
+article { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:0 24px; } article + article { margin-top:clamp(24px,2.3vw,34px); }
+article > :not(h3,time) { grid-column:1/-1; max-width:70ch; } time { font-variant-numeric:tabular-nums; white-space:nowrap; } .at,time { color:#111011b8; }
+ul { padding-left:1.15em; margin-top:6px; } li { margin-top:4px; } li::marker { color:#11101180; } section > div > p { max-width:70ch; } section > div > p + p { margin-top:8px; } b { font-weight:500; }
+dl div { display:grid; grid-template-columns:190px minmax(0,1fr); gap:0 28px; } dl div + div { margin-top:10px; } dt { font-weight:500; } dd { max-width:62ch; }
+@media screen and (max-width:860px) {
+  section { grid-template-columns:minmax(0,1fr); gap:16px; } article { grid-template-columns:minmax(0,1fr); } time { grid-row:3; } dl div { grid-template-columns:minmax(0,1fr); } .contact { flex-direction:column; }
+}
+
+/* The PDF uses Satoshi, a font with fixed weights, no spaced letters and no ligatures: programs that read CVs then find every word */
+@media print {
+  @page { size:letter; margin:.5in .68in .45in; }
+  html,body { background:#fff; } body { font:400 9.3pt/1.34 Satoshi,sans-serif; color:#111; font-variant-ligatures:none; font-kerning:none; } .web { display:none !important; } .pdf { display:inline; }
+  main { max-width:none; padding:0; } main a { text-decoration:none; } h1 { font:700 21pt/1.1 Satoshi,sans-serif; letter-spacing:0; } .lead { font-size:11pt; margin-top:2pt; } .contact { gap:0 15pt; margin-top:3pt; }
+  section { display:block; margin-top:9pt; padding:0; border:0; } h2 { font:700 9.8pt/1.3 Satoshi,sans-serif; text-transform:uppercase; color:#4b2d66; border-bottom:.7pt solid #4b2d66; padding-bottom:1.5pt; margin-bottom:4pt; break-after:avoid; }
+  h3 { font-size:9.7pt; font-weight:700; line-height:1.34; } b,dt { font-weight:700; } i { font-style:normal; } article { display:flex; flex-wrap:wrap; break-inside:avoid; gap:0 4pt; } article > * { flex:0 0 100%; order:3; } article > h3 { order:0; } article > .at { flex:none; order:1; } article > time { flex:none; order:2; } time::before { content:"| "; } /* the date stands behind the place: programs then read both together */ section > div > p + p { margin-top:1.5pt; } article + article { margin-top:5.5pt; } article > :not(h3,time),section > div > p,dd { max-width:none; } .at,time { color:#333; font-variant-numeric:normal; }
+  ul { margin-top:1pt; padding-left:11pt; } li { margin-top:.5pt; } dl div { display:block; } dl div + div { margin-top:1.5pt; } dt,dd { display:inline; } dt::after { content:": "; } .hang { padding-left:14pt; text-indent:-14pt; }
+}

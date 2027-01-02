@@ -1,0 +1,1420 @@
+{
+ "w": 402,
+ "h": 874,
+ "start": "651-3634",
+ "screens": {
+  "651-3634": {
+   "name": "Welcome",
+   "bg": "#ede7d5",
+   "scroll": {
+    "img": "651-3634.webp",
+    "w": 402,
+    "h": 874
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 20,
+     "y": 775,
+     "w": 362,
+     "h": 51,
+     "to": "138-319",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Log in through Purdue Portal"
+    }
+   ]
+  },
+  "138-319": {
+   "name": "Home",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "138-319.webp",
+    "w": 402,
+    "h": 2102
+   },
+   "fixed": [
+    {
+     "img": "status-138-319.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    },
+    {
+     "img": "nav-home.webp",
+     "x": 20,
+     "y": 780,
+     "w": 362,
+     "h": 65
+    }
+   ],
+   "taps": [
+    {
+     "x": 17,
+     "y": 46,
+     "w": 40,
+     "h": 40,
+     "to": "138-441",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Profile"
+    },
+    {
+     "x": 20,
+     "y": 1018,
+     "w": 362,
+     "h": 51,
+     "to": "241-1040",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Find my buddy"
+    },
+    {
+     "x": 327,
+     "y": 1312,
+     "w": 44,
+     "h": 44,
+     "to": "253-1414",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Find the right office"
+    },
+    {
+     "x": 127,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "210-1889",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Community"
+    },
+    {
+     "x": 220,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-1179",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Forums"
+    },
+    {
+     "x": 313,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-674",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Messages"
+    }
+   ]
+  },
+  "138-441": {
+   "name": "Profile",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "138-441.webp",
+    "w": 402,
+    "h": 1803
+   },
+   "fixed": [
+    {
+     "img": "status-138-441.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    }
+   ],
+   "taps": [
+    {
+     "x": 16,
+     "y": 54,
+     "w": 41,
+     "h": 41,
+     "to": "138-319",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back to Home"
+    },
+    {
+     "x": 21,
+     "y": 731,
+     "w": 362,
+     "h": 40,
+     "to": "442-324",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Check my progress"
+    }
+   ]
+  },
+  "442-324": {
+   "name": "My progress",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "442-324.webp",
+    "w": 402,
+    "h": 874
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 16,
+     "y": 54,
+     "w": 41,
+     "h": 41,
+     "to": "138-441",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back to Profile"
+    }
+   ]
+  },
+  "241-1040": {
+   "name": "Find your buddy",
+   "bg": "#eb6942",
+   "scroll": {
+    "img": "241-1040.webp",
+    "w": 402,
+    "h": 1283
+   },
+   "fixed": [
+    {
+     "img": "status-241-1040.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    }
+   ],
+   "taps": [
+    {
+     "x": 16,
+     "y": 46,
+     "w": 41,
+     "h": 40,
+     "to": "138-319",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back to Home"
+    }
+   ]
+  },
+  "253-1414": {
+   "name": "Find the right office",
+   "bg": "#eb6942",
+   "scroll": {
+    "img": "253-1414.webp",
+    "w": 402,
+    "h": 1379
+   },
+   "fixed": [
+    {
+     "img": "status-253-1414.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    }
+   ],
+   "taps": [
+    {
+     "x": 16,
+     "y": 46,
+     "w": 41,
+     "h": 40,
+     "to": "138-319",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back to Home"
+    }
+   ]
+  },
+  "543-2089": {
+   "name": "Your experience can help",
+   "bg": "#ede7d5",
+   "scroll": {
+    "img": "543-2089.webp",
+    "w": 402,
+    "h": 874
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 324,
+     "y": 486,
+     "w": 42,
+     "h": 42,
+     "to": "364-824",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Open the thread"
+    }
+   ]
+  },
+  "364-824": {
+   "name": "Thread",
+   "bg": "#ede7d5",
+   "scroll": {
+    "img": "364-824.webp",
+    "w": 402,
+    "h": 2337
+   },
+   "fixed": [
+    {
+     "img": "status-364-824.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    },
+    {
+     "img": "bar-thread.webp",
+     "x": 20,
+     "y": 775,
+     "w": 362,
+     "h": 66
+    }
+   ],
+   "taps": [
+    {
+     "x": 16,
+     "y": 46,
+     "w": 41,
+     "h": 41,
+     "to": "138-1179",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back to Forums"
+    }
+   ]
+  },
+  "138-1179": {
+   "name": "Forums",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "138-1179.webp",
+    "w": 402,
+    "h": 1555
+   },
+   "fixed": [
+    {
+     "img": "status-138-1179.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    },
+    {
+     "img": "nav-forums.webp",
+     "x": 20,
+     "y": 780,
+     "w": 362,
+     "h": 65
+    }
+   ],
+   "taps": [
+    {
+     "x": 17,
+     "y": 47,
+     "w": 40,
+     "h": 40,
+     "to": "138-441",
+     "do": "go",
+     "move": "slide-up",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Profile"
+    },
+    {
+     "x": 201,
+     "y": 170,
+     "w": 181,
+     "h": 51,
+     "to": "299-1629",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Ask AI"
+    },
+    {
+     "x": 342,
+     "y": 242,
+     "w": 44,
+     "h": 44,
+     "to": "138-1284",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Create a post"
+    },
+    {
+     "x": 35,
+     "y": 652,
+     "w": 332,
+     "h": 51,
+     "to": "543-2089",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Read 10 available comments and more"
+    },
+    {
+     "x": 34,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-319",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 127,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "210-1889",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Community"
+    },
+    {
+     "x": 313,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-674",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Messages"
+    }
+   ]
+  },
+  "299-1629": {
+   "name": "Ask AI",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "299-1629.webp",
+    "w": 402,
+    "h": 874
+   },
+   "fixed": [
+    {
+     "img": "nav-forums.webp",
+     "x": 20,
+     "y": 765,
+     "w": 362,
+     "h": 65
+    }
+   ],
+   "taps": [
+    {
+     "x": 17,
+     "y": 47,
+     "w": 40,
+     "h": 40,
+     "to": "138-441",
+     "do": "go",
+     "move": "slide-up",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Profile"
+    },
+    {
+     "x": 20,
+     "y": 109,
+     "w": 181,
+     "h": 51,
+     "to": "138-1179",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Explore"
+    },
+    {
+     "x": 34,
+     "y": 767,
+     "w": 62,
+     "h": 61,
+     "to": "138-319",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 127,
+     "y": 767,
+     "w": 62,
+     "h": 61,
+     "to": "210-1889",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Community"
+    },
+    {
+     "x": 313,
+     "y": 767,
+     "w": 62,
+     "h": 61,
+     "to": "138-674",
+     "do": "go",
+     "move": "none",
+     "ms": 0,
+     "in": "fixed",
+     "label": "Messages"
+    }
+   ]
+  },
+  "138-1284": {
+   "name": "Create a post",
+   "bg": "#eb6942",
+   "scroll": {
+    "img": "138-1284.webp",
+    "w": 402,
+    "h": 874
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 15,
+     "y": 49,
+     "w": 41,
+     "h": 41,
+     "to": "138-1179",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back to Forums"
+    }
+   ]
+  },
+  "210-1889": {
+   "name": "Community: Upcoming",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "210-1889.webp",
+    "w": 402,
+    "h": 1044
+   },
+   "fixed": [
+    {
+     "img": "status-210-1889.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    },
+    {
+     "img": "nav-community.webp",
+     "x": 20,
+     "y": 780,
+     "w": 362,
+     "h": 65
+    }
+   ],
+   "taps": [
+    {
+     "x": 17,
+     "y": 55,
+     "w": 40,
+     "h": 40,
+     "to": "138-441",
+     "do": "go",
+     "move": "slide-up",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Profile"
+    },
+    {
+     "x": 140,
+     "y": 184,
+     "w": 121,
+     "h": 48,
+     "to": "285-3881",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Joined",
+     "keep": true
+    },
+    {
+     "x": 262,
+     "y": 184,
+     "w": 121,
+     "h": 48,
+     "to": "285-3485",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Discover",
+     "keep": true
+    },
+    {
+     "x": 230,
+     "y": 333,
+     "w": 48,
+     "h": 69,
+     "to": "406-1119",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Thursday 25",
+     "keep": true
+    },
+    {
+     "x": 35,
+     "y": 838,
+     "w": 332,
+     "h": 51,
+     "to": "183-1772",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "See more: Cultural Night"
+    },
+    {
+     "x": 34,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-319",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 220,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-1179",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Forums"
+    },
+    {
+     "x": 313,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-674",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Messages"
+    }
+   ]
+  },
+  "406-1119": {
+   "name": "Community: Upcoming, Thursday 25",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "406-1119.webp",
+    "w": 402,
+    "h": 1044
+   },
+   "fixed": [
+    {
+     "img": "status-210-1889.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    },
+    {
+     "img": "nav-community.webp",
+     "x": 20,
+     "y": 780,
+     "w": 362,
+     "h": 65
+    }
+   ],
+   "taps": [
+    {
+     "x": 17,
+     "y": 55,
+     "w": 40,
+     "h": 40,
+     "to": "138-441",
+     "do": "go",
+     "move": "slide-up",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Profile"
+    },
+    {
+     "x": 140,
+     "y": 184,
+     "w": 121,
+     "h": 48,
+     "to": "285-3881",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Joined",
+     "keep": true
+    },
+    {
+     "x": 262,
+     "y": 184,
+     "w": 121,
+     "h": 48,
+     "to": "285-3485",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Discover",
+     "keep": true
+    },
+    {
+     "x": 177,
+     "y": 333,
+     "w": 48,
+     "h": 69,
+     "to": "210-1889",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Wednesday 24",
+     "keep": true
+    },
+    {
+     "x": 34,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-319",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 220,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-1179",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Forums"
+    },
+    {
+     "x": 313,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-674",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Messages"
+    }
+   ]
+  },
+  "285-3881": {
+   "name": "Community: Joined",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "285-3881.webp",
+    "w": 402,
+    "h": 913
+   },
+   "fixed": [
+    {
+     "img": "status-285-3881.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    },
+    {
+     "img": "nav-community.webp",
+     "x": 20,
+     "y": 780,
+     "w": 362,
+     "h": 65
+    }
+   ],
+   "taps": [
+    {
+     "x": 17,
+     "y": 55,
+     "w": 40,
+     "h": 40,
+     "to": "138-441",
+     "do": "go",
+     "move": "slide-up",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Profile"
+    },
+    {
+     "x": 19,
+     "y": 184,
+     "w": 121,
+     "h": 48,
+     "to": "210-1889",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Upcoming",
+     "keep": true
+    },
+    {
+     "x": 262,
+     "y": 184,
+     "w": 121,
+     "h": 48,
+     "to": "285-3485",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Discover",
+     "keep": true
+    },
+    {
+     "x": 35,
+     "y": 495,
+     "w": 332,
+     "h": 51,
+     "to": "406-1382",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Check updates"
+    },
+    {
+     "x": 34,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-319",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 220,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-1179",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Forums"
+    },
+    {
+     "x": 313,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-674",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Messages"
+    }
+   ]
+  },
+  "285-3485": {
+   "name": "Community: Discover",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "285-3485.webp",
+    "w": 402,
+    "h": 1121
+   },
+   "fixed": [
+    {
+     "img": "status-285-3485.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    },
+    {
+     "img": "nav-community.webp",
+     "x": 20,
+     "y": 780,
+     "w": 362,
+     "h": 65
+    }
+   ],
+   "taps": [
+    {
+     "x": 17,
+     "y": 47,
+     "w": 40,
+     "h": 40,
+     "to": "138-441",
+     "do": "go",
+     "move": "slide-up",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Profile"
+    },
+    {
+     "x": 19,
+     "y": 176,
+     "w": 121,
+     "h": 48,
+     "to": "210-1889",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Upcoming",
+     "keep": true
+    },
+    {
+     "x": 140,
+     "y": 176,
+     "w": 121,
+     "h": 48,
+     "to": "285-3881",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Joined",
+     "keep": true
+    },
+    {
+     "x": 35,
+     "y": 630,
+     "w": 288,
+     "h": 51,
+     "to": "268-1492",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Join now"
+    },
+    {
+     "x": 34,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-319",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 220,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-1179",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Forums"
+    },
+    {
+     "x": 313,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-674",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Messages"
+    }
+   ]
+  },
+  "183-1772": {
+   "name": "Event: Cultural Night",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "183-1772.webp",
+    "w": 402,
+    "h": 1559
+   },
+   "fixed": [
+    {
+     "img": "status-183-1772.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    },
+    {
+     "img": "bar-event.webp",
+     "x": 20,
+     "y": 775,
+     "w": 362,
+     "h": 66
+    }
+   ],
+   "taps": [
+    {
+     "x": 15,
+     "y": 49,
+     "w": 41,
+     "h": 41,
+     "to": "210-1889",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back to Community"
+    },
+    {
+     "x": 271,
+     "y": 1175,
+     "w": 111,
+     "h": 40,
+     "to": "241-1040",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Find a buddy"
+    },
+    {
+     "x": 284,
+     "y": 1247,
+     "w": 102,
+     "h": 41,
+     "to": "268-1492",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "View Club Page"
+    }
+   ]
+  },
+  "268-1492": {
+   "name": "Global Minds Club",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "268-1492.webp",
+    "w": 402,
+    "h": 982
+   },
+   "fixed": [
+    {
+     "img": "status-268-1492.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    },
+    {
+     "img": "bar-club.webp",
+     "x": 20,
+     "y": 775,
+     "w": 362,
+     "h": 66
+    }
+   ],
+   "taps": [
+    {
+     "x": 16,
+     "y": 46,
+     "w": 41,
+     "h": 41,
+     "to": "285-3485",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back to Discover"
+    },
+    {
+     "x": 268,
+     "y": 788,
+     "w": 100,
+     "h": 40,
+     "to": "406-1476",
+     "do": "overlay",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Join"
+    }
+   ]
+  },
+  "406-1476": {
+   "name": "You joined the club",
+   "bg": "#d1d3db",
+   "scroll": {
+    "img": "406-1476.webp",
+    "w": 354,
+    "h": 182
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 297,
+     "y": 127,
+     "w": 40,
+     "h": 40,
+     "to": "409-887",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Close",
+     "keep": true
+    }
+   ]
+  },
+  "409-887": {
+   "name": "Global Minds Club (joined)",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "409-887.webp",
+    "w": 402,
+    "h": 874
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 15,
+     "y": 49,
+     "w": 41,
+     "h": 41,
+     "to": "285-3485",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back to Discover"
+    }
+   ]
+  },
+  "406-1382": {
+   "name": "Club channel",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "406-1382.webp",
+    "w": 402,
+    "h": 1690
+   },
+   "fixed": [
+    {
+     "img": "status-406-1382.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    }
+   ],
+   "taps": [
+    {
+     "x": 16,
+     "y": 46,
+     "w": 41,
+     "h": 41,
+     "to": "285-3881",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back to Joined"
+    }
+   ]
+  },
+  "138-674": {
+   "name": "Messages: Chats",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "138-674.webp",
+    "w": 402,
+    "h": 984
+   },
+   "fixed": [
+    {
+     "img": "status-138-674.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    },
+    {
+     "img": "plus-messages.webp",
+     "x": 326,
+     "y": 705,
+     "w": 47,
+     "h": 47
+    },
+    {
+     "img": "nav-messages.webp",
+     "x": 20,
+     "y": 780,
+     "w": 362,
+     "h": 65
+    }
+   ],
+   "taps": [
+    {
+     "x": 17,
+     "y": 47,
+     "w": 40,
+     "h": 40,
+     "to": "138-441",
+     "do": "go",
+     "move": "slide-up",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Profile"
+    },
+    {
+     "x": 200,
+     "y": 172,
+     "w": 182,
+     "h": 48,
+     "to": "138-751",
+     "do": "go",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Groups",
+     "keep": true
+    },
+    {
+     "x": 327,
+     "y": 247,
+     "w": 43,
+     "h": 44,
+     "to": "395-1012",
+     "do": "go",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Open message requests"
+    },
+    {
+     "x": 34,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-319",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 127,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "210-1889",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Community"
+    },
+    {
+     "x": 220,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-1179",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Forums"
+    }
+   ]
+  },
+  "395-1012": {
+   "name": "Message requests",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "395-1012.webp",
+    "w": 402,
+    "h": 874
+   },
+   "fixed": [],
+   "taps": [
+    {
+     "x": 15,
+     "y": 47,
+     "w": 42,
+     "h": 40,
+     "to": "138-674",
+     "do": "go",
+     "move": "dissolve",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Back to Messages"
+    }
+   ]
+  },
+  "138-751": {
+   "name": "Messages: Groups",
+   "bg": "#faf5e5",
+   "scroll": {
+    "img": "138-751.webp",
+    "w": 402,
+    "h": 1111
+   },
+   "fixed": [
+    {
+     "img": "status-138-751.webp",
+     "x": 0,
+     "y": 0,
+     "w": 402,
+     "h": 46
+    },
+    {
+     "img": "nav-messages.webp",
+     "x": 20,
+     "y": 780,
+     "w": 362,
+     "h": 65
+    }
+   ],
+   "taps": [
+    {
+     "x": 17,
+     "y": 47,
+     "w": 40,
+     "h": 40,
+     "to": "138-441",
+     "do": "go",
+     "move": "slide-up",
+     "ms": 300,
+     "in": "scroll",
+     "label": "Profile"
+    },
+    {
+     "x": 19,
+     "y": 172,
+     "w": 182,
+     "h": 48,
+     "to": "138-674",
+     "do": "go",
+     "move": "none",
+     "ms": 0,
+     "in": "scroll",
+     "label": "Chats",
+     "keep": true
+    },
+    {
+     "x": 34,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-319",
+     "do": "go",
+     "move": "slide-up",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Home"
+    },
+    {
+     "x": 127,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "210-1889",
+     "do": "go",
+     "move": "slide-up",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Community"
+    },
+    {
+     "x": 220,
+     "y": 782,
+     "w": 62,
+     "h": 61,
+     "to": "138-1179",
+     "do": "go",
+     "move": "slide-up",
+     "ms": 300,
+     "in": "fixed",
+     "label": "Forums"
+    }
+   ]
+  }
+ }
+}

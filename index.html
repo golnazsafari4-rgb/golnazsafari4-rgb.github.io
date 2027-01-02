@@ -4,26 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Golnaz Safari</title>
-  <meta name="description" content="I am a visual communication design master student and I want to bring ideas into life through immersive and interactive design solutions.">
+  <meta name="description" content="Golnaz Safari is a PhD student in Information Studies at the University of Oklahoma. Research and design projects on how people look for information and help, including from AI chatbots.">
   <meta property="og:title" content="Golnaz Safari">
-  <meta property="og:description" content="I am a visual communication design master student and I want to bring ideas into life through immersive and interactive design solutions.">
+  <meta property="og:description" content="Golnaz Safari is a PhD student in Information Studies at the University of Oklahoma. Research and design projects on how people look for information and help, including from AI chatbots.">
   <meta property="og:image" content="https://golnazsafari4-rgb.github.io/assets/site/share.png">
   <link rel="icon" href="./assets/site/favicon.png">
   <link rel="stylesheet" href="./styles/fonts.css">
   <link rel="stylesheet" href="./styles/home-3d.css">
+  <link rel="stylesheet" href="./styles/home-additions.css">
   <script defer src="./scripts/home-3d.js"></script>
 </head>
 <body>
   <canvas id="scene" aria-hidden="true"></canvas>
   <header class="bar">
     <a href="#top" aria-label="Golnaz Safari home"><img src="./assets/site/logo.png" width="68" height="49" alt="Golnaz Safari"></a>
-    <nav aria-label="Main"><a href="./project/index.html">Work</a><a href="#contact">Contact</a><a href="https://drive.google.com/file/d/1TxLVSaFA0BWIug1LzOTzO_wt_oih3Xv3/view?usp=sharing">Resume</a></nav>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#contact">Contact</a><a href="./cv/index.html">CV</a></nav>
   </header>
   <main id="top">
     <section class="hero">
       <div class="hero-copy">
         <p class="hello">Hi, I'm Goli</p>
-        <h1>I Design <em>Interactive</em> and <em>Immersive</em> media</h1>
+        <h1>I Study How People <em>Ask</em>.<br> I Design What <em>Answers</em>.</h1>
+        <p class="who">I am a PhD student in Information Studies at the University of Oklahoma. I study how families and students look for help, including from AI chatbots, and I design interactive media with what I learn from them. I am looking for a research internship for summer 2027.</p>
       </div>
       <div class="anchor hero-anchor" data-drag></div>
     </section>
@@ -33,11 +35,22 @@
     </section>
 
     <section class="projects" aria-label="Projects">
+      <article class="project" id="family-prompts">
+        <a class="slot" href="./when-families-ask/index.html" tabindex="-1" aria-hidden="true"><img src="./assets/home-3d/family-prompts.jpg" alt="Drawing of a parent and a child at a laptop with a chatbot" loading="lazy"></a>
+        <div class="copy">
+          <h3>When Families Ask a Chatbot for Help</h3>
+          <p>A study of how parents and children formulate requests to an AI chatbot, and how these requests change from one message to the next.</p>
+          <p class="fact">Coding of 116 messages from 11 families. Accepted as a short paper at CHIIR 2027, first author with three co-authors</p>
+          <ul><li>HCI Research</li><li>Human–AI Interaction</li><li>Qualitative Analysis</li></ul>
+          <a class="view" href="./when-families-ask/index.html" aria-label="View project: When Families Ask a Chatbot for Help">View Project</a>
+        </div>
+      </article>
       <article class="project" id="yara">
         <a class="slot" href="./yara/index.html" tabindex="-1" aria-hidden="true"><img src="./assets/home-3d/yara.jpg" alt="YARA app screens: home checklist, community events, and discussion forums" loading="lazy"></a>
         <div class="copy">
           <h3>YARA</h3>
           <p>A mobile support system that helps international graduate students find answers, people, and community during their transition to U.S. university life.</p>
+          <p class="fact">Mixed methods: a survey with 19 students and five follow-up interviews</p>
           <ul><li>UX Research</li><li>UX/UI Design</li><li>Brand Identity</li></ul>
           <a class="view" href="./yara/index.html" aria-label="View YARA project">View Project</a>
         </div>
@@ -46,7 +59,8 @@
         <a class="slot" href="./pillendar/index.html" tabindex="-1" aria-hidden="true"><img src="./assets/home-3d/pillendar.jpg" alt="Pillendar companion app and yellow smart pillbox" loading="lazy"></a>
         <div class="copy">
           <h3>Pillendar</h3>
-          <p>Pillendar is a pillbox working with an app that help seniors to keep track of their pill-taking schedules, educate them on medication infos (cross-reactions) and maintain medication habits regularly</p>
+          <p>Pillendar is a pillbox that works with an app that helps seniors keep track of their pill-taking schedules, learn about their medication (such as cross-reactions), and maintain regular medication habits.</p>
+          <p class="fact">First place, Patient Safety Technology track, Design &amp; Innovation Challenge, Purdue University</p>
           <ul><li>UX Research</li><li>UX/UI Design</li><li>Product Design</li></ul>
           <a class="view" href="./pillendar/index.html" aria-label="View Pillendar project">View Project</a>
         </div>
@@ -56,15 +70,27 @@
         <div class="copy">
           <h3>Embodied Shopping</h3>
           <p>A Play-kit for Children to Promote Responsible Shopping Behaviors</p>
+          <p class="fact">Store observations of about 30 people, interviews with six families, and two usability tests</p>
           <ul><li>UX Research</li><li>UX/UI Design</li><li>Product Design</li></ul>
           <a class="view" href="./embodied-shopping/index.html" aria-label="View Embodied Shopping project">View Project</a>
         </div>
       </article>
+      <article class="project" id="kinderlink">
+        <a class="slot" href="./kinderlink/index.html" tabindex="-1" aria-hidden="true"><img src="./assets/home-3d/kinderlink.jpg" alt="KinderLink logo with a flower growing through the two squares" loading="lazy"></a>
+        <div class="copy">
+          <h3>KinderLink</h3>
+          <p>Bridging school, home, and the everyday stress of parenting.</p>
+          <p class="fact">Secondary research, a comparison with eight products, and a clickable prototype</p>
+          <ul><li>UX Research</li><li>UX/UI Design</li></ul>
+          <a class="view" href="./kinderlink/index.html" aria-label="View project: KinderLink">View Project</a>
+        </div>
+      </article>
       <article class="project" id="taskrabbite">
-        <a class="slot" href="./taskrabbite/index.html" tabindex="-1" aria-hidden="true"><img src="./assets/home-3d/taskrabbite.jpg" alt="Task Rabbit app redesign" loading="lazy"></a>
+        <a class="slot" href="./taskrabbite/index.html" tabindex="-1" aria-hidden="true"><img src="./assets/home-3d/taskrabbite.jpg" alt="TaskRabbite, the redesigned Taskrabbit app" loading="lazy"></a>
         <div class="copy">
           <h3>TaskRabbite</h3>
-          <p>This project seeks to revamp TaskRabbit's rating system, enhancing it to offer customers deeper insights for selecting the right tasker and empowering taskers to better showcase their skills and capabilities.</p>
+          <p>This project seeks to revamp Taskrabbit's rating system, enhancing it to offer customers deeper insights for selecting the right tasker and empowering taskers to better showcase their skills and capabilities.</p>
+          <p class="fact">Six semi-structured interviews, a small survey, and three rounds of iteration</p>
           <ul><li>UX Research</li><li>UX/UI Design</li></ul>
           <a class="view" href="./taskrabbite/index.html" aria-label="View TaskRabbite project">View Project</a>
         </div>
@@ -74,6 +100,7 @@
         <div class="copy">
           <h3>Zaya</h3>
           <p>As a result of industrialization, few people can play outside, and there are fewer open areas for street games. The goal for this conceptual project is to promote Iranian games as fun and entertaining, along with adapting street games for indoor play.</p>
+          <p class="fact">Initial concept for a board game, its packaging, and its website</p>
           <ul><li>Branding</li><li>UX/UI Design</li><li>Product Design</li></ul>
           <a class="view" href="./zaya/index.html" aria-label="View Zaya project">View Project</a>
         </div>
@@ -83,17 +110,18 @@
         <div class="copy">
           <h3>Vibra Vision</h3>
           <p>An immersive visual music exhibition</p>
+          <p class="fact">Virtual exhibition inspired by deaf and hard-of-hearing audiences</p>
           <ul><li>Virtual Reality Design</li><li>Interactive Experience Design</li><li>Accessible Visual Communication</li></ul>
           <a class="view" href="./vibra-vision/index.html" aria-label="View Vibra Vision project">View Project</a>
         </div>
       </article>
-      <a class="all" href="./project/index.html">View All Case Studies</a>
     </section>
 
     <section class="about">
       <img class="portrait" src="./assets/site/portrait.png" width="548" height="470" loading="lazy" alt="Portrait of Golnaz Safari">
       <div>
-        <p class="lead">I am a visual communication design master student and I want to bring ideas into life through immersive and interactive design solutions.</p>
+        <p class="lead">I am a PhD student in Information Studies with a master’s degree in visual communication design. I want to bring ideas to life through research and through immersive and interactive design solutions.</p>
+        <p class="more"><a class="touch" href="./cv/index.html">View my CV</a></p>
         <h2>Tools which I used for creating my projects</h2>
         <ul class="tools">
           <li><img src="./assets/tools/blender.png" alt="" loading="lazy"><b>Spline</b><span>Place to design and collaborate in 3D</span></li>
@@ -101,7 +129,7 @@
           <li><img src="./assets/tools/framer.png" alt="" loading="lazy"><b>Framer</b><span>Framer is where teams design and publish stunning sites.</span></li>
           <li><img src="./assets/tools/blender-icon.png" alt="" loading="lazy"><b>Blender</b><span>3D modeling and rendering</span></li>
           <li><img src="./assets/tools/webflow.png" alt="" loading="lazy"><b>Webflow</b><span>Take control of HTML, CSS, and JavaScript in a visual canvas.</span></li>
-          <li><img src="./assets/tools/creative-cloud.png" alt="" loading="lazy"><b>Adobe Softwares</b><span>Design tools</span></li>
+          <li><img src="./assets/tools/creative-cloud.png" alt="" loading="lazy"><b>Adobe Creative Cloud</b><span>Design tools</span></li>
           <li><img src="./assets/tools/office.png" alt="" loading="lazy"><b>Microsoft</b><span></span></li>
         </ul>
       </div>
@@ -109,13 +137,13 @@
 
     <section class="contact" id="contact">
       <div class="contact-copy">
-        <p>Golnaz Safari - Visual Communication Designer</p>
+        <p>Golnaz Safari - Researcher and Visual Communication Designer</p>
         <h2>Let's Explore How My Work Can Add Value to Your Team!</h2>
-        <a class="touch" href="mailto:gsafari@purdue.edu">Get in touch</a>
+        <a class="touch" href="mailto:golnazsafari4@gmail.com">Get in touch</a>
         <a class="linkedin" href="https://www.linkedin.com/in/Golnazsafari" target="_blank" rel="noopener">LinkedIn</a>
       </div>
       <div class="anchor contact-anchor" data-drag></div>
-      <small>© 2025.</small>
+      <small>© 2027.</small>
     </section>
   </main>
 </body>

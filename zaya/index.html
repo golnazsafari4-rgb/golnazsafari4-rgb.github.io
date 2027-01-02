@@ -1,1133 +1,182 @@
 <!doctype html>
-<html lang="en-US">
+<html lang="en" class="no-gl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Golnaz Safari</title>
-  <meta name="description" content="I am a visual communication design master student and I want to bring ideas into life through immersive and interactive design solutions.">
-  <meta property="og:title" content="Golnaz Safari">
-  <meta property="og:description" content="I am a visual communication design master student and I want to bring ideas into life through immersive and interactive design solutions.">
-  <meta property="og:image" content="../assets/site/share.png">
-  <link rel="icon" href="../assets/site/favicon.png">
-  <link rel="apple-touch-icon" href="../assets/site/favicon.png">
-  <link rel="stylesheet" href="../styles/fonts.css">
-  <link rel="stylesheet" href="../styles/pages/zaya.css">
-  <link rel="stylesheet" href="../styles/site.css">
-  <script defer src="../scripts/site.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zaya, a board game based on Iranian street games | Golnaz Safari</title>
+<meta name="description" content="Zaya is not just a nostalgic tribute; it is a movement to preserve cultural identity and encourage active social interaction in a modern context.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Zaya, a board game based on Iranian street games | Golnaz Safari">
+<meta property="og:description" content="Zaya is not just a nostalgic tribute; it is a movement to preserve cultural identity and encourage active social interaction in a modern context.">
+<meta property="og:image" content="https://golnazsafari4-rgb.github.io/assets/share/zaya.jpg">
+<meta property="og:url" content="https://golnazsafari4-rgb.github.io/zaya/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/site/favicon.png">
+<link rel="stylesheet" href="../styles/fonts.css">
+<link rel="stylesheet" href="../shared/frame.css">
+<link rel="stylesheet" href="../shared/rules.css">
+<link rel="stylesheet" href="./lib/lightbox.css">
+<link rel="stylesheet" href="./site/site.css">
+<link rel="stylesheet" href="./style.css">
+<script>document.documentElement.className='js'</script>
+<script defer src="./bundle.js" onerror="document.documentElement.className='no-gl'"></script>
+<script defer src="../shared/film.js"></script>
 </head>
-<body class="page-zaya">
-  <main id="main">
-    <div class="page layout-frame layout-frame-2 layout-frame-3 layout-frame-4 layout-frame-5 layout-frame-6 layout-frame-7 layout-frame-8 layout-frame-9 layout-frame-10 detail-1">
+<body>
+<header class="f-bar">
+  <a href="../index.html" aria-label="Golnaz Safari home"><img src="../assets/site/logo.png" width="68" height="49" alt="Golnaz Safari"></a>
+  <nav aria-label="Main"><a href="../index.html#work">Work</a><a href="#contact">Contact</a><a href="../cv/index.html">CV</a></nav>
+</header>
 
-      <!-- Zaya -->
-      <div class="layout-hero-section">
-        <div class="layout-wrapper-filled">
-          <header class="site-header">
-            <a class="brand" href="../index.html" aria-label="Golnaz Safari home">
-              <img src="../assets/site/logo.png" width="68" height="49" alt="Golnaz Safari">
-            </a>
-            <nav aria-label="Main">
-              <a href="../index.html#process">Home</a>
-              <a href="../project/index.html">Work</a>
-              <a href="../index.html">Contact</a>
-            </nav>
-            <a class="resume" href="https://drive.google.com/file/d/1TxLVSaFA0BWIug1LzOTzO_wt_oih3Xv3/view?usp=sharing">Resume</a>
-            <button class="open-menu" type="button" aria-expanded="false" aria-controls="menu">Menu<span></span></button>
-          </header>
-          <div class="layout-hero-container">
-            <div class="layout-post">
-              <div class="layout-content">
-                <div class="layout-category-txt reveal">
-                  <div class="layout-category" data-border="true">
-                    <div class="layout-frame-11">
-                      <div data-layout="SVG" class="layout-star-1 detail-2" aria-hidden="true"></div>
-                    </div>
-                    <div class="responsive hide-phone">
-                      <div class="layout-text" data-layout="RichTextContainer">
-                        <p class="text detail-3">Board game</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-tablet hide-desktop hide-wide">
-                      <div class="layout-text" data-layout="RichTextContainer">
-                        <p class="text layout-type">Board game</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="responsive hide-tablet hide-phone hide-desktop">
-                    <div class="layout-budget-planner-finance-app" data-layout="RichTextContainer">
-                      <h1 class="text detail-4">Zaya</h1>
-                    </div>
-                  </div>
-                  <div class="responsive hide-phone hide-wide">
-                    <div class="layout-budget-planner-finance-app" data-layout="RichTextContainer">
-                      <h1 class="text detail-5">Zaya</h1>
-                    </div>
-                  </div>
-                  <div class="responsive hide-tablet hide-desktop hide-wide">
-                    <div class="layout-budget-planner-finance-app" data-layout="RichTextContainer">
-                      <h1 class="text detail-6">Zaya</h1>
-                    </div>
-                  </div>
-                </div>
-                <div class="layout-text-2 reveal">
-                  <div class="layout-supporting-text" data-layout="RichTextContainer">
-                    <p class="text layout-type-2 detail-7">Zaya is not just a nostalgic tribute, it is a movement to preserve cultural identity and encourage active social interaction in a modern context.</p>
-                  </div>
-                </div>
-              </div>
-              <div class="responsive">
-                <div class="layout-banner reveal">
-                  <div class="detail-8">
-                    <img decoding="async" width="6000" height="3789" src="../assets/covers/zaya.jpg" alt="" loading="lazy" class="detail-9">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="dice" data-fixed><button type="button" class="roll"><span class="cube" aria-hidden="true"></span><span class="label">Roll the die</span></button><p class="said" aria-live="polite"></p></div>
 
-      <!-- Project Overview -->
-      <div class="layout-container">
-        <div class="layout-wrapper">
-          <div class="layout-about">
-            <div class="layout-container-2">
-              <div class="layout-frame-12">
-                <div class="responsive">
-                  <div class="layout-logo reveal">
-                    <div class="detail-8">
-                      <img decoding="async" width="2885" height="354" src="../assets/zaya/03.png" alt="" loading="lazy" class="detail-10">
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="layout-content-2">
-                <div class="layout-about-2">
-                  <div class="layout-frame-13 reveal">
-                    <div class="responsive hide-phone">
-                      <div class="layout-frame-14 reveal" data-layout="RichTextContainer">
-                        <p class="text layout-type-3">Industry</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-tablet hide-desktop hide-wide">
-                      <div class="layout-frame-14 reveal" data-layout="RichTextContainer">
-                        <p class="text layout-type-3 detail-11">Industry</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-phone">
-                      <div class="layout-frame-15 reveal" data-layout="RichTextContainer">
-                        <p class="text layout-type-2">Game Design</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-tablet hide-desktop hide-wide">
-                      <div class="layout-frame-15 reveal" data-layout="RichTextContainer">
-                        <p class="text layout-type-4">smart pillbox with companion application</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="layout-frame-16 reveal">
-                    <div class="responsive hide-phone">
-                      <div class="layout-frame-17 reveal" data-layout="RichTextContainer">
-                        <p class="text layout-type-3">Deliverable</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-tablet hide-desktop hide-wide">
-                      <div class="layout-frame-17 reveal" data-layout="RichTextContainer">
-                        <p class="text layout-type-3 detail-11">Deliverable</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-phone">
-                      <div class="layout-frame-18 reveal" data-layout="RichTextContainer">
-                        <p class="text layout-type-2">Branding, Product Design</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-tablet hide-desktop hide-wide">
-                      <div class="layout-frame-18 reveal" data-layout="RichTextContainer">
-                        <p class="text layout-type-4">smart pillbox with companion application</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="layout-frame-19 reveal">
-                    <div class="responsive hide-phone">
-                      <div class="layout-frame-20 reveal" data-layout="RichTextContainer">
-                        <p class="text layout-type-3">Team</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-tablet hide-desktop hide-wide">
-                      <div class="layout-frame-20 reveal" data-layout="RichTextContainer">
-                        <p class="text layout-type-3 detail-11">Team</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-phone">
-                      <div class="layout-frame-21 reveal" data-layout="RichTextContainer">
-                        <p class="text layout-type-2">Solo Project</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-tablet hide-desktop hide-wide">
-                      <div class="layout-frame-21 reveal" data-layout="RichTextContainer">
-                        <p class="text layout-type-4">Group project of 3 UX Designers, 1 Graphic Designer</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="layout-company-size reveal">
-                    <div class="responsive hide-phone">
-                      <div class="layout-company-size-2" data-layout="RichTextContainer">
-                        <p class="text layout-type-3">Timeline</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-tablet hide-desktop hide-wide">
-                      <div class="layout-company-size-2" data-layout="RichTextContainer">
-                        <p class="text layout-type-3 detail-11">Timeline</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-phone">
-                      <div class="layout-frame-22" data-layout="RichTextContainer">
-                        <p class="text layout-type-2">Jan 2023 - Jun 2023</p>
-                      </div>
-                    </div>
-                    <div class="responsive hide-tablet hide-desktop hide-wide">
-                      <div class="layout-frame-22" data-layout="RichTextContainer">
-                        <p class="text layout-type-4 detail-11">Oct 23 - Nov 23</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="layout-text-3">
-                  <div class="responsive hide-tablet hide-phone">
-                    <div class="layout-content-3 reveal" data-layout="RichTextContainer">
-                      <h3 class="text layout-type-5 detail-11">Project Overview</h3>
-                      <p class="text layout-type-2 detail-12">With rapid industrialization and urban expansion, opportunities for outdoor play have significantly diminished. The once vibrant culture of Iranian street games is fading, as open spaces in neighborhoods vanish and Western entertainment becomes increasingly dominant. This transformation not only limits physical activity for children but also distances the younger generation from their cultural heritage.Zaya aims to revitalize Iranian cultural games by reimagining them for contemporary settings, particularly indoor environments, where space is limited yet interaction is still possible.</p>
-                      <h3 class="text layout-type-5 detail-11">Problem Sattement</h3>
-                      <ul class="text layout-type-2 detail-11">
-                        <li class="text"><p class="text detail-12">Iranian traditional games are becoming unfamiliar to the younger generation.</p></li>
-                        <li class="text"><p class="text detail-12">Industrialized urban areas no longer offer the vast open spaces needed for outdoor play.</p></li>
-                        <li class="text"><p class="text detail-12">Cultural games are at risk of extinction as modern lifestyles shift toward individual digital experiences</p></li>
-                      </ul>
-                      <h3 class="text layout-type-5 detail-11">Goals</h3>
-                      <ul class="text layout-type-2 detail-11">
-                        <li class="text"><p class="text detail-12">To promote Iranian traditional games as fun, engaging, and culturally rich forms of play.</p></li>
-                        <li class="text"><p class="text detail-12">To redesign and adapt outdoor street games for indoor and small-space environments.</p></li>
-                        <li class="text"><p class="text detail-12">To foster inclusive social connections by encouraging cross-cultural participation in these games.</p></li>
-                      </ul>
-                    </div>
-                  </div>
-                  <div class="responsive hide-phone hide-desktop hide-wide">
-                    <div class="layout-content-3 reveal" data-layout="RichTextContainer">
-                      <h2 class="text layout-type-6 detail-11">Project Overview</h2>
-                      <p class="text layout-type-2 detail-12">With rapid industrialization and urban expansion, opportunities for outdoor play have significantly diminished. The once vibrant culture of Iranian street games is fading, as open spaces in neighborhoods vanish and Western entertainment becomes increasingly dominant. This transformation not only limits physical activity for children but also distances the younger generation from their cultural heritage.Zaya aims to revitalize Iranian cultural games by reimagining them for contemporary settings, particularly indoor environments, where space is limited yet interaction is still possible.</p>
-                      <h2 class="text layout-type-6 detail-11">Problem Sattement</h2>
-                      <ul class="text layout-type-2 detail-11">
-                        <li class="text"><p class="text detail-12">Iranian traditional games are becoming unfamiliar to the younger generation.</p></li>
-                        <li class="text"><p class="text detail-12">Industrialized urban areas no longer offer the vast open spaces needed for outdoor play.</p></li>
-                        <li class="text"><p class="text detail-12">Cultural games are at risk of extinction as modern lifestyles shift toward individual digital experiences</p></li>
-                      </ul>
-                      <h2 class="text layout-type-6 detail-11">Goals</h2>
-                      <ul class="text layout-type-2 detail-11">
-                        <li class="text"><p class="text detail-12">To promote Iranian traditional games as fun, engaging, and culturally rich forms of play.</p></li>
-                        <li class="text"><p class="text detail-12">To redesign and adapt outdoor street games for indoor and small-space environments.</p></li>
-                        <li class="text"><p class="text detail-12">To foster inclusive social connections by encouraging cross-cultural participation in these games.</p></li>
-                      </ul>
-                    </div>
-                  </div>
-                  <div class="responsive hide-tablet hide-desktop hide-wide">
-                    <div class="layout-content-3 reveal" data-layout="RichTextContainer">
-                      <h3 class="text layout-type-5 detail-11">Project Overview</h3>
-                      <p class="text layout-type-2 detail-12">With rapid industrialization and urban expansion, opportunities for outdoor play have significantly diminished. The once vibrant culture of Iranian street games is fading, as open spaces in neighborhoods vanish and Western entertainment becomes increasingly dominant. This transformation not only limits physical activity for children but also distances the younger generation from their cultural heritage.Zaya aims to revitalize Iranian cultural games by reimagining them for contemporary settings, particularly indoor environments, where space is limited yet interaction is still possible.</p>
-                      <h3 class="text layout-type-5 detail-11">Problem Sattement</h3>
-                      <ul class="text layout-type-2 detail-11">
-                        <li class="text"><p class="text detail-12">Iranian traditional games are becoming unfamiliar to the younger generation.</p></li>
-                        <li class="text"><p class="text detail-12">Industrialized urban areas no longer offer the vast open spaces needed for outdoor play.</p></li>
-                        <li class="text"><p class="text detail-12">Cultural games are at risk of extinction as modern lifestyles shift toward individual digital experiences</p></li>
-                      </ul>
-                      <h3 class="text layout-type-5">Goals</h3>
-                      <ul class="text layout-type-2 detail-11">
-                        <li class="text"><p class="text detail-12">To promote Iranian traditional games as fun, engaging, and culturally rich forms of play.</p></li>
-                        <li class="text"><p class="text detail-12">To redesign and adapt outdoor street games for indoor and small-space environments.</p></li>
-                        <li class="text"><p class="text detail-12">To foster inclusive social connections by encouraging cross-cultural participation in these games.</p></li>
-                      </ul>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="layout-images">
-        <div class="layout-container-3">
-          <div class="layout-images-2 hide-phone">
-            <div class="layout-frame-23 detail-13">
-              <div class="layout-card-txt">
-                <div class="layout-top">
-                  <div class="layout-frame-24" data-layout="RichTextContainer">
-                    <p class="text layout-type-7 detail-14">#FFC40C</p>
-                  </div>
-                  <div class="layout-reduction-in-hiring-costs" data-layout="RichTextContainer">
-                    <p class="text layout-type-8 detail-14">Primary Color</p>
-                  </div>
-                </div>
-              </div>
-              <div class="responsive">
-                <div class="layout-image">
-                  <div class="detail-8">
-                    <img decoding="async" width="486" height="730" src="../assets/zaya/04.png" alt="" loading="lazy" class="detail-15">
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="layout-frame-25 detail-16">
-              <div class="responsive">
-                <div class="layout-image-2">
-                  <div class="detail-8">
-                    <img decoding="async" width="486" height="730" src="../assets/zaya/05.png" alt="" loading="lazy" class="detail-15">
-                  </div>
-                </div>
-              </div>
-              <div class="layout-card-txt-2">
-                <div class="layout-top-2">
-                  <div class="layout-top-3">
-                    <div class="layout-frame-26" data-layout="RichTextContainer">
-                      <p class="text layout-type-7 detail-17">#1A3764</p>
-                    </div>
-                    <div class="layout-reduction-in-hiring-costs-2" data-layout="RichTextContainer">
-                      <p class="text layout-type-8 detail-17">Primary Color</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="layout-frame-27 detail-13">
-              <div class="layout-card-txt-3">
-                <div class="layout-top-4">
-                  <div class="layout-top-5">
-                    <div class="layout-frame-28" data-layout="RichTextContainer">
-                      <p class="text layout-type-7 detail-14">#FFF3D0</p>
-                    </div>
-                    <div class="layout-reduction-in-hiring-costs-3" data-layout="RichTextContainer">
-                      <p class="text layout-type-8 detail-14">Secondary Color</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="responsive">
-                <div class="layout-image-3">
-                  <div class="detail-8">
-                    <img decoding="async" width="486" height="730" src="../assets/zaya/06.png" alt="" loading="lazy" class="detail-15">
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="layout-frame-29 detail-16">
-              <div class="responsive">
-                <div class="layout-image-4">
-                  <div class="detail-8">
-                    <img decoding="async" width="486" height="730" src="../assets/zaya/07.png" alt="" loading="lazy" class="detail-15">
-                  </div>
-                </div>
-              </div>
-              <div class="layout-card-txt-4">
-                <div class="layout-top-6">
-                  <div class="layout-top-7">
-                    <div class="layout-frame-30" data-layout="RichTextContainer">
-                      <p class="text layout-type-7 detail-14">#DOD7E1</p>
-                    </div>
-                    <div class="layout-reduction-in-hiring-costs-4" data-layout="RichTextContainer">
-                      <p class="text layout-type-8 detail-14">Secondary Color</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="layout-container-4 hide-wide hide-desktop hide-tablet">
-            <div class="layout-images-3">
-              <div class="layout-frame-31 detail-13">
-                <div class="layout-card-txt-5">
-                  <div class="layout-top-8">
-                    <div class="layout-top-9">
-                      <div class="layout-frame-32" data-layout="RichTextContainer">
-                        <p class="text layout-type-9 detail-14">#FFF3D0</p>
-                      </div>
-                      <div class="layout-reduction-in-hiring-costs-5" data-layout="RichTextContainer">
-                        <p class="text layout-type-8 detail-14">Secondary Color</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="layout-image-5">
-                  <div class="detail-8">
-                    <img decoding="async" width="486" height="730" src="../assets/zaya/06.png" alt="" loading="lazy" class="detail-15">
-                  </div>
-                </div>
-              </div>
-              <div class="layout-frame-33 detail-16">
-                <div class="layout-image-6">
-                  <div class="detail-8">
-                    <img decoding="async" width="486" height="730" src="../assets/zaya/07.png" alt="" loading="lazy" class="detail-15">
-                  </div>
-                </div>
-                <div class="layout-card-txt-6">
-                  <div class="layout-top-10">
-                    <div class="layout-top-11">
-                      <div class="layout-frame-34" data-layout="RichTextContainer">
-                        <p class="text layout-type-9 detail-14">#DOD7E1</p>
-                      </div>
-                      <div class="layout-reduction-in-hiring-costs-6" data-layout="RichTextContainer">
-                        <p class="text layout-type-8 detail-14">Secondary Color</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="layout-images-4 hide-wide hide-desktop hide-tablet">
-          <div class="layout-container-5">
-            <div class="layout-container-6">
-              <div class="layout-images-5">
-                <div class="layout-frame-35 detail-13">
-                  <div class="layout-card-txt-7">
-                    <div class="layout-top-12">
-                      <div class="layout-frame-36" data-layout="RichTextContainer">
-                        <p class="text layout-type-9 detail-14">#FFC40C</p>
-                      </div>
-                      <div class="layout-reduction-in-hiring-costs-7" data-layout="RichTextContainer">
-                        <p class="text layout-type-8 detail-14">Primary Color</p>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="layout-image-7">
-                    <div class="detail-8">
-                      <img decoding="async" width="486" height="730" src="../assets/zaya/04.png" alt="" loading="lazy" class="detail-15">
-                    </div>
-                  </div>
-                </div>
-                <div class="layout-frame-37 detail-16">
-                  <div class="layout-image-8">
-                    <div class="detail-8">
-                      <img decoding="async" width="486" height="730" src="../assets/zaya/05.png" alt="" loading="lazy" class="detail-15">
-                    </div>
-                  </div>
-                  <div class="layout-card-txt-8">
-                    <div class="layout-top-13">
-                      <div class="layout-top-14">
-                        <div class="layout-frame-38" data-layout="RichTextContainer">
-                          <p class="text layout-type-9 detail-17">#1A3764</p>
-                        </div>
-                        <div class="layout-reduction-in-hiring-costs-8" data-layout="RichTextContainer">
-                          <p class="text layout-type-8 detail-17">Primary Color</p>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Typeface -->
-      <div class="layout-container-7">
-        <div class="responsive">
-          <div class="layout-frame-39 hide-tablet hide-phone">
-            <div class="detail-8">
-              <img decoding="async" width="3452" height="3963" src="../assets/zaya/08.png" alt="" loading="lazy" class="detail-9">
-            </div>
-          </div>
-        </div>
-        <div class="layout-wrapper-2 hide-phone"></div>
-        <div class="layout-frame-40">
-          <div class="layout-container-8">
-            <div class="layout-content-4">
-              <div class="layout-frame-41">
-                <div class="layout-frame-42" data-layout="RichTextContainer">
-                  <h3 class="text layout-type-5">Typeface</h3>
-                </div>
-                <div class="layout-about-3">
-                  <div class="responsive hide-phone">
-                    <div class="layout-frame-43 reveal" data-layout="RichTextContainer">
-                      <p class="text layout-type-2">ZAYA is an Iranian name means Generative which represents the main work </p>
-                      <p class="text layout-type-2">of evolving old dying game to new modern ones.</p>
-                    </div>
-                  </div>
-                  <div class="responsive hide-tablet hide-desktop hide-wide">
-                    <div class="layout-frame-43 reveal" data-layout="RichTextContainer">
-                      <p class="text layout-type-7 detail-18">ZAYA is an Iranian name means Generative which represents the main work </p>
-                      <p class="text layout-type-7 detail-18">of evolving old dying game to new modern ones.</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="responsive">
-                <div class="layout-frame-44">
-                  <div class="detail-8">
-                    <img decoding="async" width="6000" height="2454" src="../assets/zaya/09.png" alt="" loading="lazy" class="detail-19">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="layout-wrapper-3">
-            <div class="layout-content-5">
-              <div class="layout-frame-45">
-                <div class="layout-frame-46" data-layout="RichTextContainer">
-                  <h3 class="text layout-type-5">Logo</h3>
-                </div>
-              </div>
-              <div class="layout-frame-wrap hide-tablet">
-                <video src="../assets/zaya/demo-10.mp4" loop="" preload="none" poster="../assets/zaya/11.png" muted="" playsinline="" class="detail-20"></video>
-              </div>
-              <div class="layout-frame-wrap-2 hide-phone">
-                <video src="../assets/zaya/demo-10.mp4" loop="" preload="none" poster="../assets/zaya/11.png" muted="" playsinline="" class="detail-20"></video>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Branding -->
-      <div class="layout-frame-47">
-        <div class="layout-frame-48 reveal">
-          <div class="layout-frame-49">
-            <div class="layout-frame-50" data-layout="RichTextContainer">
-              <h3 class="text layout-type-5">Branding</h3>
-            </div>
-          </div>
-          <div class="responsive">
-            <div class="layout-banner-2">
-              <div class="detail-8">
-                <img decoding="async" width="2142" height="1820" src="../assets/zaya/12.png" alt="" loading="lazy" class="detail-9">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="layout-frame-51 reveal">
-          <div class="responsive">
-            <div class="layout-banner-3">
-              <div class="detail-8">
-                <img decoding="async" width="2142" height="1820" src="../assets/zaya/13.png" alt="" loading="lazy" class="detail-9">
-              </div>
-            </div>
-          </div>
-          <div class="responsive">
-            <div class="layout-banner-4">
-              <div class="detail-8">
-                <img decoding="async" width="1784" height="847" src="../assets/zaya/14.png" alt="" loading="lazy" class="detail-9">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="layout-container-9 hide-wide hide-desktop hide-phone">
-          <div class="layout-wrapper-4">
-            <div class="layout-container-10">
-              <div class="layout-content-6">
-                <div class="layout-frame-52" data-border="true"></div>
-                <div class="layout-frame-53" data-border="true"></div>
-                <div class="layout-frame-54" data-border="true"></div>
-                <div class="layout-frame-55" data-border="true"></div>
-                <div class="layout-frame-56" data-border="true"></div>
-                <div class="layout-frame-57" data-border="true"></div>
-                <div class="layout-frame-58" data-border="true"></div>
-                <div class="layout-frame-59" data-border="true"></div>
-                <div class="layout-frame-60" data-border="true"></div>
-                <div class="layout-frame-61" data-border="true"></div>
-                <div class="layout-frame-62" data-border="true"></div>
-                <div class="layout-frame-63" data-border="true"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="layout-container-11 hide-tablet hide-phone">
-        <div class="layout-wrapper-5">
-          <div class="layout-container-12">
-            <div class="layout-content-7">
-              <div class="layout-frame-64" data-border="true"></div>
-              <div class="layout-frame-65" data-border="true"></div>
-              <div class="layout-frame-66" data-border="true"></div>
-              <div class="layout-frame-67" data-border="true"></div>
-              <div class="layout-frame-68" data-border="true"></div>
-              <div class="layout-frame-69" data-border="true"></div>
-              <div class="layout-frame-70" data-border="true"></div>
-              <div class="layout-frame-71" data-border="true"></div>
-              <div class="layout-frame-72" data-border="true"></div>
-              <div class="layout-frame-73" data-border="true"></div>
-              <div class="layout-frame-74" data-border="true"></div>
-              <div class="layout-frame-75" data-border="true"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Personas -->
-      <div class="layout-container-13">
-        <div class="layout-wrapper-6">
-          <div class="layout-frame-76">
-            <div class="layout-frame-77" data-layout="RichTextContainer">
-              <h3 class="text layout-type-5">Personas</h3>
-            </div>
-          </div>
-          <div class="layout-content-8">
-            <div class="layout-about-4">
-              <div class="layout-frame-wrap-3">
-                <div class="layout-frame-78 layout-layout detail-21">
-                  <div data-layout="Stack" id="rHPHA3ei0" class="layout-myah detail-22">
-                    <div class="layout-avatar detail-23">
-                      <div class="detail-8">
-                        <img decoding="async" width="440" height="440" src="../assets/site/profile-q8igg.png" alt="" loading="lazy" class="detail-9">
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="layout-frame-79">
-                <div class="responsive hide-tablet hide-phone hide-desktop">
-                  <div class="layout-frame-80 reveal" data-layout="RichTextContainer">
-                    <p class="text detail-24">Iranian 40 years Female</p>
-                    <p class="text detail-24">House keeper, Mother</p>
-                    <p class="text detail-24">Tehran, Iran</p>
-                  </div>
-                </div>
-                <div class="responsive hide-phone hide-desktop hide-wide">
-                  <div class="layout-frame-80 reveal" data-layout="RichTextContainer">
-                    <p class="text detail-25">Iranian 40 years Female</p>
-                    <p class="text detail-25">House keeper, Mother</p>
-                    <p class="text detail-26">Tehran, Iran</p>
-                  </div>
-                </div>
-                <div class="responsive hide-tablet hide-desktop hide-wide">
-                  <div class="layout-frame-80 reveal" data-layout="RichTextContainer">
-                    <p class="text detail-27">Iranian 40 years Female</p>
-                    <p class="text detail-27">House keeper, Mother</p>
-                    <p class="text detail-28">Tehran, Iran</p>
-                  </div>
-                </div>
-                <div class="responsive hide-tablet hide-phone hide-wide">
-                  <div class="layout-frame-80 reveal" data-layout="RichTextContainer">
-                    <p class="text detail-29">Iranian 40 years Female</p>
-                    <p class="text detail-29">House keeper, Mother</p>
-                    <p class="text detail-30">Tehran, Iran</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="layout-text-4">
-              <div class="responsive hide-tablet hide-phone">
-                <div class="layout-content-9 reveal" data-layout="RichTextContainer">
-                  <p class="text layout-type-7 detail-11">Frustrations:</p>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Kids are always on their phones</p></li>
-                    <li class="text"><p class="text detail-12">Lack of attractive plan for more time together</p></li>
-                    <li class="text"><p class="text detail-12">Missing old days playing with neigbours in the street</p></li>
-                  </ul>
-                  <p class="text layout-type-7 detail-11">Needs:</p>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Bring your children together with a fun well-designed indoor game</p></li>
-                    <li class="text"><p class="text detail-12">Play similar games to Old-school ones</p></li>
-                  </ul>
-                  <p class="text layout-type-7 detail-12">Golas:</p>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Keep children away from the internet</p></li>
-                    <li class="text"><p class="text detail-12">Enjoy playing</p></li>
-                  </ul>
-                </div>
-              </div>
-              <div class="responsive hide-phone hide-desktop hide-wide">
-                <div class="layout-content-9 reveal" data-layout="RichTextContainer">
-                  <h2 class="text layout-type-6 detail-11">Frustrations:</h2>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Kids are always on their phones</p></li>
-                    <li class="text"><p class="text detail-12">Lack of attractive plan for more time together</p></li>
-                    <li class="text"><p class="text detail-12">Missing old days playing with neigbours in the street</p></li>
-                  </ul>
-                  <h2 class="text layout-type-6 detail-11">Needs:</h2>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Bring your children together with a fun well-designed indoor game</p></li>
-                    <li class="text"><p class="text detail-12">Play similar games to Old-school ones</p></li>
-                  </ul>
-                  <h2 class="text layout-type-6 detail-12">Golas:</h2>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Keep children away from the internet</p></li>
-                    <li class="text"><p class="text detail-12">Enjoy playing</p></li>
-                  </ul>
-                </div>
-              </div>
-              <div class="responsive hide-tablet hide-desktop hide-wide">
-                <div class="layout-content-9 reveal" data-layout="RichTextContainer">
-                  <p class="text layout-type-7">Frustrations:</p>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Kids are always on their phones</p></li>
-                    <li class="text"><p class="text detail-12">Lack of attractive plan for more time together</p></li>
-                    <li class="text"><p class="text detail-12">Missing old days playing with neigbours in the street</p></li>
-                  </ul>
-                  <p class="text layout-type-7">Needs:</p>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Bring your children together with a fun well-designed indoor game</p></li>
-                    <li class="text"><p class="text detail-12">Play similar games to Old-school ones</p></li>
-                  </ul>
-                  <p class="text layout-type-7 detail-18">Golas:</p>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Keep children away from the internet</p></li>
-                    <li class="text"><p class="text detail-12">Enjoy playing</p></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="layout-content-10">
-            <div class="layout-about-5">
-              <div class="layout-frame-wrap-4">
-                <div class="layout-frame-78 layout-layout-2 detail-21">
-                  <div data-layout="Stack" id="k8F5DHxTd" class="layout-myah detail-22">
-                    <div class="layout-avatar detail-23">
-                      <div class="detail-8">
-                        <img decoding="async" width="440" height="440" src="../assets/site/profile-bpewv.png" alt="" loading="lazy" class="detail-9">
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="layout-frame-81">
-                <div class="responsive hide-tablet hide-phone hide-desktop">
-                  <div class="layout-frame-82 reveal" data-layout="RichTextContainer">
-                    <p class="text detail-24">Iranian 23 years Male</p>
-                    <p class="text detail-24">Immigrant, Student</p>
-                    <p class="text detail-24">Trento, Canada</p>
-                  </div>
-                </div>
-                <div class="responsive hide-phone hide-desktop hide-wide">
-                  <div class="layout-frame-82 reveal" data-layout="RichTextContainer">
-                    <p class="text detail-26">Iranian 23 years Male</p>
-                    <p class="text detail-26">Immigrant, Student</p>
-                    <p class="text detail-26">Trento, Canada</p>
-                  </div>
-                </div>
-                <div class="responsive hide-tablet hide-desktop hide-wide">
-                  <div class="layout-frame-82 reveal" data-layout="RichTextContainer">
-                    <p class="text detail-31">Iranian 23 years Male</p>
-                    <p class="text detail-31">Immigrant, Student</p>
-                    <p class="text detail-31">Trento, Canada</p>
-                  </div>
-                </div>
-                <div class="responsive hide-tablet hide-phone hide-wide">
-                  <div class="layout-frame-82 reveal" data-layout="RichTextContainer">
-                    <p class="text detail-30">Iranian 23 years Male</p>
-                    <p class="text detail-30">Immigrant, Student</p>
-                    <p class="text detail-30">Trento, Canada</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="layout-text-5">
-              <div class="responsive hide-tablet hide-phone">
-                <div class="layout-content-11 reveal" data-layout="RichTextContainer">
-                  <p class="text layout-type-7 detail-11">Frustrations:</p>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Incapable of playing indoor with a small house</p></li>
-                    <li class="text"><p class="text detail-12">Lack of knowledge of Iran’s culture and games</p></li>
-                    <li class="text"><p class="text detail-12">Experiencing culture shock</p></li>
-                  </ul>
-                  <p class="text layout-type-7 detail-11">Needs:</p>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Portable games taking up less space</p></li>
-                    <li class="text"><p class="text detail-12">Conveniently learn about Iran traditions</p></li>
-                    <li class="text"><p class="text detail-12">Feel more at home by sharing Iranian culture with foreigners</p></li>
-                  </ul>
-                  <p class="text layout-type-7 detail-12">Golas:</p>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Communicate with foreigners</p></li>
-                    <li class="text"><p class="text detail-12">Present Iran’s culture to others</p></li>
-                  </ul>
-                </div>
-              </div>
-              <div class="responsive hide-phone hide-desktop hide-wide">
-                <div class="layout-content-11 reveal" data-layout="RichTextContainer">
-                  <h2 class="text layout-type-6 detail-11">Frustrations:</h2>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Incapable of playing indoor with a small house</p></li>
-                    <li class="text"><p class="text detail-12">Lack of knowledge of Iran’s culture and games</p></li>
-                    <li class="text"><p class="text detail-12">Experiencing culture shock</p></li>
-                  </ul>
-                  <h2 class="text layout-type-6 detail-11">Needs:</h2>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Portable games taking up less space</p></li>
-                    <li class="text"><p class="text detail-12">Conveniently learn about Iran traditions</p></li>
-                    <li class="text"><p class="text detail-12">Feel more at home by sharing Iranian culture with foreigners</p></li>
-                  </ul>
-                  <h2 class="text layout-type-6 detail-12">Golas:</h2>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Communicate with foreigners</p></li>
-                    <li class="text"><p class="text detail-12">Present Iran’s culture to others</p></li>
-                  </ul>
-                </div>
-              </div>
-              <div class="responsive hide-tablet hide-desktop hide-wide">
-                <div class="layout-content-11 reveal" data-layout="RichTextContainer">
-                  <p class="text layout-type-7">Frustrations:</p>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Incapable of playing indoor with a small house</p></li>
-                    <li class="text"><p class="text detail-12">Lack of knowledge of Iran’s culture and games</p></li>
-                    <li class="text"><p class="text detail-12">Experiencing culture shock</p></li>
-                  </ul>
-                  <p class="text layout-type-7">Needs:</p>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Portable games taking up less space</p></li>
-                    <li class="text"><p class="text detail-12">Conveniently learn about Iran traditions</p></li>
-                    <li class="text"><p class="text detail-12">Feel more at home by sharing Iranian culture with foreigners</p></li>
-                  </ul>
-                  <p class="text layout-type-7 detail-12">Golas:</p>
-                  <ul class="text layout-type-2 detail-11">
-                    <li class="text"><p class="text detail-12">Communicate with foreigners</p></li>
-                    <li class="text"><p class="text detail-12">Present Iran’s culture to others</p></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Poster Designs for Campains -->
-      <div class="layout-frame-83">
-        <div class="layout-frame-84 reveal">
-          <div class="layout-frame-85">
-            <div class="layout-frame-86" data-layout="RichTextContainer">
-              <h3 class="text layout-type-5">Poster Designs for Campains</h3>
-            </div>
-          </div>
-          <div class="layout-frame-87">
-            <div class="responsive">
-              <div class="layout-banner-5">
-                <div class="detail-8">
-                  <img decoding="async" width="1966" height="1601" src="../assets/zaya/15.png" alt="" loading="lazy" class="detail-19">
-                </div>
-              </div>
-            </div>
-            <div class="responsive">
-              <div class="layout-banner-6">
-                <div class="detail-8">
-                  <img decoding="async" width="1966" height="1601" src="../assets/zaya/15.png" alt="" loading="lazy" class="detail-9">
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="layout-frame-88">
-        <div class="layout-frame-89 reveal">
-          <div class="responsive">
-            <div class="layout-banner-7">
-              <div class="detail-8">
-                <img decoding="async" width="923" height="1280" src="../assets/zaya/16.jpeg" alt="" loading="lazy" class="detail-19">
-              </div>
-            </div>
-          </div>
-          <div class="responsive">
-            <div class="layout-banner-8">
-              <div class="detail-8">
-                <img decoding="async" width="923" height="1280" src="../assets/zaya/17.jpeg" alt="" loading="lazy" class="detail-19">
-              </div>
-            </div>
-          </div>
-          <div class="responsive">
-            <div class="layout-banner-9">
-              <div class="detail-8">
-                <img decoding="async" width="923" height="1280" src="../assets/zaya/18.jpeg" alt="" loading="lazy" class="detail-19">
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Packaging -->
-      <div class="layout-frame-90">
-        <div class="layout-frame-91 reveal">
-          <div class="layout-frame-92">
-            <div class="layout-frame-93" data-layout="RichTextContainer">
-              <h3 class="text layout-type-5">Packaging</h3>
-            </div>
-          </div>
-          <div class="responsive">
-            <div class="layout-banner-10">
-              <div class="detail-8">
-                <img decoding="async" width="2542" height="1373" src="../assets/zaya/19.png" alt="" loading="lazy" class="detail-19">
-              </div>
-            </div>
-          </div>
-          <div class="layout-frame-94">
-            <div class="responsive">
-              <div class="layout-banner-11">
-                <div class="detail-8">
-                  <img decoding="async" width="1267" height="901" src="../assets/zaya/20.png" alt="" loading="lazy" class="detail-19">
-                </div>
-              </div>
-            </div>
-            <div class="responsive">
-              <div class="layout-banner-12">
-                <div class="detail-8">
-                  <img decoding="async" width="2128" height="510" src="../assets/zaya/21.png" alt="" loading="lazy" class="detail-19">
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="layout-frame-95">
-            <div class="responsive">
-              <div class="layout-banner-13">
-                <div class="detail-8">
-                  <img decoding="async" width="689" height="627" src="../assets/zaya/22.jpeg" alt="" loading="lazy" class="detail-19">
-                </div>
-              </div>
-            </div>
-            <div class="responsive">
-              <div class="layout-banner-14">
-                <div class="detail-8">
-                  <img decoding="async" width="414" height="538" src="../assets/zaya/23.jpeg" alt="" loading="lazy" class="detail-19">
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- UI UX Design -->
-      <div class="layout-frame-96">
-        <div class="layout-frame-97 reveal">
-          <div class="layout-frame-98">
-            <div class="layout-frame-99" data-layout="RichTextContainer">
-              <h3 class="text layout-type-5">UI UX Design</h3>
-            </div>
-          </div>
-          <div class="layout-frame-wrap-5">
-            <article class="youtube detail-32">
-              <img decoding="async" src="../assets/posters/DCqvoKeFyYc.webp" alt="" loading="lazy" class="detail-33">
-              <iframe loading="lazy" title="Zaya video" allow="presentation; fullscreen; accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" data-video="https://www.youtube.com/embed/DCqvoKeFyYc?iv_load_policy=3&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&amp;autoplay=0" allowfullscreen="" class="detail-34"></iframe>
-              <button aria-label="Play Zaya video" class="detail-35"><svg height="100%" version="1.1" viewBox="0 0 68 48" width="100%"><path d="M66.52,7.74c-0.78-2.93-2.49-5.41-5.42-6.19C55.79,.13,34,0,34,0S12.21,.13,6.9,1.55 C3.97,2.33,2.27,4.81,1.48,7.74C0.06,13.05,0,24,0,24s0.06,10.95,1.48,16.26c0.78,2.93,2.49,5.41,5.42,6.19 C12.21,47.87,34,48,34,48s21.79-0.13,27.1-1.55c2.93-0.78,4.64-3.26,5.42-6.19C67.94,34.95,68,24,68,24S67.94,13.05,66.52,7.74z" fill="#212121" fill-opacity="0.8" style="transition:fill .1s cubic-bezier(0.4, 0, 1, 1), fill-opacity .1s cubic-bezier(0.4, 0, 1, 1)"></path><path d="M 45,24 27,14 27,34" fill="#fff"></path></svg></button>
-              <a href="https://www.youtube.com/watch?v=DCqvoKeFyYc" target="_blank" rel="noopener" class="watch">Watch on YouTube</a>
-            </article>
-          </div>
-          <div class="responsive">
-            <div class="layout-banner-15">
-              <div class="detail-8">
-                <img decoding="async" width="6000" height="3510" src="../assets/zaya/24.jpg" alt="" loading="lazy" class="detail-9">
-              </div>
-            </div>
-          </div>
-          <div class="responsive hide-tablet">
-            <div class="layout-banner-16 hide-wide hide-desktop hide-phone">
-              <div class="detail-8">
-                <img decoding="async" width="6000" height="3963" src="../assets/zaya/25.jpg" alt="" loading="lazy" class="detail-9">
-              </div>
-            </div>
-          </div>
-          <div class="responsive hide-phone hide-desktop hide-wide">
-            <div class="layout-banner-16 hide-wide hide-desktop hide-phone">
-              <div class="detail-8">
-                <img decoding="async" width="6000" height="3963" src="../assets/zaya/25.jpg" alt="" loading="lazy" class="detail-9">
-              </div>
-            </div>
-          </div>
-          <div class="responsive hide-phone">
-            <div class="layout-banner-17 hide-wide hide-desktop hide-tablet">
-              <div class="detail-8">
-                <img decoding="async" width="6000" height="3963" src="../assets/zaya/25.jpg" alt="" loading="lazy" class="detail-9">
-              </div>
-            </div>
-          </div>
-          <div class="responsive hide-tablet hide-desktop hide-wide">
-            <div class="layout-banner-17 hide-wide hide-desktop hide-tablet">
-              <div class="detail-8">
-                <img decoding="async" width="6000" height="3963" src="../assets/zaya/25.jpg" alt="" loading="lazy" class="detail-9">
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="layout-frame-100 hide-tablet hide-phone">
-        <div class="layout-frame-101 reveal">
-          <div class="responsive">
-            <div class="layout-banner-18">
-              <div class="detail-8">
-                <img decoding="async" width="6000" height="3963" src="../assets/zaya/25.jpg" alt="" loading="lazy" class="detail-9">
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- contact -->
-      <div class="contact-anchor" id="contact"></div>
-
-      <!-- Contact -->
-      <div class="layout-footer">
-        <div class="layout-wrapper-7">
-          <div class="layout-container-14">
-            <div class="layout-cta-links">
-              <div class="responsive hide-tablet hide-phone hide-desktop">
-                <div class="layout-frame-wrap-6">
-                  <div class="panel-layout layout-default layout-frame-6 layout-default-2 contact-panel detail-36">
-                    <div class="contact-art" aria-hidden="true">
-                      <div></div>
-                      <div></div>
-                      <div></div>
-                    </div>
-                    <div class="layout-frame-102 detail-37">
-                      <div class="layout-frame-103 detail-38">
-                        <div class="detail-8">
-                          <img decoding="async" width="400" height="400" src="../assets/site/avatar.jpg" alt="" loading="lazy" class="detail-9">
-                        </div>
-                      </div>
-                      <div class="layout-frame-104 detail-39" data-layout="RichTextContainer">
-                        <p class="text layout-type-10 detail-40">Golnaz Safari - Visual Communication Designer</p>
-                      </div>
-                    </div>
-                    <div class="layout-head detail-37">
-                      <div class="layout-heading detail-41" data-layout="RichTextContainer">
-                        <h2 class="text layout-type-6 detail-42">– Let's Explore How My Work Can Add Value to Your Team! </h2>
-                      </div>
-                    </div>
-                    <div class="layout-frame-wrap-7">
-                      <a class="button-layout layout-top-15 layout-top-16 contact-link round-button detail-43" href="mailto:gsafari@purdue.edu">
-                        <div class="layout-glow detail-44"></div>
-                        <div class="layout-stroke detail-45"></div>
-                        <div class="layout-fill detail-46"></div>
-                        <div class="layout-text-6 detail-47" data-layout="RichTextContainer">
-                          <p class="text detail-48">Get in touch</p>
-                        </div>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="responsive hide-phone hide-wide">
-                <div class="layout-frame-wrap-6">
-                  <div class="panel-layout layout-default layout-frame-6 layout-default-2 layout-layout-3 contact-panel detail-49">
-                    <div class="contact-art" aria-hidden="true">
-                      <div></div>
-                      <div></div>
-                      <div></div>
-                    </div>
-                    <div class="layout-frame-102 detail-50">
-                      <div class="layout-frame-103 detail-50">
-                        <div class="detail-8">
-                          <img decoding="async" width="400" height="400" src="../assets/site/avatar.jpg" alt="" loading="lazy" class="detail-9">
-                        </div>
-                      </div>
-                      <div class="layout-frame-104 detail-39" data-layout="RichTextContainer">
-                        <p class="text layout-type-10 detail-40">Golnaz Safari - Visual Communication Designer</p>
-                      </div>
-                    </div>
-                    <div class="layout-head detail-50">
-                      <div class="layout-heading detail-51" data-layout="RichTextContainer">
-                        <p class="text detail-52">– Let's Explore How My Work Can Add Value to Your Team! </p>
-                      </div>
-                    </div>
-                    <div class="layout-frame-wrap-7">
-                      <a class="button-layout layout-top-15 layout-top-16 contact-link round-button detail-43" href="mailto:gsafari@purdue.edu">
-                        <div class="layout-glow detail-44"></div>
-                        <div class="layout-stroke detail-45"></div>
-                        <div class="layout-fill detail-46"></div>
-                        <div class="layout-text-6 detail-47" data-layout="RichTextContainer">
-                          <p class="text detail-48">Get in touch</p>
-                        </div>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="responsive hide-tablet hide-desktop hide-wide">
-                <div class="layout-frame-wrap-6">
-                  <div class="panel-layout layout-default layout-frame-6 layout-default-2 layout-layout-4 contact-panel detail-49">
-                    <div class="contact-art" aria-hidden="true">
-                      <div></div>
-                      <div></div>
-                      <div></div>
-                    </div>
-                    <div class="layout-frame-102 detail-50">
-                      <div class="layout-frame-103 detail-50">
-                        <div class="detail-8">
-                          <img decoding="async" width="400" height="400" src="../assets/site/avatar.jpg" alt="" loading="lazy" class="detail-9">
-                        </div>
-                      </div>
-                      <div class="layout-frame-104 detail-39" data-layout="RichTextContainer">
-                        <p class="text layout-type-10 detail-40">Golnaz Safari - Visual Communication Designer</p>
-                      </div>
-                    </div>
-                    <div class="layout-head detail-50">
-                      <div class="layout-heading detail-41" data-layout="RichTextContainer">
-                        <h2 class="text layout-type-6 detail-42">– Let's Explore How My Work Can Add Value to Your Team! </h2>
-                      </div>
-                    </div>
-                    <div class="layout-frame-wrap-7">
-                      <a class="button-layout layout-top-15 layout-top-16 contact-link round-button detail-43" href="mailto:gsafari@purdue.edu">
-                        <div class="layout-glow detail-44"></div>
-                        <div class="layout-stroke detail-45"></div>
-                        <div class="layout-fill detail-46"></div>
-                        <div class="layout-text-6 detail-47" data-layout="RichTextContainer">
-                          <p class="text detail-48">Get in touch</p>
-                        </div>
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="layout-social-media">
-              <a class="layout-frame-105 layout-frame-106" data-border="true" href="https://www.linkedin.com/in/Golnazsafari" target="_blank" rel="noopener">
-                <div class="layout-name">
-                  <div data-layout="SVG" class="layout-icon detail-53" aria-hidden="true">
-                    <div class="svgContainer detail-54">
-                      <svg style="width:100%;height:100%;" viewBox="0 0 32 33"><use href="#svg-1537900715_1701"></use></svg>
-                    </div>
-                  </div>
-                  <div class="layout-text-7" data-layout="RichTextContainer">
-                    <p class="text detail-55">LinkedIn</p>
-                  </div>
-                </div>
-                <div class="layout-arrow-right">
-                  <div data-layout="SVG" class="layout-icon-2 detail-53" aria-hidden="true">
-                    <div class="svgContainer detail-54">
-                      <svg style="width:100%;height:100%;" viewBox="0 0 16 17"><use href="#svg-714564608_256"></use></svg>
-                    </div>
-                  </div>
-                </div>
-              </a>
-            </div>
-          </div>
-        </div>
+<main>
+  <section class="unbox" id="top" data-name="The box" data-beats="0,.8">
+    <div class="stick" data-screen="box">
+      <div class="turn-area" aria-hidden="true"></div>
+      <h1><span class="sr">Zaya</span><span class="word" aria-hidden="true"><img src="./img/04.webp" width="486" height="730" alt=""><img src="./img/05.webp" width="486" height="730" alt=""><img class="stillbox" src="./assets/box.webp" alt=""><img src="./img/06.webp" width="486" height="730" alt=""><img src="./img/07.webp" width="486" height="730" alt=""></span></h1>
+      <div class="intro">
+        <p class="kind">Board game</p>
+        <p class="tag">Zaya is not just a nostalgic tribute; it is a movement to preserve cultural identity and encourage active social interaction in a modern context.</p>
+        <div class="act"><button type="button" class="btn openit">Open the box</button><p class="hint">Scroll to continue,<br> or drag the box to turn it.</p></div>
       </div>
     </div>
-  </main>
-  <dialog id="menu" aria-label="Navigation">
-    <form method="dialog"><button aria-label="Close menu" autofocus>Close <span aria-hidden="true">×</span></button></form>
-    <nav aria-label="Mobile">
-      <a href="../index.html">Home</a>
-      <a href="../project/index.html">Work</a>
-      <a href="../index.html#process">Process</a>
-      <a href="../index.html">Experience</a>
-      <a href="../index.html">FAQ</a>
-      <a class="linkedin" href="https://www.linkedin.com/in/babarogic/" target="_blank" rel="noopener">Linkedin <span aria-hidden="true">↗</span></a>
-      <a class="network" href="https://dribbble.com/babarogic" target="_blank" rel="noopener">Dribble <span aria-hidden="true">↗</span></a>
-      <a class="network" href="https://www.behance.net/babarogic" target="_blank" rel="noopener">Behance <span aria-hidden="true">↗</span></a>
-      <a class="network" href="https://www.instagram.com/babarogic" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a>
-    </nav>
-    <a class="resume" href="https://cal.com/babarogic/framer">Resume</a>
-  </dialog>
-  <div id="svg-templates" style="position: absolute; overflow: hidden; bottom: 0; left: 0; width: 0; height: 0; z-index: 0; contain: strict" aria-hidden="true">
-<svg width="32" height="33" viewBox="0 0 32 33" fill="none" id="svg-1537900715_1701">
-<g clip-path="url(#svg-1537900715_1701_clip0_45_27971)">
-<path d="M24.4829 24.4533H20.9209V18.93C20.9209 17.6129 20.8972 15.9174 19.0683 15.9174C17.2131 15.9174 16.9292 17.3524 16.9292 18.8341V24.453H13.3672V13.0948H16.7867V14.647H16.8346C17.1768 14.0676 17.6713 13.591 18.2655 13.2679C18.8596 12.9448 19.5311 12.7874 20.2085 12.8123C23.8188 12.8123 24.4844 15.1635 24.4844 18.2224L24.4829 24.4533ZM9.34808 11.5422C8.93925 11.5423 8.53957 11.4223 8.1996 11.1975C7.85963 10.9726 7.59465 10.653 7.43813 10.2791C7.28161 9.9051 7.24059 9.49359 7.32028 9.09655C7.39997 8.69951 7.59678 8.33478 7.88581 8.04849C8.17485 7.7622 8.54313 7.56721 8.94409 7.48816C9.34505 7.40912 9.76067 7.44957 10.1384 7.60442C10.5161 7.75926 10.839 8.02154 11.0662 8.35808C11.2934 8.69462 11.4147 9.09031 11.4148 9.49511C11.4148 9.76389 11.3614 10.03 11.2576 10.2784C11.1537 10.5267 11.0015 10.7524 10.8096 10.9425C10.6177 11.1326 10.3899 11.2834 10.1391 11.3863C9.88831 11.4892 9.61954 11.5422 9.34808 11.5422ZM11.1291 24.4533H7.56337V13.0948H11.1291V24.4533ZM26.2587 4.1735H5.77347C5.30851 4.1683 4.86047 4.34609 4.52784 4.66781C4.1952 4.98952 4.00519 5.42883 3.99951 5.8892V26.2568C4.00499 26.7174 4.1949 27.157 4.52752 27.4791C4.86014 27.8011 5.30828 27.9793 5.77347 27.9744H26.2587C26.7248 27.9802 27.1742 27.8025 27.5082 27.4805C27.8421 27.1585 28.0333 26.7183 28.0397 26.2568V5.88773C28.0331 5.42644 27.8418 4.98663 27.5078 4.66493C27.1739 4.34323 26.7246 4.16594 26.2587 4.17203" fill="#111011"></path>
-</g>
-<defs>
-<clipPath id="svg-1537900715_1701_clip0_45_27971">
-<rect width="24" height="24" fill="white" transform="translate(4 4.08594)"></rect>
-</clipPath>
-</defs>
-</svg>
-<svg width="16" height="17" viewBox="-1 -1 16 17" fill="none" id="svg-714564608_256">
-<path d="M0 7.08594H14M14 7.08594L7 0.0859375M14 7.08594L7 14.0859" stroke="#111011" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
-</svg>
-</div>
+  </section>
+
+  <section class="panel yellow" id="overview" data-screen="overview" data-name="Project Overview" data-lane="r"><div class="leaf"><div class="face halves">
+    <div>
+      <h2>Project Overview</h2>
+      <p class="lead">With rapid industrialization and urban expansion, opportunities for outdoor play have significantly diminished. The once vibrant culture of Iranian street games is fading, as open spaces in neighborhoods vanish and Western entertainment becomes increasingly dominant.</p>
+      <p>This transformation not only limits physical activity for children but also distances the younger generation from their cultural heritage. Zaya aims to revitalize Iranian cultural games by reimagining them for contemporary settings, particularly indoor environments, where space is limited yet interaction is still possible.</p>
+    </div>
+    <div>
+      <button class="open pcover" type="button" data-full="./full/cover.webp" aria-label="Open a larger view of the packaging image"><img src="./img/cover.webp" width="1600" height="1010" loading="lazy" alt="Two yellow Zaya game boxes with navy lids, printed with children playing a ball game called RUN"></button>
+      <dl class="facts"><div><dt>Industry</dt><dd>Game Design</dd></div><div><dt>Deliverable</dt><dd>Branding, Product Design</dd></div><div><dt>Team</dt><dd>Solo Project</dd></div><div><dt>Timeline</dt><dd>Jan 2023 - Jun 2023</dd></div><div><dt>Stage</dt><dd>Initial concept</dd></div></dl>
+    </div>
+  </div></div></section>
+
+  <section class="panel mist" id="problem" data-screen="problem" data-name="Problem Statement" data-lane="r row" data-fold><div class="leaf"><div class="face aside">
+    <div class="side"><h2>Problem Statement</h2></div>
+    <ul class="cards">
+        <li class="card"><div class="turn"><div class="q" aria-hidden="true"></div><div class="a"><p>Iranian traditional games are becoming unfamiliar to the younger generation.</p></div></div><button type="button" class="over" aria-pressed="false">Turn over</button></li>
+        <li class="card"><div class="turn"><div class="q" aria-hidden="true"></div><div class="a"><p>Industrialized urban areas no longer offer the vast open spaces needed for outdoor play.</p></div></div><button type="button" class="over" aria-pressed="false">Turn over</button></li>
+        <li class="card"><div class="turn"><div class="q" aria-hidden="true"></div><div class="a"><p>Cultural games are at risk of extinction as modern lifestyles shift toward individual digital experiences.</p></div></div><button type="button" class="over" aria-pressed="false">Turn over</button></li>
+    </ul>
+  </div></div></section>
+
+  <section class="panel navy" id="goals" data-screen="goals" data-name="Goals" data-lane="l" data-fold><div class="leaf"><div class="face stack">
+    <h2>Goals</h2>
+    <ul class="spots">
+      <li><p>To promote Iranian traditional games as fun, engaging, and culturally rich forms of play.</p></li>
+      <li><p>To redesign and adapt outdoor street games for indoor and small-space environments.</p></li>
+      <li><p>To foster inclusive social connections by encouraging cross-cultural participation in these games.</p></li>
+    </ul>
+  </div></div></section>
+
+  <section class="panel cream" id="personas" data-screen="personas" data-name="Personas" data-lane="l row" data-fold><div class="leaf"><div class="face aside">
+    <div class="side"><h2>Personas</h2><img class="face-pic" src="./img/persona-mother.webp" width="1000" height="1000" loading="lazy" alt="Illustrated portrait of a smiling woman of about 40 with dark hair and a loose navy headscarf"><div><h3>Iranian, 40 Years Old, Female</h3><p>Housekeeper, Mother</p><p>Tehran, Iran</p></div></div>
+    <ul class="cards lists">
+        <li class="card"><div class="turn"><div class="q" aria-hidden="true"></div><div class="a"><h4>Frustrations:</h4><ul><li>Kids are always on their phones</li><li>Lack of attractive plans for more time together</li><li>Missing the old days of playing with neighbors in the street</li></ul></div></div><button type="button" class="over" aria-pressed="false">Turn over</button></li>
+        <li class="card"><div class="turn"><div class="q" aria-hidden="true"></div><div class="a"><h4>Needs:</h4><ul><li>Bring her children together with a fun, well-designed indoor game</li><li>Play games similar to <span class="nb">old-school</span> ones</li></ul></div></div><button type="button" class="over" aria-pressed="false">Turn over</button></li>
+        <li class="card"><div class="turn"><div class="q" aria-hidden="true"></div><div class="a"><h4>Goals:</h4><ul><li>Keep children away from the internet</li><li>Enjoy playing</li></ul></div></div><button type="button" class="over" aria-pressed="false">Turn over</button></li>
+    </ul>
+  </div></div></section>
+  <section class="panel cream second" id="student" data-screen="student" data-name="Personas" data-lane="r"><div class="leaf"><div class="face aside">
+    <div class="side"><h2>Personas</h2><img class="face-pic" src="./img/persona-student.webp" width="1000" height="1000" loading="lazy" alt="Illustrated portrait of a smiling young man with short black hair and freckles, in a navy winter jacket"><div><h3>Iranian, 23 Years Old, Male</h3><p>Immigrant, Student</p><p>Toronto, Canada</p></div></div>
+    <ul class="cards lists">
+        <li class="card"><div class="turn"><div class="q" aria-hidden="true"></div><div class="a"><h4>Frustrations:</h4><ul><li>Incapable of playing indoors in a small house</li><li>Lack of knowledge of Iran’s culture and games</li><li>Experiencing culture shock</li></ul></div></div><button type="button" class="over" aria-pressed="false">Turn over</button></li>
+        <li class="card"><div class="turn"><div class="q" aria-hidden="true"></div><div class="a"><h4>Needs:</h4><ul><li>Portable games taking up less space</li><li>Conveniently learn about Iranian traditions</li></ul></div></div><button type="button" class="over" aria-pressed="false">Turn over</button></li>
+        <li class="card"><div class="turn"><div class="q" aria-hidden="true"></div><div class="a"><h4>Goals:</h4><ul><li>Feel more at home by sharing Iranian culture with foreigners</li><li>Communicate with foreigners</li><li>Present Iran’s culture to others</li></ul></div></div><button type="button" class="over" aria-pressed="false">Turn over</button></li>
+    </ul>
+  </div></div></section>
+
+  <section class="panel mist" id="typeface" data-screen="typeface" data-name="Typeface" data-lane="r" data-fold><div class="leaf"><div class="face stack">
+    <h2>Typeface</h2>
+    <div class="letters" role="group" aria-label="The four letters of the Zaya typeface"><img src="./img/04.webp" width="486" height="730" loading="lazy" alt="Letter Z"><img src="./img/05.webp" width="486" height="730" loading="lazy" alt="Letter A with a square top"><img src="./img/06.webp" width="486" height="730" loading="lazy" alt="Letter Y"><img src="./img/07.webp" width="486" height="730" loading="lazy" alt="Letter A with a round top"></div>
+    <p class="lead">ZAYA is an Iranian name meaning “generative,” which represents the main work of evolving old, dying games into new, modern ones.</p>
+  </div></div></section>
+  <section class="panel mist" id="wordmark" data-screen="wordmark" data-name="Typeface" data-lane="r row"><div class="leaf"><div class="face stack">
+    <button class="open p09" type="button" data-full="./full/09.webp" aria-label="Open a larger view of the wordmark grid"><img src="./img/09.webp" width="1600" height="654" loading="lazy" alt="The Zaya wordmark and the words Board Game drawn on a square construction grid"></button>
+    <img class="strip" src="./img/03.webp" width="1600" height="196" loading="lazy" alt="Zaya Board Game in one line">
+  </div></div></section>
+
+  <section class="lock cream" id="logo" data-name="Logo" data-lane="l" data-beats="0,1"><div class="stick" data-screen="logo">
+    <div class="side"><h2>Logo</h2><p class="hint">Drag to turn the logo. <span class="moving">Scroll to lock the letters together.</span></p></div><div class="mark-slot"></div>
+  </div></section>
+
+  <section class="panel yellow" id="color" data-screen="color" data-name="Color" data-lane="l row" data-fold><div class="leaf"><div class="face stack">
+    <h2 class="sr">Logo and Color</h2>
+    <div class="rings">
+      <div class="m1"><video src="../assets/zaya/demo-10.mp4" width="1080" height="1080" muted loop playsinline preload="none" poster="./assets/logo-poster.webp" aria-label="Animation: the letters of Zaya join into the logo"></video></div>
+      <div class="m2"><img src="./img/08.webp" width="1394" height="1600" loading="lazy" alt="Zaya logo mark"></div>
+      <div class="m3"><img src="./img/11.webp" width="1600" height="1027" loading="lazy" alt="Zaya logo: the four letters joined into one mark, above the words Board Game"></div>
+      <div class="c1"><b>#FFC40C</b><p>Primary Color</p></div>
+      <div class="c2"><b>#1A3764</b><p>Primary Color</p></div>
+      <div class="c3"><b>#FFF3D0</b><p>Secondary Color</p></div>
+      <div class="c4"><b>#D0D7E1</b><p>Secondary Color</p></div>
+    </div>
+  </div></div></section>
+
+  <section class="panel cream" id="branding" data-screen="branding" data-name="Branding" data-lane="r row" data-fold><div class="leaf"><div class="face stack">
+    <h2>Branding</h2>
+    <div class="pieces"><button class="open p12" type="button" aria-label="Open a larger view of the stationery image"><img src="./img/12.webp" width="1600" height="1359" loading="lazy" alt="Zaya letterhead, envelopes, cards and pencils in yellow and navy"></button><button class="open p13" type="button" aria-label="Open a larger view of the shopping bag image"><img src="./img/13.webp" width="1600" height="1359" loading="lazy" alt="Two yellow Zaya paper bags with the navy logo"></button><button class="open p14" type="button" aria-label="Open a larger view of the packing tape image"><img src="./img/14.webp" width="1600" height="760" loading="lazy" alt="Rolls of Zaya packing tape printed with the logo"></button></div>
+  </div></div></section>
+
+  <section class="panel navy" id="posters" data-screen="posters" data-name="Posters" data-lane="l" data-fold><div class="leaf"><div class="face stack">
+    <h2>Poster Designs for Campaigns</h2>
+    <div class="fan"><button class="open p16" type="button" aria-label="Open a larger view of the first game poster"><img src="./img/16.webp" width="923" height="1280" loading="lazy" alt="Poster: Do you know this game? Two sticks on two bricks, traced with yellow lines"></button><button class="open p17" type="button" aria-label="Open a larger view of the Haft Sang poster"><img src="./img/17.webp" width="923" height="1280" loading="lazy" alt="Poster: Have you ever heard of Haft Sang? Seven stacked stones and a ball, traced with yellow lines"></button><button class="open p18" type="button" aria-label="Open a larger view of the second game poster"><img src="./img/18.webp" width="923" height="1280" loading="lazy" alt="Poster: Have you ever played this game? Small stones balanced on the back of a hand, traced with yellow lines"></button></div>
+  </div></div></section>
+  <section class="panel navy" id="letters" data-screen="letters" data-name="Posters" data-lane="l row"><div class="leaf"><div class="face stack">
+    <button class="open p15" type="button" aria-label="Open a larger view of the letter posters"><img src="./img/15.webp" width="1600" height="1303" loading="lazy" alt="Two navy posters hung on clips with the letters Z and A outlined in yellow. No boundaries in playing indoors. Coming soon."></button>
+  </div></div></section>
+
+  <section class="panel yellow" id="packaging" data-screen="packaging" data-name="Packaging" data-lane="r" data-fold><div class="leaf"><div class="face viewer">
+    <div class="side"><h2>Packaging</h2>
+      <div class="plans"><button class="open p20" type="button" aria-label="Open a larger view of the lid drawing"><img data-bleed src="./img/20.webp" width="1267" height="901" loading="lazy" alt="Line drawing of the box closed, then with its lid lifted"></button><button class="open p21" type="button" aria-label="Open a larger view of the unfolding drawing"><img data-bleed src="./img/21.webp" width="1600" height="383" loading="lazy" alt="Line drawing of the box unfolding in four steps into a long board"></button></div>
+      <div class="act"><button type="button" class="btn lidbtn" aria-pressed="false">Lift the lid</button><p class="hint">Drag the box to see all four sides.</p></div></div>
+    <div class="box-slot" aria-hidden="true"></div>
+  </div></div></section>
+  <section class="panel yellow" id="design" data-screen="design" data-name="Packaging" data-lane="r row"><div class="leaf"><div class="face stack">
+    <button class="open p19" type="button" aria-label="Open a larger view of the box design image"><img src="./img/19.webp" width="1600" height="864" loading="lazy" alt="The Zaya box from two sides: children throwing a ball, and the game named RUN"></button>
+  </div></div></section>
+  <section class="panel yellow" id="board" data-screen="board" data-name="Packaging" data-lane="l"><div class="leaf"><div class="face stack">
+    <div class="boards"><button class="open p22" type="button" aria-label="Open a larger view of the unfolded board"><img src="./img/22.webp" width="689" height="627" loading="lazy" alt="The box unfolded into a long numbered board with pawns and question cards"></button><button class="open p23" type="button" aria-label="Open a larger view of the board from above"><img src="./img/23.webp" width="414" height="538" loading="lazy" alt="The unfolded board and question cards seen from above"></button></div>
+  </div></div></section>
+
+  <section class="panel mist" id="website" data-screen="website" data-name="UI/UX Design" data-lane="l" data-fold><div class="leaf"><div class="face stack">
+    <div class="desk">
+      <div class="desk-head"><h2>UI/UX Design</h2><div class="desk-acts"><button type="button" class="btn slim tour off">Play the demo again</button><button type="button" class="btn slim larger" aria-haspopup="dialog">Open a larger view</button></div><p class="hint"><span class="out">This is an interactive version of the website.<br> <span class="wide">Click</span><span class="narrow">Tap</span> inside the screen to explore it.</span><span class="in">Scroll inside the screen to see more,<br> or outside it to continue.</span></p></div>
+      <div class="laptop"><div class="lid"><div class="site" id="site" data-bleed data-prop role="group" aria-label="The Zaya website, playable"><noscript><img src="./img/24.webp" width="1600" height="936" alt=""></noscript></div></div><div class="base" aria-hidden="true"></div></div>
+    </div>
+  </div></div></section>
+  <section class="panel mist" id="film" data-screen="film" data-name="UI/UX Design" data-lane="l row"><div class="leaf"><div class="face film-set">
+    <div><h2>UI/UX Design</h2>
+    <a class="film" href="https://www.youtube.com/watch?v=DCqvoKeFyYc" target="_blank" rel="noopener"><img src="../assets/posters/DCqvoKeFyYc.webp" width="640" height="480" loading="lazy" alt="Zaya website shown on a laptop"><span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="currentColor"/></svg>Watch the film</span></a></div>
+    <div class="shots"><button class="open p24" type="button" data-full="./full/24.webp" aria-label="Open a larger view of the website screens"><img src="./img/24.webp" width="1600" height="936" loading="lazy" alt="Three Zaya website screens floating beside a monitor that says Hello, welcome to the new generation of board games"></button><button class="open p25" type="button" data-full="./full/25.webp" aria-label="Open a larger view of the full set of screens"><img src="./img/25.webp" width="1600" height="1057" loading="lazy" alt="A laptop on a wall of Zaya website pages in yellow, navy and white"></button></div>
+  </div></div></section>
+
+  <section class="panel cream learned" id="learned" data-screen="what-i-learned" data-name="What I Learned" data-lane="r" data-fold><div class="leaf"><div class="face stack">
+    <h2>What I Learned</h2>
+    <ul class="cards">
+        <li class="card"><div class="turn"><div class="q" aria-hidden="true"></div><div class="a"><div class="fields" role="img" aria-label="A girl throws a ball to a boy, the two children printed on the Zaya box"><img src="./assets/catch.webp" alt=""><img src="./assets/pitch.webp" alt=""><img class="ball" src="./assets/ball.svg" alt=""></div><p>Adapting a street game for indoor play taught me to distinguish the core of a game from its physical form. RUN, the board game developed in this project, is inspired by Vasati, a traditional Iranian game similar to dodgeball. Running and throwing a ball are difficult in a small indoor space, so the board game had to preserve what makes Vasati enjoyable, which is escaping from other players and combining teamwork with friendly competition.</p></div></div></li>
+        <li class="card"><div class="turn"><div class="q" aria-hidden="true"></div><div class="a"><div class="fields" role="img" aria-label="The two personas, the mother and the student"><img src="./img/persona-mother.webp" alt=""><img src="./img/persona-student.webp" alt=""></div><p>Developing the two personas helped me consider different levels of familiarity with Iranian culture. A mother in Tehran may remember these games from the past, while a student living abroad may discover them together with friends from other countries. This difference is reflected in the website, which asks visitors whether they are Iranian and welcomes each group with its own message, and in the packaging, which explains the traditional game behind RUN.</p></div></div></li>
+        <li class="card"><div class="turn"><div class="q" aria-hidden="true"></div><div class="a"><div class="fields" role="img" aria-label="The Zaya box next to the start field of the board"><span><img src="./assets/box.webp" alt=""></span><span class="start">START</span></div><p>Zaya remains an initial concept and has not been tested with players. Playtesting with families and mixed groups would show whether the rules are clear to people who have never played the original game. Because this was a solo project, it also strengthened my ability to carry one consistent concept through branding, packaging, and interface design.</p></div></div></li>
+    </ul>
+  </div></div></section>
+
+  <section class="pack" id="finish" data-name="Finish" data-beats="0,1"><div class="stick" data-screen="finish">
+    <div class="done"><h2>All pieces are back in the box.</h2><button type="button" class="btn again">Play again</button></div>
+  </div></section>
+</main>
+
+<footer class="f-foot" id="contact" data-screen="contact">
+  <div>
+    <p>Golnaz Safari - Researcher and Visual Communication Designer</p>
+    <h2>Let's Explore How My Work Can Add Value to Your Team!</h2>
+    <a class="touch" href="mailto:golnazsafari4@gmail.com">Get in touch</a><a href="https://www.linkedin.com/in/Golnazsafari" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <a class="f-next" href="../vibra-vision/index.html"><span>Next project</span><b>Vibra Vision</b></a>
+</footer>
 </body>
 </html>
