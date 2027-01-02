@@ -4,3 +4,11 @@ h1 { font-size:clamp(44px,min(6.2vw,10.6vh),104px); }
 .project p.fact { margin-top:16px; font-weight:500; }
 #family-prompts h3 { font-size:clamp(36px,4vw,68px); }
 .more { margin-top:28px; }
+.note { max-width:60ch; margin-top:22px; } .note + .note { margin-top:12px; }
+.know { grid-column:1/-1; display:grid; grid-template-columns:1fr 1fr; gap:0 clamp(28px,6vw,110px); margin-top:clamp(20px,5svh,60px); }
+.about .know h2 { font:400 clamp(26px,2.2vw,34px)/1.25 "Lustria",serif; margin:0 0 18px; }
+.know dl { margin:0; } .know dl > div { display:grid; grid-template-columns:150px minmax(0,1fr); gap:20px; padding:15px 0; border-top:1px solid #11101122; } .know dt { font-weight:500; } .know dd { margin:0; text-wrap:pretty; }
+.chips { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:8px; } .chips li { display:inline-flex; align-items:center; gap:9px; min-height:36px; padding:5px 15px; border-radius:99px; background:#f9f7f6; }
+.chips img { width:20px; height:20px; object-fit:contain; transition:transform .3s; } .chips li:hover img { transform:rotate(-10deg) scale(1.2); }
+.contact small { right:var(--pad); max-width:62ch; line-height:1.45; }
+@media (max-width:800px) { .know { grid-template-columns:minmax(0,1fr); gap:44px; } .know dl > div { grid-template-columns:minmax(0,1fr); gap:6px; } .contact small { max-width:none; } }
